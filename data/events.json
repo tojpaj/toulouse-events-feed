@@ -6596,5 +6596,352 @@
    "when": "24 décembre 2026 à 14:00",
    "where": ""
   }
+ },
+ "Le Bonbon": {
+  "https://www.lebonbon.fr/toulouse/bons-plans/bon-plan-nouveau-restaurant-menus-a-moins-20-euros-toulouse/": {
+   "categories": [
+    "Bons Plans"
+   ],
+   "first_seen": "2026-12-10T18:00:00+00:00",
+   "start": "",
+   "title": "Bon plan : ce nouveau restaurant propose des menus délicieux à moins de 20 € à Toulouse",
+   "url": "https://www.lebonbon.fr/toulouse/bons-plans/bon-plan-nouveau-restaurant-menus-a-moins-20-euros-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/bons-plans/restaurant-raclette-a-volonte-rouvre-ses-portes-plein-coeur-toulouse/": {
+   "categories": [
+    "Bons Plans"
+   ],
+   "first_seen": "2026-11-23T18:00:00+00:00",
+   "start": "",
+   "title": "Un restaurant de raclette à volonté dès 27€ ouvre ses portes en plein cœur de Toulouse !",
+   "url": "https://www.lebonbon.fr/toulouse/bons-plans/restaurant-raclette-a-volonte-rouvre-ses-portes-plein-coeur-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/good-news/atelier-pere-noel-fabriquer-ses-propres-cadeaux-toulouse/": {
+   "categories": [
+    "Good Vibes"
+   ],
+   "first_seen": "2026-12-02T18:00:00+00:00",
+   "start": "",
+   "title": "Un atelier du Père Noël où fabriquer ses propres cadeaux débarque à Toulouse ce week-end",
+   "url": "https://www.lebonbon.fr/toulouse/good-news/atelier-pere-noel-fabriquer-ses-propres-cadeaux-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/good-news/magnifique-foret-enchantee-40-minutes-toulouse/": {
+   "categories": [
+    "Good Vibes"
+   ],
+   "first_seen": "2026-12-16T18:00:00+00:00",
+   "start": "",
+   "title": "Une magnifique forêt enchantée vient d'ouvrir à 40 minutes de Toulouse!",
+   "url": "https://www.lebonbon.fr/toulouse/good-news/magnifique-foret-enchantee-40-minutes-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/good-news/mythique-sapin-noel-20-metres-haut-ramblas-toulouse/": {
+   "categories": [
+    "Good Vibes"
+   ],
+   "first_seen": "2026-12-08T18:00:00+00:00",
+   "start": "",
+   "title": "Le mythique sapin de Noël de 20 mètres de haut est de retour à Toulouse ce vendredi",
+   "url": "https://www.lebonbon.fr/toulouse/good-news/mythique-sapin-noel-20-metres-haut-ramblas-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/good-news/quatre-grandes-parades-lumineuses-gratuites-vont-traverser-toulouse-ce-samedi/": {
+   "categories": [
+    "Good Vibes"
+   ],
+   "first_seen": "2026-12-14T18:00:00+00:00",
+   "start": "",
+   "title": "Quatre grandes parades lumineuses gratuites vont traverser Toulouse ce samedi",
+   "url": "https://www.lebonbon.fr/toulouse/good-news/quatre-grandes-parades-lumineuses-gratuites-vont-traverser-toulouse-ce-samedi/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/good-news/restaurant-gastronomique-300m²-deco-facon-gatsby-hotel-particulier-toulouse/": {
+   "categories": [
+    "Good Vibes"
+   ],
+   "first_seen": "2026-12-01T18:00:00+00:00",
+   "start": "",
+   "title": "Un restaurant gastronomique de 300m² à la déco façon Gatsby ouvre dans un hôtel particulier à Toulouse !",
+   "url": "https://www.lebonbon.fr/toulouse/good-news/restaurant-gastronomique-300m²-deco-facon-gatsby-hotel-particulier-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/les-tops-spots/top-idees-cadeaux-noel-styles-a-toulouse/": {
+   "categories": [
+    "Spots"
+   ],
+   "first_seen": "2026-12-03T18:00:00+00:00",
+   "start": "",
+   "title": "Top des meilleures idées de cadeaux de Noël à Toulouse !",
+   "url": "https://www.lebonbon.fr/toulouse/les-tops-spots/top-idees-cadeaux-noel-styles-a-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/loisirs/castres-fete-lumieres-gratuite-toulouse/": {
+   "categories": [
+    "Loisirs"
+   ],
+   "first_seen": "2026-11-24T18:00:00+00:00",
+   "start": "",
+   "title": "Une incroyable fête des lumières gratuite débarque à 1h de Toulouse ce vendredi !",
+   "url": "https://www.lebonbon.fr/toulouse/loisirs/castres-fete-lumieres-gratuite-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/loisirs/feu-d-artifice-noel-concerts-food-trucks-toulouse-samedi/": {
+   "categories": [
+    "Loisirs"
+   ],
+   "first_seen": "2026-11-30T18:00:00+00:00",
+   "start": "",
+   "title": "Un grand feu d'artifice de Noël avec concerts et food trucks débarque aux portes de Toulouse ce samedi !",
+   "url": "https://www.lebonbon.fr/toulouse/loisirs/feu-d-artifice-noel-concerts-food-trucks-toulouse-samedi/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/news/angles-station-village-noel-toulouse/": {
+   "categories": [
+    "News"
+   ],
+   "first_seen": "2026-11-26T18:00:00+00:00",
+   "start": "",
+   "title": "Un sublime village de Noël avec 5 univers immersifs s'installe dans cette station à 2h de Toulouse !",
+   "url": "https://www.lebonbon.fr/toulouse/news/angles-station-village-noel-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/news/guinguette-hiver-dj-sets-concerts-gratuits-toulouse-ce-samedi/": {
+   "categories": [
+    "News"
+   ],
+   "first_seen": "2026-11-25T18:00:00+00:00",
+   "start": "",
+   "title": "Une guinguette d'hiver avec DJ sets et concerts gratuits s'installe à Toulouse dès ce samedi !",
+   "url": "https://www.lebonbon.fr/toulouse/news/guinguette-hiver-dj-sets-concerts-gratuits-toulouse-ce-samedi/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/news/monoprix-historique-toulouse-vient-rouvrir/": {
+   "categories": [
+    "News"
+   ],
+   "first_seen": "2026-12-11T18:00:00+00:00",
+   "start": "",
+   "title": "Ce supermarché historique de Toulouse vient de rouvrir ses portes sur 2 600 m² au coeur de la ville",
+   "url": "https://www.lebonbon.fr/toulouse/news/monoprix-historique-toulouse-vient-rouvrir/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/news/navette-gratuite-centre-ville-toulouse-va-bientot-disparaitre/": {
+   "categories": [
+    "News"
+   ],
+   "first_seen": "2026-12-09T18:00:00+00:00",
+   "start": "",
+   "title": "La navette gratuite du centre-ville de Toulouse va bientôt disparaître",
+   "url": "https://www.lebonbon.fr/toulouse/news/navette-gratuite-centre-ville-toulouse-va-bientot-disparaitre/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/news/nouvelle-adresse-puppy-yoga-debarque-a-toulouse/": {
+   "categories": [
+    "News"
+   ],
+   "first_seen": "2026-11-27T18:00:00+00:00",
+   "start": "",
+   "title": "Une nouvelle adresse de puppy yoga débarque à Toulouse !",
+   "url": "https://www.lebonbon.fr/toulouse/news/nouvelle-adresse-puppy-yoga-debarque-a-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/news/on-connait-date-mise-service-nouveau-tramway-toulouse-aeroport/": {
+   "categories": [
+    "News"
+   ],
+   "first_seen": "2026-12-07T19:00:00+00:00",
+   "start": "",
+   "title": "On connaît enfin la date de mise en service du nouveau tramway reliant Toulouse à son aéroport !",
+   "url": "https://www.lebonbon.fr/toulouse/news/on-connait-date-mise-service-nouveau-tramway-toulouse-aeroport/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/societe/achats-noel-pourquoi-commerces-independants-seduisent-francais/": {
+   "categories": [
+    "Société"
+   ],
+   "first_seen": "2026-12-03T15:00:00+00:00",
+   "start": "",
+   "title": "Achats de Noël : pourquoi les commerces indépendants séduisent les Français",
+   "url": "https://www.lebonbon.fr/toulouse/societe/achats-noel-pourquoi-commerces-independants-seduisent-francais/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/soirees/open-air-hiver-machine-a-neige-sept-dj-toulouse/": {
+   "categories": [
+    "Soirées"
+   ],
+   "first_seen": "2026-12-04T18:00:00+00:00",
+   "start": "",
+   "title": "Un open air d'hiver avec machine à neige et sept DJ débarque au bord de la Garonne ce dimanche !",
+   "url": "https://www.lebonbon.fr/toulouse/soirees/open-air-hiver-machine-a-neige-sept-dj-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/soirees/rave-party-3000m²-16-artistes-debarque-a-toulouse-nouvel-an/": {
+   "categories": [
+    "Soirées"
+   ],
+   "first_seen": "2026-12-15T18:00:00+00:00",
+   "start": "",
+   "title": "Une énorme rave party de 3 000 m² avec 16 artistes débarque à Toulouse pour le Nouvel An",
+   "url": "https://www.lebonbon.fr/toulouse/soirees/rave-party-3000m²-16-artistes-debarque-a-toulouse-nouvel-an/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/voyages/deux-nouvelles-destinations-europeennes-aeroport-toulouse-2027/": {
+   "categories": [
+    "Voyages"
+   ],
+   "first_seen": "2026-11-20T18:00:00+00:00",
+   "start": "",
+   "title": "Deux nouvelles destinations européennes débarquent à l'aéroport de Toulouse en 2027 !",
+   "url": "https://www.lebonbon.fr/toulouse/voyages/deux-nouvelles-destinations-europeennes-aeroport-toulouse-2027/",
+   "when": "",
+   "where": ""
+  }
+ },
+ "Toulouse Secret": {
+  "https://toulousesecret.com/activites-janvier-toulouse/": {
+   "categories": [
+    "À faire"
+   ],
+   "first_seen": "2024-01-02T16:14:24+00:00",
+   "start": "",
+   "title": "L’agenda des choses à faire en janvier à Toulouse pour bien commencer l’année 2027",
+   "url": "https://toulousesecret.com/activites-janvier-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://toulousesecret.com/andy-warhol-abattoirs-toulouse-exposition/": {
+   "categories": [
+    "Culture",
+    "Top nouveautés"
+   ],
+   "first_seen": "2026-12-09T10:20:47+00:00",
+   "start": "",
+   "title": "Après Joan Miró, une autre légende de l’art débarque aux Abattoirs de Toulouse : Andy Warhol aura sa grande exposition en 2027",
+   "url": "https://toulousesecret.com/andy-warhol-abattoirs-toulouse-exposition/",
+   "when": "",
+   "where": ""
+  },
+  "https://toulousesecret.com/boulangeries-patisseries/": {
+   "categories": [
+    "Manger et boire",
+    "chocolat",
+    "gâteaux"
+   ],
+   "first_seen": "2020-10-15T14:56:00+00:00",
+   "start": "",
+   "title": "Les meilleures pâtisseries de Toulouse où se laisser tenter par une gourmandise",
+   "url": "https://toulousesecret.com/boulangeries-patisseries/",
+   "when": "",
+   "where": ""
+  },
+  "https://toulousesecret.com/buches-noel-toulouse/": {
+   "categories": [
+    "Manger et boire",
+    "chocolat",
+    "gâteaux"
+   ],
+   "first_seen": "2021-12-07T12:19:59+00:00",
+   "start": "",
+   "title": "Où acheter les plus belles (et les plus gourmandes) bûches de Noël de Toulouse ?",
+   "url": "https://toulousesecret.com/buches-noel-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://toulousesecret.com/expositions-toulouse/": {
+   "categories": [
+    "Culture",
+    "exposition",
+    "gallerie d'art / musée"
+   ],
+   "first_seen": "2023-01-10T16:26:02+00:00",
+   "start": "",
+   "title": "Les expositions à voir absolument en ce moment à Toulouse",
+   "url": "https://toulousesecret.com/expositions-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://toulousesecret.com/foret-enchantee-mauressac-escapade-noel/": {
+   "categories": [
+    "À faire",
+    "Escapades"
+   ],
+   "first_seen": "2026-12-09T10:54:45+00:00",
+   "start": "",
+   "title": "Cette forêt féerique à 45 minutes de Toulouse va vous plonger dans la magie de Noël dès ce week-end",
+   "url": "https://toulousesecret.com/foret-enchantee-mauressac-escapade-noel/",
+   "when": "",
+   "where": ""
+  },
+  "https://toulousesecret.com/galettes-des-rois-toulouse/": {
+   "categories": [
+    "Manger et boire",
+    "gâteaux",
+    "hiver"
+   ],
+   "first_seen": "2022-01-05T11:35:58+00:00",
+   "start": "",
+   "title": "Où trouver les meilleures galettes des rois et Limoux de Toulouse ?",
+   "url": "https://toulousesecret.com/galettes-des-rois-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://toulousesecret.com/marche-gourmand-occitanie-toulouse/": {
+   "categories": [
+    "À faire",
+    "Manger et boire"
+   ],
+   "first_seen": "2026-12-01T10:32:57+00:00",
+   "start": "",
+   "title": "À Toulouse, 200 producteurs, une ferme miniature et une moissonneuse-batteuse ouverte au public – le rendez-vous de décembre à ne pas manquer !",
+   "url": "https://toulousesecret.com/marche-gourmand-occitanie-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://toulousesecret.com/que-faire-a-toulouse-ce-week-end/": {
+   "categories": [
+    "À faire",
+    "en plein air",
+    "escape game"
+   ],
+   "first_seen": "2022-10-05T09:15:42+00:00",
+   "start": "",
+   "title": "Que faire à Toulouse ce week-end du 18 au 20 décembre 2026 ?",
+   "url": "https://toulousesecret.com/que-faire-a-toulouse-ce-week-end/",
+   "when": "",
+   "where": ""
+  },
+  "https://toulousesecret.com/restaurants-bib-gourmand-guide-michelin-toulouse/": {
+   "categories": [
+    "Manger et boire"
+   ],
+   "first_seen": "2026-12-16T09:47:54+00:00",
+   "start": "",
+   "title": "Dans ces 4 restaurants recommandés par le Guide Michelin, les menus sont à moins de 30€",
+   "url": "https://toulousesecret.com/restaurants-bib-gourmand-guide-michelin-toulouse/",
+   "when": "",
+   "where": ""
+  }
  }
 }
