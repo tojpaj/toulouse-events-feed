@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Build an RSS feed of Toulouse events from JEM and Clutch. Standard library only.
+"""Build an RSS feed of Toulouse events (JEM, Clutch) and local-magazine articles
+(Toulouse Secret, Le Bonbon). Standard library only.
 
 If a source looks broken (nothing listed, sharp drop, many unparsable pages) its
 last good events are kept, a warning item is added to the feed, and the exit code
@@ -13,12 +14,18 @@ import re
 import sys
 import time
 import urllib.request
-from email.utils import format_datetime
+import xml.etree.ElementTree as ET
+from email.utils import format_datetime, parsedate_to_datetime
 from xml.sax.saxutils import escape
 from zoneinfo import ZoneInfo
 
 JEM = "https://jem.metropole.toulouse.fr"
 CLUTCH = "https://clutchmag.fr"
+ARTICLE_FEEDS = {
+    "Toulouse Secret": "https://toulousesecret.com/feed/",
+    "Le Bonbon": "https://rss.lebonbon.fr/feeds/toulouse",
+}
+KEEP_DAYS = 30  # how long articles stay after leaving the source feed
 DAYS = 14      # Clutch look-ahead window
 DELAY = 0.5    # seconds between requests
 TZ = ZoneInfo("Europe/Paris")
@@ -125,6 +132,31 @@ def refresh(name, list_ids, fetch, old, now):
     return events, ""
 
 
+def articles(name, url, old, now):
+    """Merge a publisher's own RSS feed. Return (articles, problem)."""
+    try:
+        items = ET.fromstring(get(url).strip()).findall("./channel/item")
+        current = {}
+        for x in items:
+            title, link = text(x.findtext("title")), (x.findtext("link") or "").strip()
+            cats = [c.text.strip() for c in x.findall("category") if c.text]
+            if not title or not link.startswith("https://") or any("sponsor" in c.lower() for c in cats):
+                continue
+            published = min(parsedate_to_datetime(x.findtext("pubDate")), dt.datetime.fromisoformat(now))
+            current[link] = {"title": title, "url": link, "when": "", "where": "", "start": "",
+                             # Comma-separated values are SEO keyword lists, not categories.
+                             "categories": [c for c in cats if "," not in c][:3],
+                             "first_seen": old.get(link, {}).get("first_seen") or published.isoformat()}
+    except Exception as e:
+        return old, f"{name}: could not read its feed ({e})"
+    if not current:
+        return old, f"{name}: its feed has no usable articles"
+    cutoff = dt.datetime.fromisoformat(now) - dt.timedelta(days=KEEP_DAYS)
+    kept = {k: e for k, e in old.items() if dt.datetime.fromisoformat(e["first_seen"]) > cutoff}
+    print(f"{name}: {len(current)} in feed")
+    return {**kept, **current}, ""
+
+
 def rss(state, problems, now):
     items = []
     for problem in problems:
@@ -136,7 +168,7 @@ def rss(state, problems, now):
             items.append((f"[{source}] {e['title']}", e["url"], e["url"], e["first_seen"], body, e["categories"]))
     items.sort(key=lambda x: x[3], reverse=True)
     out = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0"><channel>',
-           "<title>Toulouse events (JEM and Clutch)</title>",
+           "<title>Toulouse events and news</title>",
            "<link>https://github.com/tojpaj/toulouse-events-feed</link>",
            "<description>Unofficial feed. Details and rights belong to the linked sites.</description>"]
     for title, link, guid, seen, body, cats in items:
@@ -159,6 +191,10 @@ def main():
     for name, list_ids, fetch in (("JEM", jem_ids, jem_event),
                                   ("Clutch", lambda: clutch_ids(today), clutch_event)):
         state[name], problem = refresh(name, list_ids, fetch, state.get(name, {}), now)
+        if problem:
+            problems.append(problem)
+    for name, url in ARTICLE_FEEDS.items():
+        state[name], problem = articles(name, url, state.get(name, {}), now)
         if problem:
             problems.append(problem)
     state["Clutch"] = {i: e for i, e in state["Clutch"].items()

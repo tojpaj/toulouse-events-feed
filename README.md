@@ -1,8 +1,9 @@
 # Toulouse events feed
 
 Unofficial daily RSS feed of events listed on [JEM](https://jem.metropole.toulouse.fr/evenements)
-and [Clutch](https://clutchmag.fr/evenements). Only titles, dates, venues, categories and links are
-republished; the content belongs to those sites.
+and [Clutch](https://clutchmag.fr/evenements), plus articles from the public feeds of
+[Toulouse Secret](https://toulousesecret.com) and [Le Bonbon](https://www.lebonbon.fr/toulouse/). Only
+titles, dates, venues, categories and links are republished; the content belongs to those sites.
 
 Feed: https://tojpaj.github.io/toulouse-events-feed/events.xml
 
