@@ -1,16 +1,5 @@
 {
  "Clutch": {
-  "186713": {
-   "categories": [
-    "Stand up"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-21T19:00:00+01:00",
-   "title": "1H POUR COMPRENDRE SON ADO",
-   "url": "https://clutchmag.fr/evenements/186713",
-   "when": "lundi 21 décembre - 19h",
-   "where": "Comédie de la Roseraie"
-  },
   "186714": {
    "categories": [
     "Stand up"
@@ -187,6 +176,19 @@
    "when": "mercredi 30 décembre - 15h",
    "where": "Comédie de la Roseraie"
   },
+  "187653": {
+   "categories": [
+    "Humour",
+    "Impro",
+    "Théâtre"
+   ],
+   "first_seen": "2026-12-22T13:40:14+01:00",
+   "start": "2027-01-04T20:30:00+01:00",
+   "title": "Spectacle d'impro | Les Canailles",
+   "url": "https://clutchmag.fr/evenements/187653",
+   "when": "lundi 4 janvier - 20h30",
+   "where": "Betty Pop's"
+  },
   "188192": {
    "categories": [
     "Dindes et guirlandes"
@@ -241,18 +243,6 @@
    "url": "https://clutchmag.fr/evenements/188830",
    "when": "jeudi 31 décembre - 18h",
    "where": "Halles de la Cartoucherie"
-  },
-  "189357": {
-   "categories": [
-    "Humour",
-    "stand-up"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-21T20:00:00+01:00",
-   "title": "Open-mic Bear's Joke",
-   "url": "https://clutchmag.fr/evenements/189357",
-   "when": "lundi 21 décembre - 20h",
-   "where": "Bear's Joke"
   },
   "189503": {
    "categories": [
@@ -319,17 +309,6 @@
    "url": "https://clutchmag.fr/evenements/190301",
    "when": "samedi 26 décembre - 20h",
    "where": "Les Halles Cobalt"
-  },
-  "190506": {
-   "categories": [
-    "Spectacle théâtre équestre"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-21T16:00:00+01:00",
-   "title": "Les surprises du facteur | Compagnie Andjaï",
-   "url": "https://clutchmag.fr/evenements/190506",
-   "when": "lundi 21 décembre - 16h",
-   "where": "Rusquet Haut"
   },
   "190507": {
    "categories": [
@@ -697,19 +676,6 @@
    "when": "mardi 29 décembre - 19h30",
    "where": "Zénith"
   },
-  "191091": {
-   "categories": [
-    "Musical",
-    "Théâtre",
-    "Jeune Public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-21T10:30:00+01:00",
-   "title": "L'académie des lutins de Noël",
-   "url": "https://clutchmag.fr/evenements/191091",
-   "when": "lundi 21 décembre - 10h30",
-   "where": "Comédie de la Roseraie"
-  },
   "191092": {
    "categories": [
     "Comédie",
@@ -736,19 +702,6 @@
    "when": "mercredi 23 décembre - 10h30",
    "where": "Comédie de la Roseraie"
   },
-  "191094": {
-   "categories": [
-    "Comédie",
-    "Théâtre",
-    "Jeune Public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-21T15:00:00+01:00",
-   "title": "Le coffre magique de Noël",
-   "url": "https://clutchmag.fr/evenements/191094",
-   "when": "lundi 21 décembre - 15h",
-   "where": "Comédie de la Roseraie"
-  },
   "191095": {
    "categories": [
     "Comédie",
@@ -773,19 +726,6 @@
    "title": "Le coffre magique de Noël",
    "url": "https://clutchmag.fr/evenements/191096",
    "when": "mercredi 23 décembre - 15h",
-   "where": "Comédie de la Roseraie"
-  },
-  "191097": {
-   "categories": [
-    "Comédie",
-    "Humour",
-    "Tout public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-21T20:30:00+01:00",
-   "title": "Sous le sapin... Les emmerdes!",
-   "url": "https://clutchmag.fr/evenements/191097",
-   "when": "lundi 21 décembre - 20h30",
    "where": "Comédie de la Roseraie"
   },
   "191098": {
@@ -1013,18 +953,6 @@
    "when": "mardi 29 décembre - 21h",
    "where": "Dagobar"
   },
-  "191216": {
-   "categories": [
-    "Scène ouverte",
-    "folk"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-21T20:00:00+01:00",
-   "title": "Open Mic",
-   "url": "https://clutchmag.fr/evenements/191216",
-   "when": "lundi 21 décembre - 20h",
-   "where": "Frog & Rosbif"
-  },
   "191225": {
    "categories": [
     "Soirée",
@@ -1194,17 +1122,6 @@
    "when": "jeudi 31 décembre - 17h",
    "where": "Studio 55"
   },
-  "191328": {
-   "categories": [
-    "Jeu"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-21T20:00:00+01:00",
-   "title": "Burger Quiz de Florian",
-   "url": "https://clutchmag.fr/evenements/191328",
-   "when": "lundi 21 décembre - 20h",
-   "where": "Cacahuète"
-  },
   "191329": {
    "categories": [
     "Jeu"
@@ -1249,17 +1166,6 @@
    "when": "dimanche 27 décembre - 20h",
    "where": "Pirouette"
   },
-  "191349": {
-   "categories": [
-    "Soirée"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-21T20:00:00+01:00",
-   "title": "Slam - Poésie Dr SebSeb",
-   "url": "https://clutchmag.fr/evenements/191349",
-   "when": "lundi 21 décembre - 20h",
-   "where": "Pirouette"
-  },
   "191359": {
    "categories": [
     "Soirée du Nouvel An"
@@ -1270,17 +1176,6 @@
    "url": "https://clutchmag.fr/evenements/191359",
    "when": "jeudi 31 décembre - 20h",
    "where": "L'Evasion"
-  },
-  "191385": {
-   "categories": [
-    "Stand-up"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-21T20:00:00+01:00",
-   "title": "Bear's Comedy Club",
-   "url": "https://clutchmag.fr/evenements/191385",
-   "when": "lundi 21 décembre - 20h",
-   "where": "Bear's House Toulouse"
   },
   "191389": {
    "categories": [
@@ -1306,18 +1201,6 @@
    "when": "dimanche 3 janvier - 20h30",
    "where": "Centre Culturel des Minimes"
   },
-  "191576": {
-   "categories": [
-    "Salon",
-    "Artistes méridionaux"
-   ],
-   "first_seen": "2026-12-21T13:56:53+01:00",
-   "start": "2026-12-21T10:30:00+01:00",
-   "title": "96ème salon des Artistes Méridionaux ! Jusqu'au 29 décembre !",
-   "url": "https://clutchmag.fr/evenements/191576",
-   "when": "lundi 21 décembre - 10h30",
-   "where": "Centre d'Art Vitry"
-  },
   "191607": {
    "categories": [
     "Ciné-concert"
@@ -1328,6 +1211,17 @@
    "url": "https://clutchmag.fr/evenements/191607",
    "when": "mardi 29 décembre - 20h",
    "where": "Zénith Toulouse Métropole"
+  },
+  "191632": {
+   "categories": [
+    "Folk"
+   ],
+   "first_seen": "2026-12-22T13:40:14+01:00",
+   "start": "2027-01-04T20:00:00+01:00",
+   "title": "Open Mic",
+   "url": "https://clutchmag.fr/evenements/191632",
+   "when": "lundi 4 janvier - 20h",
+   "where": "Frog & Rosbif"
   },
   "191695": {
    "categories": [
@@ -1499,6 +1393,28 @@
    "when": "samedi 2 janvier - 22h",
    "where": "Flashback Café"
   },
+  "192077": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-22T13:40:14+01:00",
+   "start": "2027-01-04T19:00:00+01:00",
+   "title": "Quiz",
+   "url": "https://clutchmag.fr/evenements/192077",
+   "when": "lundi 4 janvier - 19h",
+   "where": "La Bièrothèque Labège"
+  },
+  "192082": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-22T13:40:14+01:00",
+   "start": "2027-01-04T19:00:00+01:00",
+   "title": "Quiz",
+   "url": "https://clutchmag.fr/evenements/192082",
+   "when": "lundi 4 janvier - 19h",
+   "where": "La Bièrothèque Gramont"
+  },
   "192102": {
    "categories": [
     "Mix"
@@ -1575,6 +1491,18 @@
    "url": "https://clutchmag.fr/evenements/192129",
    "when": "vendredi 1 janvier - 19h30",
    "where": "La Bièrothèque Gramont"
+  },
+  "192134": {
+   "categories": [
+    "Scène ouverte",
+    "live"
+   ],
+   "first_seen": "2026-12-22T13:40:14+01:00",
+   "start": "2027-01-04T20:00:00+01:00",
+   "title": "La Jam du Deli",
+   "url": "https://clutchmag.fr/evenements/192134",
+   "when": "lundi 4 janvier - 20h",
+   "where": "Délirium Café"
   },
   "192145": {
    "categories": [
@@ -1688,62 +1616,6 @@
    "title": "La maison à remonter le temps",
    "url": "https://jem.metropole.toulouse.fr/evenements/10076",
    "when": "30 décembre 2026 à 11:00",
-   "where": ""
-  },
-  "10387": {
-   "categories": [
-    "Expo"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Visite guidée \"Regard sur l'Art Contemporain\"",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10387",
-   "when": "21 décembre 2026 à 14:30",
-   "where": ""
-  },
-  "10388": {
-   "categories": [
-    "Atelier / Formation"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Le musée à petits pas",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10388",
-   "when": "21 décembre 2026 à 14:30",
-   "where": ""
-  },
-  "10389": {
-   "categories": [
-    "Spectacle"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Conte Kamishibaï en LSF",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10389",
-   "when": "21 décembre 2026 à 15:30",
-   "where": ""
-  },
-  "10390": {
-   "categories": [
-    "Atelier / Formation"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Le musée à petits pas",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10390",
-   "when": "21 décembre 2026 à 16:00",
-   "where": ""
-  },
-  "10391": {
-   "categories": [
-    "Activité culturelle",
-    "Expo"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "La visite générale : Un couvent devenu musée",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10391",
-   "when": "21 décembre 2026 à 16:30",
    "where": ""
   },
   "10392": {
@@ -2451,6 +2323,17 @@
    "when": "16 janvier 2027 à 16:30",
    "where": ""
   },
+  "10920": {
+   "categories": [
+    "Concert"
+   ],
+   "first_seen": "2026-12-22T13:40:14+01:00",
+   "start": "",
+   "title": "Carte blanche à MUSIXPT",
+   "url": "https://jem.metropole.toulouse.fr/evenements/10920",
+   "when": "16 janvier 2027 à 20:00",
+   "where": ""
+  },
   "10921": {
    "categories": [
     "Spectacle"
@@ -2539,28 +2422,6 @@
    "title": "Les Hivernales",
    "url": "https://jem.metropole.toulouse.fr/evenements/10962",
    "when": "15 janvier 2027 à 17:00",
-   "where": ""
-  },
-  "11114": {
-   "categories": [
-    "Expo"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "En Famille: \" Parmi les lanternes magiques\"",
-   "url": "https://jem.metropole.toulouse.fr/evenements/11114",
-   "when": "21 décembre 2026 à 15:00",
-   "where": ""
-  },
-  "11115": {
-   "categories": [
-    "Expo"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Visite Mon Précieux... \"cor de Roland\"",
-   "url": "https://jem.metropole.toulouse.fr/evenements/11115",
-   "when": "21 décembre 2026 à 16:00",
    "where": ""
   },
   "11116": {
@@ -4611,6 +4472,17 @@
    "start": "",
    "title": "Un restaurant gastronomique de 300m² à la déco façon Gatsby ouvre dans un hôtel particulier à Toulouse !",
    "url": "https://www.lebonbon.fr/toulouse/good-news/restaurant-gastronomique-300m²-deco-facon-gatsby-hotel-particulier-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/les-tops-insolite/toulouse-on-peut-se-balader-a-dos-minotaure-geant-nuit-pendant-vacances/": {
+   "categories": [
+    "Insolite"
+   ],
+   "first_seen": "2026-12-21T18:00:00+00:00",
+   "start": "",
+   "title": "À Toulouse, on peut se balader à dos de Minotaure géant à la tombée de la nuit pendant les vacances",
+   "url": "https://www.lebonbon.fr/toulouse/les-tops-insolite/toulouse-on-peut-se-balader-a-dos-minotaure-geant-nuit-pendant-vacances/",
    "when": "",
    "where": ""
   },
