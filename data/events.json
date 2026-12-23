@@ -1,16 +1,5 @@
 {
  "Clutch": {
-  "186714": {
-   "categories": [
-    "Stand up"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-22T19:00:00+01:00",
-   "title": "1H POUR COMPRENDRE SON ADO",
-   "url": "https://clutchmag.fr/evenements/186714",
-   "when": "mardi 22 décembre - 19h",
-   "where": "Comédie de la Roseraie"
-  },
   "186715": {
    "categories": [
     "Stand up"
@@ -189,17 +178,6 @@
    "when": "lundi 4 janvier - 20h30",
    "where": "Betty Pop's"
   },
-  "188192": {
-   "categories": [
-    "Dindes et guirlandes"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-22T20:30:00+01:00",
-   "title": "Cabaret iconiq’ de Noël",
-   "url": "https://clutchmag.fr/evenements/188192",
-   "when": "mardi 22 décembre - 20h30",
-   "where": "Théâtre du Pavé"
-  },
   "188794": {
    "categories": [
     "Jeune public"
@@ -255,17 +233,6 @@
    "when": "jeudi 31 décembre - 20h",
    "where": "Théâtre Musical de Pibrac"
   },
-  "190276": {
-   "categories": [
-    "Jeu"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-22T20:00:00+01:00",
-   "title": "Quiz moi si tu peux",
-   "url": "https://clutchmag.fr/evenements/190276",
-   "when": "mardi 22 décembre - 20h",
-   "where": "Les Halles Cobalt"
-  },
   "190277": {
    "categories": [
     "Jeu"
@@ -309,17 +276,6 @@
    "url": "https://clutchmag.fr/evenements/190301",
    "when": "samedi 26 décembre - 20h",
    "where": "Les Halles Cobalt"
-  },
-  "190507": {
-   "categories": [
-    "Spectacle théâtre équestre"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-22T16:00:00+01:00",
-   "title": "Les surprises du facteur | Compagnie Andjaï",
-   "url": "https://clutchmag.fr/evenements/190507",
-   "when": "mardi 22 décembre - 16h",
-   "where": "Rusquet Haut"
   },
   "190539": {
    "categories": [
@@ -386,17 +342,6 @@
    "url": "https://clutchmag.fr/evenements/190575",
    "when": "dimanche 27 décembre - 19h",
    "where": "Les Halles Cobalt"
-  },
-  "190581": {
-   "categories": [
-    "Chanson"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-22T13:00:00+01:00",
-   "title": "Chantons tous ensemble avec Jean Coste au piano",
-   "url": "https://clutchmag.fr/evenements/190581",
-   "when": "mardi 22 décembre - 13h",
-   "where": "Espace de vie social l'Escambi"
   },
   "190582": {
    "categories": [
@@ -497,17 +442,6 @@
    "when": "samedi 2 janvier - 19h",
    "where": "Brique Comedy Club"
   },
-  "190850": {
-   "categories": [
-    "Jeu"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-22T20:30:00+01:00",
-   "title": "Quizz/Blindtest",
-   "url": "https://clutchmag.fr/evenements/190850",
-   "when": "mardi 22 décembre - 20h30",
-   "where": "Little O'Clock"
-  },
   "190851": {
    "categories": [
     "Jeu"
@@ -599,17 +533,6 @@
    "when": "mercredi 30 décembre - 19h30",
    "where": "Le Refuge by the roof"
   },
-  "191009": {
-   "categories": [
-    "Théâtre Comédie Familial"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-22T20:30:00+01:00",
-   "title": "UN GRAND CRI D'AMOUR",
-   "url": "https://clutchmag.fr/evenements/191009",
-   "when": "mardi 22 décembre - 20h30",
-   "where": "Grenier Théâtre"
-  },
   "191010": {
    "categories": [
     "Théâtre Comédie Familial"
@@ -676,19 +599,6 @@
    "when": "mardi 29 décembre - 19h30",
    "where": "Zénith"
   },
-  "191092": {
-   "categories": [
-    "Comédie",
-    "Théâtre",
-    "Jeune Public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-22T10:30:00+01:00",
-   "title": "L'académie des lutins de Noël",
-   "url": "https://clutchmag.fr/evenements/191092",
-   "when": "mardi 22 décembre - 10h30",
-   "where": "Comédie de la Roseraie"
-  },
   "191093": {
    "categories": [
     "Comédie",
@@ -702,19 +612,6 @@
    "when": "mercredi 23 décembre - 10h30",
    "where": "Comédie de la Roseraie"
   },
-  "191095": {
-   "categories": [
-    "Comédie",
-    "Théâtre",
-    "Jeune Public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-22T15:00:00+01:00",
-   "title": "Le coffre magique de Noël",
-   "url": "https://clutchmag.fr/evenements/191095",
-   "when": "mardi 22 décembre - 15h",
-   "where": "Comédie de la Roseraie"
-  },
   "191096": {
    "categories": [
     "Comédie",
@@ -726,19 +623,6 @@
    "title": "Le coffre magique de Noël",
    "url": "https://clutchmag.fr/evenements/191096",
    "when": "mercredi 23 décembre - 15h",
-   "where": "Comédie de la Roseraie"
-  },
-  "191098": {
-   "categories": [
-    "Comédie",
-    "Humour",
-    "Tout public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-22T20:30:00+01:00",
-   "title": "Sous le sapin... Les emmerdes!",
-   "url": "https://clutchmag.fr/evenements/191098",
-   "when": "mardi 22 décembre - 20h30",
    "where": "Comédie de la Roseraie"
   },
   "191099": {
@@ -931,17 +815,6 @@
    "when": "lundi 28 décembre - 20h",
    "where": "Café de Toulouse"
   },
-  "191197": {
-   "categories": [
-    "Soul/r'n'b"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-22T21:00:00+01:00",
-   "title": "Fucking Jam - Nokta simio & Kosai",
-   "url": "https://clutchmag.fr/evenements/191197",
-   "when": "mardi 22 décembre - 21h",
-   "where": "Dagobar"
-  },
   "191198": {
    "categories": [
     "Soul/r'n'b"
@@ -1012,17 +885,6 @@
    "when": "mercredi 30 décembre - 11h",
    "where": "Théâtre du Grand Rond"
   },
-  "191288": {
-   "categories": [
-    "Mix"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-22T20:30:00+01:00",
-   "title": "Blindtest Rémi",
-   "url": "https://clutchmag.fr/evenements/191288",
-   "when": "mardi 22 décembre - 20h30",
-   "where": "Boudu Pont"
-  },
   "191289": {
    "categories": [
     "Mix"
@@ -1043,28 +905,6 @@
    "title": "PARENTS",
    "url": "https://clutchmag.fr/evenements/191313",
    "when": "samedi 26 décembre - 20h",
-   "where": "Studio 55"
-  },
-  "191317": {
-   "categories": [
-    "Jeune public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-22T15:00:00+01:00",
-   "title": "LA CONTRÉE DES GOBS",
-   "url": "https://clutchmag.fr/evenements/191317",
-   "when": "mardi 22 décembre - 15h",
-   "where": "Studio 55"
-  },
-  "191318": {
-   "categories": [
-    "Humour"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-22T20:00:00+01:00",
-   "title": "LES TOULOUSAINS REFONT LES FÊTES",
-   "url": "https://clutchmag.fr/evenements/191318",
-   "when": "mardi 22 décembre - 20h",
    "where": "Studio 55"
   },
   "191319": {
@@ -1133,17 +973,6 @@
    "when": "lundi 28 décembre - 20h",
    "where": "Cacahuète"
   },
-  "191333": {
-   "categories": [
-    "Jeu"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-22T21:00:00+01:00",
-   "title": "Quiz de Fab",
-   "url": "https://clutchmag.fr/evenements/191333",
-   "when": "mardi 22 décembre - 21h",
-   "where": "Pirouette"
-  },
   "191334": {
    "categories": [
     "Jeu"
@@ -1189,6 +1018,18 @@
    "url": "https://clutchmag.fr/evenements/191389",
    "when": "mercredi 23 décembre - 20h",
    "where": "Bear's House Toulouse"
+  },
+  "191498": {
+   "categories": [
+    "Comédie musicale",
+    "rock"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "2027-01-05T20:30:00+01:00",
+   "title": "L'histoire musicale d'Elvis",
+   "url": "https://clutchmag.fr/evenements/191498",
+   "when": "mardi 5 janvier - 20h30",
+   "where": "Casino Barrière"
   },
   "191545": {
    "categories": [
@@ -1334,6 +1175,17 @@
    "when": "jeudi 31 décembre - 22h30",
    "where": "The Four Monkeys"
   },
+  "191873": {
+   "categories": [
+    "Vernissage"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "2027-01-05T19:00:00+01:00",
+   "title": "Ludette Berlu",
+   "url": "https://clutchmag.fr/evenements/191873",
+   "when": "mardi 5 janvier - 19h",
+   "where": "Boudu Pont"
+  },
   "191921": {
    "categories": [
     "Balade",
@@ -1345,6 +1197,17 @@
    "url": "https://clutchmag.fr/evenements/191921",
    "when": "dimanche 3 janvier - 10h",
    "where": "Allées Jules Guesdes - Jardin des Plantes"
+  },
+  "191982": {
+   "categories": [
+    "Jam"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "2027-01-05T20:00:00+01:00",
+   "title": "Jam du Bear's 2.0",
+   "url": "https://clutchmag.fr/evenements/191982",
+   "when": "mardi 5 janvier - 20h",
+   "where": "Bear's House Toulouse"
   },
   "192018": {
    "categories": [
@@ -1368,6 +1231,17 @@
    "title": "Jam Session",
    "url": "https://clutchmag.fr/evenements/192019",
    "when": "dimanche 3 janvier - 20h",
+   "where": "Pirouette"
+  },
+  "192020": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "2027-01-05T21:00:00+01:00",
+   "title": "Quiz de Fab",
+   "url": "https://clutchmag.fr/evenements/192020",
+   "when": "mardi 5 janvier - 21h",
    "where": "Pirouette"
   },
   "192030": {
@@ -1413,6 +1287,28 @@
    "title": "Quiz",
    "url": "https://clutchmag.fr/evenements/192082",
    "when": "lundi 4 janvier - 19h",
+   "where": "La Bièrothèque Gramont"
+  },
+  "192092": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "2027-01-05T19:00:00+01:00",
+   "title": "Blindtest",
+   "url": "https://clutchmag.fr/evenements/192092",
+   "when": "mardi 5 janvier - 19h",
+   "where": "La Bièrothèque Labège"
+  },
+  "192097": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "2027-01-05T19:00:00+01:00",
+   "title": "Blindtest",
+   "url": "https://clutchmag.fr/evenements/192097",
+   "when": "mardi 5 janvier - 19h",
    "where": "La Bièrothèque Gramont"
   },
   "192102": {
@@ -1504,6 +1400,17 @@
    "when": "lundi 4 janvier - 20h",
    "where": "Délirium Café"
   },
+  "192139": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "2027-01-05T21:00:00+01:00",
+   "title": "Quiz/blindtest",
+   "url": "https://clutchmag.fr/evenements/192139",
+   "when": "mardi 5 janvier - 21h",
+   "where": "Délirium Café"
+  },
   "192145": {
    "categories": [
     "Mix"
@@ -1537,6 +1444,17 @@
    "when": "vendredi 1 janvier - 18h30",
    "where": "La Grainerie"
   },
+  "192182": {
+   "categories": [
+    "Cirque"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "2027-01-05T18:30:00+01:00",
+   "title": "Traxxx",
+   "url": "https://clutchmag.fr/evenements/192182",
+   "when": "mardi 5 janvier - 18h30",
+   "where": "La Grainerie"
+  },
   "192185": {
    "categories": [
     "Cirque"
@@ -1547,6 +1465,17 @@
    "url": "https://clutchmag.fr/evenements/192185",
    "when": "dimanche 3 janvier - 15h",
    "where": "La Grainerie"
+  },
+  "192197": {
+   "categories": [
+    "Soul/R'n'b"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "2027-01-05T21:00:00+01:00",
+   "title": "Fucking Jam - Nokta simio & Kosai",
+   "url": "https://clutchmag.fr/evenements/192197",
+   "when": "mardi 5 janvier - 21h",
+   "where": "Dagobar"
   },
   "192201": {
    "categories": [
@@ -1585,17 +1514,6 @@
    "when": "31 décembre 2026 à 14:00",
    "where": ""
   },
-  "10074": {
-   "categories": [
-    "Expo"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Sur les traces d'une tortue",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10074",
-   "when": "22 décembre 2026 à 11:00",
-   "where": ""
-  },
   "10075": {
    "categories": [
     "Expo"
@@ -1616,28 +1534,6 @@
    "title": "La maison à remonter le temps",
    "url": "https://jem.metropole.toulouse.fr/evenements/10076",
    "when": "30 décembre 2026 à 11:00",
-   "where": ""
-  },
-  "10392": {
-   "categories": [
-    "Activité culturelle"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "P'tits Artistes 6-12 ans : Paysage d'hiver (pochoir)",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10392",
-   "when": "22 décembre 2026 à 10:30",
-   "where": ""
-  },
-  "10393": {
-   "categories": [
-    "Activité culturelle"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "P'tits Artistes 6-12 ans : Paysage d'hiver (pochoir)",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10393",
-   "when": "22 décembre 2026 à 14:00",
    "where": ""
   },
   "10394": {
@@ -2380,17 +2276,6 @@
    "when": "8 janvier 2027 à 16:00",
    "where": ""
   },
-  "10959": {
-   "categories": [
-    "Cinéma"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Eternelle Jeunesse # Reynerie",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10959",
-   "when": "8 janvier 2027 à 18:30",
-   "where": ""
-  },
   "10960": {
    "categories": [
     "Danse"
@@ -2422,17 +2307,6 @@
    "title": "Les Hivernales",
    "url": "https://jem.metropole.toulouse.fr/evenements/10962",
    "when": "15 janvier 2027 à 17:00",
-   "where": ""
-  },
-  "11116": {
-   "categories": [
-    "Expo"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Matières précieuses, trésors de fêtes",
-   "url": "https://jem.metropole.toulouse.fr/evenements/11116",
-   "when": "22 décembre 2026 à 15:30",
    "where": ""
   },
   "11119": {
@@ -2488,28 +2362,6 @@
    "title": "Thibaut Garcia & Antoine Morinière",
    "url": "https://jem.metropole.toulouse.fr/evenements/11217",
    "when": "19 janvier 2027 à 20:00",
-   "where": ""
-  },
-  "11288": {
-   "categories": [
-    "Atelier / Formation"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Les Dessinants",
-   "url": "https://jem.metropole.toulouse.fr/evenements/11288",
-   "when": "22 décembre 2026 à 10:30",
-   "where": ""
-  },
-  "11289": {
-   "categories": [
-    "Atelier / Formation"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "La Table des dessinateurices pour l'écologie",
-   "url": "https://jem.metropole.toulouse.fr/evenements/11289",
-   "when": "22 décembre 2026 à 10:30",
    "where": ""
   },
   "11302": {
@@ -2644,17 +2496,6 @@
    "when": "15 janvier 2027 à 20:30",
    "where": ""
   },
-  "11649": {
-   "categories": [
-    "Activité de loisir"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "La fabrique à goûter",
-   "url": "https://jem.metropole.toulouse.fr/evenements/11649",
-   "when": "23 décembre 2026 à 15:00",
-   "where": ""
-  },
   "11650": {
    "categories": [
     "Activité culturelle"
@@ -2787,17 +2628,6 @@
    "when": "23 décembre 2026 à 15:30",
    "where": ""
   },
-  "11906": {
-   "categories": [
-    "Activité de loisir"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Sortie au marché de Noël de Toulouse",
-   "url": "https://jem.metropole.toulouse.fr/evenements/11906",
-   "when": "22 décembre 2026 à 10:00",
-   "where": ""
-  },
   "11907": {
    "categories": [
     "Activité de loisir",
@@ -2841,17 +2671,6 @@
    "title": "Musique - Grand Bat Trad'",
    "url": "https://jem.metropole.toulouse.fr/evenements/11910",
    "when": "16 janvier 2027 à 21:00",
-   "where": ""
-  },
-  "11923": {
-   "categories": [
-    "Evènement solidaire"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Collecte de sang",
-   "url": "https://jem.metropole.toulouse.fr/evenements/11923",
-   "when": "22 décembre 2026 à 11:38",
    "where": ""
   },
   "11925": {
@@ -2968,17 +2787,6 @@
    "when": "20 janvier 2027 à 09:00",
    "where": ""
   },
-  "12114": {
-   "categories": [
-    "Evènement sportif"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Fenix Toulouse Handball - Chambéry",
-   "url": "https://jem.metropole.toulouse.fr/evenements/12114",
-   "when": "22 décembre 2026 à 20:00",
-   "where": ""
-  },
   "12118": {
    "categories": [
     "Evènement sportif"
@@ -3079,17 +2887,6 @@
    "when": "9 janvier 2027 à 20:30",
    "where": ""
   },
-  "12211": {
-   "categories": [
-    "Evènement sportif"
-   ],
-   "first_seen": "2026-12-17T00:10:08+01:00",
-   "start": "",
-   "title": "Basket féminin : Colomiers / Le Poinçonnet",
-   "url": "https://jem.metropole.toulouse.fr/evenements/12211",
-   "when": "16 janvier 2027 à 20:00",
-   "where": ""
-  },
   "12224": {
    "categories": [
     "Citoyen.ne"
@@ -3145,6 +2942,250 @@
    "when": "19 janvier 2027 à 19:00",
    "where": ""
   },
+  "12249": {
+   "categories": [
+    "Expo"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Visite Mon Précieux... \"Le robe Violette de Popy Moreni\"",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12249",
+   "when": "11 janvier 2027 à 16:00",
+   "where": ""
+  },
+  "12250": {
+   "categories": [
+    "Expo"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Mon précieux... Le parement d'autel des Cordeliers",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12250",
+   "when": "12 janvier 2027 à 15:30",
+   "where": ""
+  },
+  "12251": {
+   "categories": [
+    "Expo"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Visite Mon Précieux... \"Le fabuleux trésor de la basilique\"",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12251",
+   "when": "15 janvier 2027 à 15:30",
+   "where": ""
+  },
+  "12252": {
+   "categories": [
+    "Expo"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Le musée des Arts Précieux en cinq chefs-d'oeuvre",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12252",
+   "when": "17 janvier 2027 à 15:30",
+   "where": ""
+  },
+  "12257": {
+   "categories": [
+    "Citoyen.ne"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Voeux du Maire",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12257",
+   "when": "9 janvier 2027 à 11:30",
+   "where": ""
+  },
+  "12260": {
+   "categories": [
+    "Conférence / Rencontre"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Tout public - Face à la canicule : vers des logements à adapter - Conférence",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12260",
+   "when": "13 janvier 2027 à 17:30",
+   "where": ""
+  },
+  "12262": {
+   "categories": [
+    "Conférence / Rencontre"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Conférence sur la pollinisation et le rôle des abeilles",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12262",
+   "when": "16 janvier 2027 à 09:00",
+   "where": ""
+  },
+  "12298": {
+   "categories": [
+    "Nature / Environnement"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "La forêt à portée de rue : parcours botanique autour de l'exposition \"Bialowieza, la forêt vivante de Lech & Simona\"",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12298",
+   "when": "9 janvier 2027 à 10:00",
+   "where": ""
+  },
+  "12299": {
+   "categories": [
+    "Expo",
+    "Villes pour Tous"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Visite en LSF de l'exposition \"Minéraux, bien plus que des cailloux\"",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12299",
+   "when": "9 janvier 2027 à 10:30",
+   "where": ""
+  },
+  "12300": {
+   "categories": [
+    "Conférence / Rencontre",
+    "Nature / Environnement"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Rencontre : L’Humanité dépend de la biodiversité, et vous ?",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12300",
+   "when": "9 janvier 2027 à 14:30",
+   "where": ""
+  },
+  "12301": {
+   "categories": [
+    "Danse"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Spectacle de Danse",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12301",
+   "when": "16 janvier 2027 à 15:00",
+   "where": ""
+  },
+  "12302": {
+   "categories": [
+    "Expo"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Contre le \"blues\", la curiosité",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12302",
+   "when": "18 janvier 2027 à 11:00",
+   "where": ""
+  },
+  "12304": {
+   "categories": [
+    "Théâtre"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Les Miséraaables",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12304",
+   "when": "20 janvier 2027 à 19:00",
+   "where": ""
+  },
+  "12317": {
+   "categories": [
+    "Spectacle"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Spectacle \"Tentative d'épuisement\"",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12317",
+   "when": "6 janvier 2027 à 19:45",
+   "where": ""
+  },
+  "12321": {
+   "categories": [
+    "Activité de loisir"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Atelier de couture",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12321",
+   "when": "8 janvier 2027 à 14:00",
+   "where": ""
+  },
+  "12327": {
+   "categories": [
+    "Conférence / Rencontre"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Tout public - Aides financières pour la rénovation énergétique - Webinaire",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12327",
+   "when": "14 janvier 2027 à 12:30",
+   "where": ""
+  },
+  "12362": {
+   "categories": [
+    "Atelier / Formation"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Aide numérique personnalisée",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12362",
+   "when": "9 janvier 2027 à 10:00",
+   "where": ""
+  },
+  "12363": {
+   "categories": [
+    "Atelier / Formation"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Aide numérique personnalisée",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12363",
+   "when": "9 janvier 2027 à 11:00",
+   "where": ""
+  },
+  "12364": {
+   "categories": [
+    "Conférence / Rencontre"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Masterclass",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12364",
+   "when": "16 janvier 2027 à 09:00",
+   "where": ""
+  },
+  "12366": {
+   "categories": [
+    "Evènement sportif"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Jeudi 31 décembre : une surprise vous attend !",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12366",
+   "when": "31 décembre 2026",
+   "where": ""
+  },
+  "12433": {
+   "categories": [
+    "Citoyen.ne"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Réunion publique de quartier Pont des Demoiselles-Ormeau-Montaudran-La Terrasse- Malepère",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12433",
+   "when": "14 janvier 2027 à 19:00",
+   "where": ""
+  },
+  "12447": {
+   "categories": [
+    "Cinéma"
+   ],
+   "first_seen": "2026-12-23T13:17:14+01:00",
+   "start": "",
+   "title": "Projection du film « Vivant » de Yann Arthus-Bertrand",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12447",
+   "when": "18 janvier 2027 à 19:00",
+   "where": ""
+  },
   "1773": {
    "categories": [
     "Concert"
@@ -3154,15 +3195,6 @@
    "title": "FOREVER",
    "url": "https://jem.metropole.toulouse.fr/evenements/1773",
    "when": "4 février 2027 à 20:00",
-   "where": ""
-  },
-  "4215": {
-   "categories": [],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Collecte de sang",
-   "url": "https://jem.metropole.toulouse.fr/evenements/4215",
-   "when": "22 décembre 2026 à 09:00",
    "where": ""
   },
   "6285": {
@@ -4527,6 +4559,17 @@
    "start": "",
    "title": "Un sublime village de Noël avec 5 univers immersifs s'installe dans cette station à 2h de Toulouse !",
    "url": "https://www.lebonbon.fr/toulouse/news/angles-station-village-noel-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.lebonbon.fr/toulouse/news/eglise-toulouse-accueille-spectacle-immersif-geant-pendant-vacances-noel/": {
+   "categories": [
+    "News"
+   ],
+   "first_seen": "2026-12-22T18:00:00+00:00",
+   "start": "",
+   "title": "Cette église de Toulouse accueille un spectacle immersif géant pendant les vacances de Noël",
+   "url": "https://www.lebonbon.fr/toulouse/news/eglise-toulouse-accueille-spectacle-immersif-geant-pendant-vacances-noel/",
    "when": "",
    "where": ""
   },
