@@ -1,16 +1,5 @@
 {
  "Clutch": {
-  "186821": {
-   "categories": [
-    "Jeune public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-24T10:30:00+01:00",
-   "title": "LE FLOCON MAGIQUE",
-   "url": "https://clutchmag.fr/evenements/186821",
-   "when": "jeudi 24 décembre - 10h30",
-   "where": "Comédie de la Roseraie"
-  },
   "186822": {
    "categories": [
     "Jeune public"
@@ -75,17 +64,6 @@
    "title": "LE FLOCON MAGIQUE",
    "url": "https://clutchmag.fr/evenements/186827",
    "when": "mercredi 30 décembre - 10h30",
-   "where": "Comédie de la Roseraie"
-  },
-  "186828": {
-   "categories": [
-    "Jeune public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-24T15:00:00+01:00",
-   "title": "ALIX AU PAYS DES MYSTÈRES",
-   "url": "https://clutchmag.fr/evenements/186828",
-   "when": "jeudi 24 décembre - 15h",
    "where": "Comédie de la Roseraie"
   },
   "186829": {
@@ -189,17 +167,6 @@
    "when": "dimanche 3 janvier - 18h",
    "where": "Boulevard 36"
   },
-  "188829": {
-   "categories": [
-    "Jeu"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-24T18:00:00+01:00",
-   "title": "Quiz",
-   "url": "https://clutchmag.fr/evenements/188829",
-   "when": "jeudi 24 décembre - 18h",
-   "where": "Halles de la Cartoucherie"
-  },
   "188830": {
    "categories": [
     "Jeu"
@@ -209,6 +176,17 @@
    "title": "Quiz",
    "url": "https://clutchmag.fr/evenements/188830",
    "when": "jeudi 31 décembre - 18h",
+   "where": "Halles de la Cartoucherie"
+  },
+  "188831": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T18:00:00+01:00",
+   "title": "Quiz",
+   "url": "https://clutchmag.fr/evenements/188831",
+   "when": "jeudi 7 janvier - 18h",
    "where": "Halles de la Cartoucherie"
   },
   "189503": {
@@ -221,6 +199,17 @@
    "url": "https://clutchmag.fr/evenements/189503",
    "when": "jeudi 31 décembre - 20h",
    "where": "Théâtre Musical de Pibrac"
+  },
+  "190018": {
+   "categories": [
+    "Conférence art contemporain"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T18:00:00+01:00",
+   "title": "𝗜𝗻𝗶𝘁𝗶𝗮𝘁𝗶𝗼𝗻 𝗮̀ 𝗹'𝗮𝗿𝘁 𝗰𝗼𝗻𝘁𝗲𝗺𝗽𝗼𝗿𝗮𝗶𝗻 ✨ Cycle de conférence S𝘆𝗹𝘃𝗶𝗲 𝗖𝗼𝗿𝗿𝗼𝗹𝗲𝗿",
+   "url": "https://clutchmag.fr/evenements/190018",
+   "when": "jeudi 7 janvier - 18h",
+   "where": "Centre Culturel Bellegarde"
   },
   "190277": {
    "categories": [
@@ -321,17 +310,6 @@
    "when": "dimanche 27 décembre - 19h",
    "where": "Les Halles Cobalt"
   },
-  "190609": {
-   "categories": [
-    "Humour"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-24T19:30:00+01:00",
-   "title": "BRIQUE Comedy Club",
-   "url": "https://clutchmag.fr/evenements/190609",
-   "when": "jeudi 24 décembre - 19h30",
-   "where": "Brique Comedy Club"
-  },
   "190610": {
    "categories": [
     "Humour"
@@ -343,15 +321,15 @@
    "when": "jeudi 31 décembre - 19h30",
    "where": "Brique Comedy Club"
   },
-  "190665": {
+  "190611": {
    "categories": [
     "Humour"
    ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-24T21:00:00+01:00",
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T19:30:00+01:00",
    "title": "BRIQUE Comedy Club",
-   "url": "https://clutchmag.fr/evenements/190665",
-   "when": "jeudi 24 décembre - 21h",
+   "url": "https://clutchmag.fr/evenements/190611",
+   "when": "jeudi 7 janvier - 19h30",
    "where": "Brique Comedy Club"
   },
   "190666": {
@@ -363,6 +341,17 @@
    "title": "BRIQUE Comedy Club",
    "url": "https://clutchmag.fr/evenements/190666",
    "when": "jeudi 31 décembre - 21h",
+   "where": "Brique Comedy Club"
+  },
+  "190667": {
+   "categories": [
+    "Humour"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T21:00:00+01:00",
+   "title": "BRIQUE Comedy Club",
+   "url": "https://clutchmag.fr/evenements/190667",
+   "when": "jeudi 7 janvier - 21h",
    "where": "Brique Comedy Club"
   },
   "190721": {
@@ -419,17 +408,6 @@
    "url": "https://clutchmag.fr/evenements/190851",
    "when": "mardi 29 décembre - 20h30",
    "where": "Little O'Clock"
-  },
-  "190879": {
-   "categories": [
-    "Réveillon de Noël"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-24T20:00:00+01:00",
-   "title": "FÊTONS NOËL",
-   "url": "https://clutchmag.fr/evenements/190879",
-   "when": "jeudi 24 décembre - 20h",
-   "where": "Le Kalinka"
   },
   "190880": {
    "categories": [
@@ -543,19 +521,6 @@
    "url": "https://clutchmag.fr/evenements/191029",
    "when": "mardi 29 décembre - 19h30",
    "where": "Zénith"
-  },
-  "191100": {
-   "categories": [
-    "Comédie",
-    "Humour",
-    "Tout public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-24T17:00:00+01:00",
-   "title": "Sous le sapin... Les emmerdes!",
-   "url": "https://clutchmag.fr/evenements/191100",
-   "when": "jeudi 24 décembre - 17h",
-   "where": "Comédie de la Roseraie"
   },
   "191101": {
    "categories": [
@@ -756,18 +721,6 @@
    "when": "samedi 2 janvier - 21h",
    "where": "Betty Pop's"
   },
-  "191252": {
-   "categories": [
-    "Théâtre",
-    "jeune public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-24T11:00:00+01:00",
-   "title": "Gretel et Hansel",
-   "url": "https://clutchmag.fr/evenements/191252",
-   "when": "jeudi 24 décembre - 11h",
-   "where": "Théâtre du Grand Rond"
-  },
   "191253": {
    "categories": [
     "Théâtre"
@@ -878,6 +831,28 @@
    "when": "jeudi 31 décembre - 20h",
    "where": "L'Evasion"
   },
+  "191452": {
+   "categories": [
+    "écriture"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T14:00:00+01:00",
+   "title": "ATELIER ECRITURE CREATIVE",
+   "url": "https://clutchmag.fr/evenements/191452",
+   "when": "jeudi 7 janvier - 14h",
+   "where": "Centre culturel Saint Cyprien"
+  },
+  "191471": {
+   "categories": [
+    "Théâtre"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T20:30:00+01:00",
+   "title": "Mon chien stupide",
+   "url": "https://clutchmag.fr/evenements/191471",
+   "when": "jeudi 7 janvier - 20h30",
+   "where": "Théâtre du Chien Blanc"
+  },
   "191498": {
    "categories": [
     "Comédie musicale",
@@ -889,6 +864,39 @@
    "url": "https://clutchmag.fr/evenements/191498",
    "when": "mardi 5 janvier - 20h30",
    "where": "Casino Barrière"
+  },
+  "191505": {
+   "categories": [
+    "Théâtre Création"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T20:30:00+01:00",
+   "title": "BOULE A FACETTES / Lionel LATAPIE DI PIETRO",
+   "url": "https://clutchmag.fr/evenements/191505",
+   "when": "jeudi 7 janvier - 20h30",
+   "where": "Grenier Théâtre"
+  },
+  "191509": {
+   "categories": [
+    "Fable dystopique"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T20:30:00+01:00",
+   "title": "Grand manège - Stéphane Jaubertie",
+   "url": "https://clutchmag.fr/evenements/191509",
+   "when": "jeudi 7 janvier - 20h30",
+   "where": "Théâtre du Pavé"
+  },
+  "191518": {
+   "categories": [
+    "Théâtre d'improvisation"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T20:30:00+01:00",
+   "title": "Théâtre d'improvisation avec \"Impro Mojo\"",
+   "url": "https://clutchmag.fr/evenements/191518",
+   "when": "jeudi 7 janvier - 20h30",
+   "where": "Mojo Brewpub"
   },
   "191539": {
    "categories": [
@@ -912,6 +920,17 @@
    "when": "dimanche 3 janvier - 20h30",
    "where": "Centre Culturel des Minimes"
   },
+  "191603": {
+   "categories": [
+    "Conversation gratuit anglophones"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T16:00:00+01:00",
+   "title": "TEA TIME tandems Anglais et Français",
+   "url": "https://clutchmag.fr/evenements/191603",
+   "when": "jeudi 7 janvier - 16h",
+   "where": "Centre culturel – Théâtre des Mazades"
+  },
   "191607": {
    "categories": [
     "Ciné-concert"
@@ -923,6 +942,17 @@
    "when": "mardi 29 décembre - 20h",
    "where": "Zénith Toulouse Métropole"
   },
+  "191608": {
+   "categories": [
+    "Stand up"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T20:30:00+01:00",
+   "title": "SOIRÉE STAND UP | FAIS MOI RIRE COMEDY CLUB",
+   "url": "https://clutchmag.fr/evenements/191608",
+   "when": "jeudi 7 janvier - 20h30",
+   "where": "The Petit London"
+  },
   "191632": {
    "categories": [
     "Folk"
@@ -933,6 +963,15 @@
    "url": "https://clutchmag.fr/evenements/191632",
    "when": "lundi 4 janvier - 20h",
    "where": "Frog & Rosbif"
+  },
+  "191637": {
+   "categories": [],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T20:00:00+01:00",
+   "title": "@La_therapie_d'_Emmanuel_Macron",
+   "url": "https://clutchmag.fr/evenements/191637",
+   "when": "jeudi 7 janvier - 20h",
+   "where": "Théâtre Sorano"
   },
   "191695": {
    "categories": [
@@ -971,6 +1010,19 @@
    "title": "Tinder surprise",
    "url": "https://clutchmag.fr/evenements/191697",
    "when": "mercredi 6 janvier - 20h",
+   "where": "Comédie de la Roseraie"
+  },
+  "191698": {
+   "categories": [
+    "Théâtre",
+    "Comédie",
+    "Tout public"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T20:00:00+01:00",
+   "title": "Tinder surprise",
+   "url": "https://clutchmag.fr/evenements/191698",
+   "when": "jeudi 7 janvier - 20h",
    "where": "Comédie de la Roseraie"
   },
   "191699": {
@@ -1080,6 +1132,17 @@
    "when": "mercredi 6 janvier - 19h30",
    "where": "La Cabane"
   },
+  "191795": {
+   "categories": [
+    "Soirée"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T19:00:00+01:00",
+   "title": "AMAP Arnaud Bernard - Théâtre Forum",
+   "url": "https://clutchmag.fr/evenements/191795",
+   "when": "jeudi 7 janvier - 19h",
+   "where": "L'Escabel"
+  },
   "191796": {
    "categories": [
     "Event"
@@ -1090,6 +1153,17 @@
    "url": "https://clutchmag.fr/evenements/191796",
    "when": "mercredi 6 janvier - 17h30",
    "where": "L'Escabel"
+  },
+  "191820": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T20:30:00+01:00",
+   "title": "Quiz",
+   "url": "https://clutchmag.fr/evenements/191820",
+   "when": "jeudi 7 janvier - 20h30",
+   "where": "Delicatessen"
   },
   "191839": {
    "categories": [
@@ -1102,6 +1176,19 @@
    "when": "mercredi 6 janvier - 20h32",
    "where": "Le Bijou"
   },
+  "191866": {
+   "categories": [
+    "Musique",
+    "danse",
+    "stand-up"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T19:00:00+01:00",
+   "title": "Ouverture du Festival Spirale #4",
+   "url": "https://clutchmag.fr/evenements/191866",
+   "when": "jeudi 7 janvier - 19h",
+   "where": "Centre culturel de quartier Saint Simon"
+  },
   "191873": {
    "categories": [
     "Vernissage"
@@ -1111,6 +1198,18 @@
    "title": "Ludette Berlu",
    "url": "https://clutchmag.fr/evenements/191873",
    "when": "mardi 5 janvier - 19h",
+   "where": "Boudu Pont"
+  },
+  "191874": {
+   "categories": [
+    "Jeu",
+    "soirée"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T20:30:00+01:00",
+   "title": "Quizz et bootyshake Remi",
+   "url": "https://clutchmag.fr/evenements/191874",
+   "when": "jeudi 7 janvier - 20h30",
    "where": "Boudu Pont"
   },
   "191921": {
@@ -1136,6 +1235,40 @@
    "url": "https://clutchmag.fr/evenements/191932",
    "when": "mercredi 6 janvier - 21h",
    "where": "Betty Pop's"
+  },
+  "191933": {
+   "categories": [
+    "Live",
+    "scène ouverte"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T21:00:00+01:00",
+   "title": "La jam de Betty Pop's",
+   "url": "https://clutchmag.fr/evenements/191933",
+   "when": "jeudi 7 janvier - 21h",
+   "where": "Betty Pop's"
+  },
+  "191949": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T21:00:00+01:00",
+   "title": "QUIZ",
+   "url": "https://clutchmag.fr/evenements/191949",
+   "when": "jeudi 7 janvier - 21h",
+   "where": "Marins d'Eau Douce (Ramonville)"
+  },
+  "191964": {
+   "categories": [
+    "Quiz musical"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T21:00:00+01:00",
+   "title": "Blindtest Sauvage - Blackshepherd",
+   "url": "https://clutchmag.fr/evenements/191964",
+   "when": "jeudi 7 janvier - 21h",
+   "where": "Café Ginette"
   },
   "191982": {
    "categories": [
@@ -1169,6 +1302,17 @@
    "title": "Stick in the wheels et Gaël Horellou",
    "url": "https://clutchmag.fr/evenements/192002",
    "when": "mercredi 6 janvier - 21h",
+   "where": "Le Taquin Jazz Club"
+  },
+  "192003": {
+   "categories": [
+    "Jazz"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T21:00:00+01:00",
+   "title": "Music Halle avec David Pautric",
+   "url": "https://clutchmag.fr/evenements/192003",
+   "when": "jeudi 7 janvier - 21h",
    "where": "Le Taquin Jazz Club"
   },
   "192018": {
@@ -1239,6 +1383,18 @@
    "when": "mercredi 6 janvier - 21h",
    "where": "Flashback Café"
   },
+  "192048": {
+   "categories": [
+    "Humour",
+    "live"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T19:30:00+01:00",
+   "title": "Boudu Comedy - Le Passage",
+   "url": "https://clutchmag.fr/evenements/192048",
+   "when": "jeudi 7 janvier - 19h30",
+   "where": "Flashback Café"
+  },
   "192051": {
    "categories": [
     "Mix",
@@ -1250,6 +1406,17 @@
    "url": "https://clutchmag.fr/evenements/192051",
    "when": "samedi 2 janvier - 22h",
    "where": "Flashback Café"
+  },
+  "192070": {
+   "categories": [
+    "Vernissage"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T19:00:00+01:00",
+   "title": "StreetArt + Djset",
+   "url": "https://clutchmag.fr/evenements/192070",
+   "when": "jeudi 7 janvier - 19h",
+   "where": "L'Engrenage"
   },
   "192077": {
    "categories": [
@@ -1428,6 +1595,39 @@
    "when": "samedi 2 janvier - 22h",
    "where": "Délirium Café"
   },
+  "192155": {
+   "categories": [
+    "Soirée"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T16:30:00+01:00",
+   "title": "Deli'tudiant",
+   "url": "https://clutchmag.fr/evenements/192155",
+   "when": "jeudi 7 janvier - 16h30",
+   "where": "Délirium Café"
+  },
+  "192169": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T20:00:00+01:00",
+   "title": "QUIZZ",
+   "url": "https://clutchmag.fr/evenements/192169",
+   "when": "jeudi 7 janvier - 20h",
+   "where": "LES 500"
+  },
+  "192177": {
+   "categories": [
+    "Vernissage"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "2027-01-07T19:00:00+01:00",
+   "title": "Expo Amélie Bimont",
+   "url": "https://clutchmag.fr/evenements/192177",
+   "when": "jeudi 7 janvier - 19h",
+   "where": "Centre Culturel des Minimes"
+  },
   "192178": {
    "categories": [
     "Spectacle"
@@ -1506,21 +1706,6 @@
    "url": "https://clutchmag.fr/evenements/192201",
    "when": "dimanche 3 janvier - 17h",
    "where": "Grande Halle (L'Union)"
-  },
-  "192206": {
-   "categories": [
-    "Aéroflorale",
-    "Contes d'hiver et Variés",
-    "Musique",
-    "Braséros",
-    "Machines à neige"
-   ],
-   "first_seen": "2026-12-24T13:25:09+01:00",
-   "start": "2026-12-24T10:00:00+01:00",
-   "title": "Le Noël d’Astérion : jusqu'au 3 janvier !",
-   "url": "https://clutchmag.fr/evenements/192206",
-   "when": "jeudi 24 décembre - 10h",
-   "where": "Halle de La Machine"
   }
  },
  "JEM": {
@@ -1555,17 +1740,6 @@
    "title": "La maison à remonter le temps",
    "url": "https://jem.metropole.toulouse.fr/evenements/10076",
    "when": "30 décembre 2026 à 11:00",
-   "where": ""
-  },
-  "10394": {
-   "categories": [
-    "Expo"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Visite guidée \"Mères et enfants : une histoire universelle\"",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10394",
-   "when": "24 décembre 2026 à 14:30",
    "where": ""
   },
   "10395": {
@@ -2040,17 +2214,6 @@
    "title": "Pause yoga adapté",
    "url": "https://jem.metropole.toulouse.fr/evenements/10444",
    "when": "22 janvier 2027 à 18:30",
-   "where": ""
-  },
-  "10556": {
-   "categories": [
-    "Expo"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "La religion en Gaule romaine [Visite flash]",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10556",
-   "when": "24 décembre 2026 à 11:30",
    "where": ""
   },
   "10558": {
@@ -2720,17 +2883,6 @@
    "when": "27 décembre 2026 à 21:05",
    "where": ""
   },
-  "12149": {
-   "categories": [
-    "Evènement solidaire"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Collecte de Sang",
-   "url": "https://jem.metropole.toulouse.fr/evenements/12149",
-   "when": "24 décembre 2026 à 14:00",
-   "where": ""
-  },
   "12150": {
    "categories": [
     "Spectacle",
@@ -2787,17 +2939,6 @@
    "when": "20 janvier 2027 à 16:00",
    "where": ""
   },
-  "12176": {
-   "categories": [
-    "Activité de loisir"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Viens rencontrer la Mère Noël et le Père Noël à l'Espace nautique",
-   "url": "https://jem.metropole.toulouse.fr/evenements/12176",
-   "when": "24 décembre 2026 à 08:55",
-   "where": ""
-  },
   "12187": {
    "categories": [
     "Concert"
@@ -2829,6 +2970,17 @@
    "title": "Vœux aux associations 2027",
    "url": "https://jem.metropole.toulouse.fr/evenements/12224",
    "when": "5 janvier 2027 à 19:00",
+   "where": ""
+  },
+  "12227": {
+   "categories": [
+    "Activité de loisir"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "",
+   "title": "Soirée jeux de société",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12227",
+   "when": "8 janvier 2027 à 18:30",
    "where": ""
   },
   "12230": {
@@ -4044,6 +4196,17 @@
    "when": "13 avril 2027",
    "where": ""
   },
+  "8381": {
+   "categories": [
+    "Concert"
+   ],
+   "first_seen": "2026-12-25T13:11:15+01:00",
+   "start": "",
+   "title": "Concert",
+   "url": "https://jem.metropole.toulouse.fr/evenements/8381",
+   "when": "14 janvier 2027 à 18:30",
+   "where": ""
+  },
   "8382": {
    "categories": [
     "Concert"
@@ -4283,17 +4446,6 @@
    "url": "https://jem.metropole.toulouse.fr/evenements/9925",
    "when": "13 janvier 2027 à 09:30",
    "where": ""
-  },
-  "9999": {
-   "categories": [
-    "Expo"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Découverte de l'exposition \"Gaulois mais Romains !\"",
-   "url": "https://jem.metropole.toulouse.fr/evenements/9999",
-   "when": "24 décembre 2026 à 14:00",
-   "where": ""
   }
  },
  "Le Bonbon": {
@@ -4404,17 +4556,6 @@
    "start": "",
    "title": "Top des meilleures idées de cadeaux de Noël à Toulouse !",
    "url": "https://www.lebonbon.fr/toulouse/les-tops-spots/top-idees-cadeaux-noel-styles-a-toulouse/",
-   "when": "",
-   "where": ""
-  },
-  "https://www.lebonbon.fr/toulouse/loisirs/castres-fete-lumieres-gratuite-toulouse/": {
-   "categories": [
-    "Loisirs"
-   ],
-   "first_seen": "2026-11-24T18:00:00+00:00",
-   "start": "",
-   "title": "Une incroyable fête des lumières gratuite débarque à 1h de Toulouse ce vendredi !",
-   "url": "https://www.lebonbon.fr/toulouse/loisirs/castres-fete-lumieres-gratuite-toulouse/",
    "when": "",
    "where": ""
   },
