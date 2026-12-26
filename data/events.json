@@ -1,16 +1,5 @@
 {
  "Clutch": {
-  "186822": {
-   "categories": [
-    "Jeune public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-25T10:30:00+01:00",
-   "title": "LE FLOCON MAGIQUE",
-   "url": "https://clutchmag.fr/evenements/186822",
-   "when": "vendredi 25 décembre - 10h30",
-   "where": "Comédie de la Roseraie"
-  },
   "186823": {
    "categories": [
     "Jeune public"
@@ -64,17 +53,6 @@
    "title": "LE FLOCON MAGIQUE",
    "url": "https://clutchmag.fr/evenements/186827",
    "when": "mercredi 30 décembre - 10h30",
-   "where": "Comédie de la Roseraie"
-  },
-  "186829": {
-   "categories": [
-    "Jeune public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-25T15:00:00+01:00",
-   "title": "ALIX AU PAYS DES MYSTÈRES",
-   "url": "https://clutchmag.fr/evenements/186829",
-   "when": "vendredi 25 décembre - 15h",
    "where": "Comédie de la Roseraie"
   },
   "186830": {
@@ -244,6 +222,17 @@
    "when": "samedi 26 décembre - 20h",
    "where": "Les Halles Cobalt"
   },
+  "190438": {
+   "categories": [
+    "Théâtre d'improvisation"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T20:00:00+01:00",
+   "title": "Les blue monkeys",
+   "url": "https://clutchmag.fr/evenements/190438",
+   "when": "vendredi 8 janvier - 20h",
+   "where": "Péniche (3 rue des f. Lumière)"
+  },
   "190480": {
    "categories": [
     "Théâtre"
@@ -354,17 +343,6 @@
    "when": "jeudi 7 janvier - 21h",
    "where": "Brique Comedy Club"
   },
-  "190721": {
-   "categories": [
-    "Humour"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-25T19:00:00+01:00",
-   "title": "BRIQUE Comedy Club",
-   "url": "https://clutchmag.fr/evenements/190721",
-   "when": "vendredi 25 décembre - 19h",
-   "where": "Brique Comedy Club"
-  },
   "190722": {
    "categories": [
     "Humour"
@@ -374,6 +352,17 @@
    "title": "BRIQUE Comedy Club",
    "url": "https://clutchmag.fr/evenements/190722",
    "when": "vendredi 1 janvier - 19h",
+   "where": "Brique Comedy Club"
+  },
+  "190723": {
+   "categories": [
+    "Humour"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T19:00:00+01:00",
+   "title": "BRIQUE Comedy Club",
+   "url": "https://clutchmag.fr/evenements/190723",
+   "when": "vendredi 8 janvier - 19h",
    "where": "Brique Comedy Club"
   },
   "190776": {
@@ -853,6 +842,17 @@
    "when": "jeudi 7 janvier - 20h30",
    "where": "Théâtre du Chien Blanc"
   },
+  "191472": {
+   "categories": [
+    "Théâtre"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T20:30:00+01:00",
+   "title": "Mon chien stupide",
+   "url": "https://clutchmag.fr/evenements/191472",
+   "when": "vendredi 8 janvier - 20h30",
+   "where": "Théâtre du Chien Blanc"
+  },
   "191498": {
    "categories": [
     "Comédie musicale",
@@ -874,6 +874,17 @@
    "title": "BOULE A FACETTES / Lionel LATAPIE DI PIETRO",
    "url": "https://clutchmag.fr/evenements/191505",
    "when": "jeudi 7 janvier - 20h30",
+   "where": "Grenier Théâtre"
+  },
+  "191506": {
+   "categories": [
+    "Théâtre Création"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T20:30:00+01:00",
+   "title": "BOULE A FACETTES / Lionel LATAPIE DI PIETRO",
+   "url": "https://clutchmag.fr/evenements/191506",
+   "when": "vendredi 8 janvier - 20h30",
    "where": "Grenier Théâtre"
   },
   "191509": {
@@ -920,6 +931,30 @@
    "when": "dimanche 3 janvier - 20h30",
    "where": "Centre Culturel des Minimes"
   },
+  "191546": {
+   "categories": [
+    "Ethio-jazz",
+    "Afro-beat",
+    "Latino"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T21:00:00+01:00",
+   "title": "FESTIVAL CUBA HOY! - ADDIS BLACK MAMBA",
+   "url": "https://clutchmag.fr/evenements/191546",
+   "when": "vendredi 8 janvier - 21h",
+   "where": "Le Taquin Jazz Club"
+  },
+  "191558": {
+   "categories": [
+    "Spectacle"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T12:00:00+01:00",
+   "title": "Show Devant",
+   "url": "https://clutchmag.fr/evenements/191558",
+   "when": "vendredi 8 janvier - 12h",
+   "where": "Cabaret Le Robinson"
+  },
   "191603": {
    "categories": [
     "Conversation gratuit anglophones"
@@ -953,6 +988,19 @@
    "when": "jeudi 7 janvier - 20h30",
    "where": "The Petit London"
   },
+  "191609": {
+   "categories": [
+    "Dark wave",
+    "Ebm",
+    "Goth"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T22:00:00+01:00",
+   "title": "FRIDAY I'M IN DARK | KONSTROY",
+   "url": "https://clutchmag.fr/evenements/191609",
+   "when": "vendredi 8 janvier - 22h",
+   "where": "The Petit London"
+  },
   "191632": {
    "categories": [
     "Folk"
@@ -972,6 +1020,37 @@
    "url": "https://clutchmag.fr/evenements/191637",
    "when": "jeudi 7 janvier - 20h",
    "where": "Théâtre Sorano"
+  },
+  "191638": {
+   "categories": [],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T20:00:00+01:00",
+   "title": "@La_therapie_d'_Emmanuel_Macron",
+   "url": "https://clutchmag.fr/evenements/191638",
+   "when": "vendredi 8 janvier - 20h",
+   "where": "Théâtre Sorano"
+  },
+  "191652": {
+   "categories": [
+    "Impro"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T21:00:00+01:00",
+   "title": "Sed Lex Univers",
+   "url": "https://clutchmag.fr/evenements/191652",
+   "when": "vendredi 8 janvier - 21h",
+   "where": "L'Astronef"
+  },
+  "191669": {
+   "categories": [
+    "Drum'n'bass"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T23:55:00+01:00",
+   "title": "Odde - Noiiske - Suz - Senua...",
+   "url": "https://clutchmag.fr/evenements/191669",
+   "when": "vendredi 8 janvier - 23h55",
+   "where": "Bikini"
   },
   "191695": {
    "categories": [
@@ -1050,6 +1129,19 @@
    "when": "dimanche 3 janvier - 15h",
    "where": "Comédie de la Roseraie"
   },
+  "191701": {
+   "categories": [
+    "Comédie",
+    "Humour",
+    "Tout public"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T21:00:00+01:00",
+   "title": "Faites l'apéro pas la guerre",
+   "url": "https://clutchmag.fr/evenements/191701",
+   "when": "vendredi 8 janvier - 21h",
+   "where": "Comédie de la Roseraie"
+  },
   "191740": {
    "categories": [
     "DJ",
@@ -1110,6 +1202,17 @@
    "when": "jeudi 31 décembre - 22h30",
    "where": "The Four Monkeys"
   },
+  "191750": {
+   "categories": [
+    "Concert Garage Punk / Oi HXC"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T20:00:00+01:00",
+   "title": "Concert GIFLE + SHELLSHOCK",
+   "url": "https://clutchmag.fr/evenements/191750",
+   "when": "vendredi 8 janvier - 20h",
+   "where": "La Mécanique des Fluides"
+  },
   "191751": {
    "categories": [
     "Session Irlandaise Musique Live"
@@ -1120,6 +1223,18 @@
    "url": "https://clutchmag.fr/evenements/191751",
    "when": "mercredi 6 janvier - 21h",
    "where": "La Mécanique des Fluides"
+  },
+  "191756": {
+   "categories": [
+    "Techno",
+    "Electro"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T22:00:00+01:00",
+   "title": "Jack de Marseille by Frankielanuit",
+   "url": "https://clutchmag.fr/evenements/191756",
+   "when": "vendredi 8 janvier - 22h",
+   "where": "Frankie la nuit / N8"
   },
   "191787": {
    "categories": [
@@ -1154,6 +1269,17 @@
    "when": "mercredi 6 janvier - 17h30",
    "where": "L'Escabel"
   },
+  "191807": {
+   "categories": [
+    "Rock"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T20:30:00+01:00",
+   "title": "Sons of Muddy x Mondoshawan",
+   "url": "https://clutchmag.fr/evenements/191807",
+   "when": "vendredi 8 janvier - 20h30",
+   "where": "Little O'Clock"
+  },
   "191820": {
    "categories": [
     "Jeu"
@@ -1174,6 +1300,17 @@
    "title": "Qu'ouis-je - Le Blind-Test Décalé",
    "url": "https://clutchmag.fr/evenements/191839",
    "when": "mercredi 6 janvier - 20h32",
+   "where": "Le Bijou"
+  },
+  "191840": {
+   "categories": [
+    "Soirée"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T20:32:00+01:00",
+   "title": "Le Lukaraoké",
+   "url": "https://clutchmag.fr/evenements/191840",
+   "when": "vendredi 8 janvier - 20h32",
    "where": "Le Bijou"
   },
   "191866": {
@@ -1212,6 +1349,28 @@
    "when": "jeudi 7 janvier - 20h30",
    "where": "Boudu Pont"
   },
+  "191875": {
+   "categories": [
+    "Mix"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T21:00:00+01:00",
+   "title": "Dj set Fily",
+   "url": "https://clutchmag.fr/evenements/191875",
+   "when": "vendredi 8 janvier - 21h",
+   "where": "Boudu Pont"
+  },
+  "191910": {
+   "categories": [
+    "Electro"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T23:55:00+01:00",
+   "title": "BADLANDS - UPRISING : MUTILATOR, DITHER, ERAIZED..",
+   "url": "https://clutchmag.fr/evenements/191910",
+   "when": "vendredi 8 janvier - 23h55",
+   "where": "Interference"
+  },
   "191921": {
    "categories": [
     "Balade",
@@ -1223,6 +1382,17 @@
    "url": "https://clutchmag.fr/evenements/191921",
    "when": "dimanche 3 janvier - 10h",
    "where": "Allées Jules Guesdes - Jardin des Plantes"
+  },
+  "191929": {
+   "categories": [
+    "THEATRE D'IMPROVISATION"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T21:00:00+01:00",
+   "title": "FUTURS DESIRABLES - LAMBDA IMPRO",
+   "url": "https://clutchmag.fr/evenements/191929",
+   "when": "vendredi 8 janvier - 21h",
+   "where": "La Petite Scène"
   },
   "191932": {
    "categories": [
@@ -1248,6 +1418,28 @@
    "when": "jeudi 7 janvier - 21h",
    "where": "Betty Pop's"
   },
+  "191934": {
+   "categories": [
+    "RnB & Dancehall"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T22:00:00+01:00",
+   "title": "Mamelle Bent",
+   "url": "https://clutchmag.fr/evenements/191934",
+   "when": "vendredi 8 janvier - 22h",
+   "where": "Betty Pop's"
+  },
+  "191948": {
+   "categories": [
+    "Bal"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T20:00:00+01:00",
+   "title": "¡Bailabal!",
+   "url": "https://clutchmag.fr/evenements/191948",
+   "when": "vendredi 8 janvier - 20h",
+   "where": "La Fabrica Flamenca"
+  },
   "191949": {
    "categories": [
     "Jeu"
@@ -1257,6 +1449,17 @@
    "title": "QUIZ",
    "url": "https://clutchmag.fr/evenements/191949",
    "when": "jeudi 7 janvier - 21h",
+   "where": "Marins d'Eau Douce (Ramonville)"
+  },
+  "191950": {
+   "categories": [
+    "Rock"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T21:00:00+01:00",
+   "title": "BLACK BURST",
+   "url": "https://clutchmag.fr/evenements/191950",
+   "when": "vendredi 8 janvier - 21h",
    "where": "Marins d'Eau Douce (Ramonville)"
   },
   "191964": {
@@ -1269,6 +1472,28 @@
    "url": "https://clutchmag.fr/evenements/191964",
    "when": "jeudi 7 janvier - 21h",
    "where": "Café Ginette"
+  },
+  "191965": {
+   "categories": [
+    "House"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T22:00:00+01:00",
+   "title": "Grant’écart",
+   "url": "https://clutchmag.fr/evenements/191965",
+   "when": "vendredi 8 janvier - 22h",
+   "where": "Café Ginette"
+  },
+  "191973": {
+   "categories": [
+    "Electro"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T20:30:00+01:00",
+   "title": "DJAM La maison bleue",
+   "url": "https://clutchmag.fr/evenements/191973",
+   "when": "vendredi 8 janvier - 20h30",
+   "where": "La Candela"
   },
   "191982": {
    "categories": [
@@ -1370,6 +1595,17 @@
    "title": "Quiz “Pouvoir” by Aline",
    "url": "https://clutchmag.fr/evenements/192034",
    "when": "mercredi 6 janvier - 20h30",
+   "where": "Le Vasco"
+  },
+  "192035": {
+   "categories": [
+    "Tech house to Bouncy"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T20:00:00+01:00",
+   "title": "Lucas Duharte DU'HOUSE",
+   "url": "https://clutchmag.fr/evenements/192035",
+   "when": "vendredi 8 janvier - 20h",
    "where": "Le Vasco"
   },
   "192047": {
@@ -1495,6 +1731,17 @@
    "when": "samedi 2 janvier - 22h",
    "where": "Bièrothèque (Muret)"
   },
+  "192104": {
+   "categories": [
+    "Mix"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T22:00:00+01:00",
+   "title": "DJ set",
+   "url": "https://clutchmag.fr/evenements/192104",
+   "when": "vendredi 8 janvier - 22h",
+   "where": "Bièrothèque (Muret)"
+  },
   "192112": {
    "categories": [
     "Mix"
@@ -1517,6 +1764,17 @@
    "when": "vendredi 1 janvier - 21h",
    "where": "La Bièrothèque Labège"
   },
+  "192118": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T21:00:00+01:00",
+   "title": "Vendredi, blind test",
+   "url": "https://clutchmag.fr/evenements/192118",
+   "when": "vendredi 8 janvier - 21h",
+   "where": "La Bièrothèque Labège"
+  },
   "192122": {
    "categories": [
     "Jeu"
@@ -1526,6 +1784,17 @@
    "title": "Vendredi, blind test",
    "url": "https://clutchmag.fr/evenements/192122",
    "when": "vendredi 1 janvier - 21h",
+   "where": "Bièrothèque (Corner-Ramblas)"
+  },
+  "192123": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T21:00:00+01:00",
+   "title": "Vendredi, blind test",
+   "url": "https://clutchmag.fr/evenements/192123",
+   "when": "vendredi 8 janvier - 21h",
    "where": "Bièrothèque (Corner-Ramblas)"
   },
   "192127": {
@@ -1548,6 +1817,17 @@
    "title": "Concert",
    "url": "https://clutchmag.fr/evenements/192129",
    "when": "vendredi 1 janvier - 19h30",
+   "where": "La Bièrothèque Gramont"
+  },
+  "192130": {
+   "categories": [
+    "Live"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T19:30:00+01:00",
+   "title": "Concert",
+   "url": "https://clutchmag.fr/evenements/192130",
+   "when": "vendredi 8 janvier - 19h30",
    "where": "La Bièrothèque Gramont"
   },
   "192134": {
@@ -1595,6 +1875,17 @@
    "when": "samedi 2 janvier - 22h",
    "where": "Délirium Café"
   },
+  "192147": {
+   "categories": [
+    "Mix"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T22:00:00+01:00",
+   "title": "DJ set",
+   "url": "https://clutchmag.fr/evenements/192147",
+   "when": "vendredi 8 janvier - 22h",
+   "where": "Délirium Café"
+  },
   "192155": {
    "categories": [
     "Soirée"
@@ -1605,6 +1896,17 @@
    "url": "https://clutchmag.fr/evenements/192155",
    "when": "jeudi 7 janvier - 16h30",
    "where": "Délirium Café"
+  },
+  "192167": {
+   "categories": [
+    "Electro"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T21:30:00+01:00",
+   "title": "Garosnow | Joris Delacroix - Matrakk - Mont Rouge - Asna",
+   "url": "https://clutchmag.fr/evenements/192167",
+   "when": "vendredi 8 janvier - 21h30",
+   "where": "Espace Angléo (Les Angles, 66)"
   },
   "192169": {
    "categories": [
@@ -1670,6 +1972,17 @@
    "title": "Traxxx",
    "url": "https://clutchmag.fr/evenements/192183",
    "when": "mercredi 6 janvier - 18h30",
+   "where": "La Grainerie"
+  },
+  "192184": {
+   "categories": [
+    "Cirque"
+   ],
+   "first_seen": "2026-12-26T12:39:31+01:00",
+   "start": "2027-01-08T20:30:00+01:00",
+   "title": "Traxxx",
+   "url": "https://clutchmag.fr/evenements/192184",
+   "when": "vendredi 8 janvier - 20h30",
    "where": "La Grainerie"
   },
   "192185": {
@@ -4589,17 +4902,6 @@
    "start": "",
    "title": "Cette église de Toulouse accueille un spectacle immersif géant pendant les vacances de Noël",
    "url": "https://www.lebonbon.fr/toulouse/news/eglise-toulouse-accueille-spectacle-immersif-geant-pendant-vacances-noel/",
-   "when": "",
-   "where": ""
-  },
-  "https://www.lebonbon.fr/toulouse/news/guinguette-hiver-dj-sets-concerts-gratuits-toulouse-ce-samedi/": {
-   "categories": [
-    "News"
-   ],
-   "first_seen": "2026-11-25T18:00:00+00:00",
-   "start": "",
-   "title": "Une guinguette d'hiver avec DJ sets et concerts gratuits s'installe à Toulouse dès ce samedi !",
-   "url": "https://www.lebonbon.fr/toulouse/news/guinguette-hiver-dj-sets-concerts-gratuits-toulouse-ce-samedi/",
    "when": "",
    "where": ""
   },
