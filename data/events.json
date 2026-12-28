@@ -1,16 +1,5 @@
 {
  "Clutch": {
-  "186824": {
-   "categories": [
-    "Jeune public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-27T10:30:00+01:00",
-   "title": "LE FLOCON MAGIQUE",
-   "url": "https://clutchmag.fr/evenements/186824",
-   "when": "dimanche 27 décembre - 10h30",
-   "where": "Comédie de la Roseraie"
-  },
   "186825": {
    "categories": [
     "Jeune public"
@@ -42,17 +31,6 @@
    "title": "LE FLOCON MAGIQUE",
    "url": "https://clutchmag.fr/evenements/186827",
    "when": "mercredi 30 décembre - 10h30",
-   "where": "Comédie de la Roseraie"
-  },
-  "186831": {
-   "categories": [
-    "Jeune public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-27T15:00:00+01:00",
-   "title": "ALIX AU PAYS DES MYSTÈRES",
-   "url": "https://clutchmag.fr/evenements/186831",
-   "when": "dimanche 27 décembre - 15h",
    "where": "Comédie de la Roseraie"
   },
   "186832": {
@@ -101,17 +79,6 @@
    "when": "lundi 4 janvier - 20h30",
    "where": "Betty Pop's"
   },
-  "188794": {
-   "categories": [
-    "Jeune public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-27T18:00:00+01:00",
-   "title": "Comedy club",
-   "url": "https://clutchmag.fr/evenements/188794",
-   "when": "dimanche 27 décembre - 18h",
-   "where": "Boulevard 36"
-  },
   "188795": {
    "categories": [
     "Jeune public"
@@ -121,6 +88,17 @@
    "title": "Comedy club",
    "url": "https://clutchmag.fr/evenements/188795",
    "when": "dimanche 3 janvier - 18h",
+   "where": "Boulevard 36"
+  },
+  "188796": {
+   "categories": [
+    "Jeune public"
+   ],
+   "first_seen": "2026-12-28T15:13:10+01:00",
+   "start": "2027-01-10T18:00:00+01:00",
+   "title": "Comedy club",
+   "url": "https://clutchmag.fr/evenements/188796",
+   "when": "dimanche 10 janvier - 18h",
    "where": "Boulevard 36"
   },
   "188830": {
@@ -144,6 +122,19 @@
    "url": "https://clutchmag.fr/evenements/188831",
    "when": "jeudi 7 janvier - 18h",
    "where": "Halles de la Cartoucherie"
+  },
+  "189495": {
+   "categories": [
+    "Danse",
+    "Musique",
+    "Espace public"
+   ],
+   "first_seen": "2026-12-28T15:13:10+01:00",
+   "start": "2027-01-10T18:00:00+01:00",
+   "title": "FanFare Future | isdaT x Music'Halle",
+   "url": "https://clutchmag.fr/evenements/189495",
+   "when": "dimanche 10 janvier - 18h",
+   "where": "Auditorium St-Pierre des Cuisines"
   },
   "189503": {
    "categories": [
@@ -222,6 +213,17 @@
    "when": "mercredi 6 janvier - 20h45",
    "where": "Le 9"
   },
+  "190484": {
+   "categories": [
+    ""
+   ],
+   "first_seen": "2026-12-28T15:13:10+01:00",
+   "start": "2027-01-10T18:00:00+01:00",
+   "title": "La VF Improvisée",
+   "url": "https://clutchmag.fr/evenements/190484",
+   "when": "dimanche 10 janvier - 18h",
+   "where": "Flashback Café"
+  },
   "190539": {
    "categories": [
     "Soirée plùmesque"
@@ -265,17 +267,6 @@
    "url": "https://clutchmag.fr/evenements/190562",
    "when": "jeudi 31 décembre - 18h45",
    "where": "Café Théâtre des 3T"
-  },
-  "190575": {
-   "categories": [
-    "BACHATA I VIENS SEUL-E OU A DEUX I DJ SET"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-27T19:00:00+01:00",
-   "title": "INITIATION GRATUITE BACHATA & SOIRÉE SOCIAL DJ SET I PERLINE & KAREN",
-   "url": "https://clutchmag.fr/evenements/190575",
-   "when": "dimanche 27 décembre - 19h",
-   "where": "Les Halles Cobalt"
   },
   "190610": {
    "categories": [
@@ -477,19 +468,6 @@
    "url": "https://clutchmag.fr/evenements/191029",
    "when": "mardi 29 décembre - 19h30",
    "where": "Zénith"
-  },
-  "191103": {
-   "categories": [
-    "Comédie",
-    "Humour",
-    "Tout public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-27T18:00:00+01:00",
-   "title": "Sous le sapin... Les emmerdes!",
-   "url": "https://clutchmag.fr/evenements/191103",
-   "when": "dimanche 27 décembre - 18h",
-   "where": "Comédie de la Roseraie"
   },
   "191104": {
    "categories": [
@@ -716,17 +694,6 @@
    "when": "mardi 29 décembre - 21h",
    "where": "Pirouette"
   },
-  "191348": {
-   "categories": [
-    "Scène ouverte"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-27T20:00:00+01:00",
-   "title": "Jam Session",
-   "url": "https://clutchmag.fr/evenements/191348",
-   "when": "dimanche 27 décembre - 20h",
-   "where": "Pirouette"
-  },
   "191359": {
    "categories": [
     "Soirée du Nouvel An"
@@ -836,6 +803,17 @@
    "title": "Grand manège - Stéphane Jaubertie",
    "url": "https://clutchmag.fr/evenements/191509",
    "when": "jeudi 7 janvier - 20h30",
+   "where": "Théâtre du Pavé"
+  },
+  "191511": {
+   "categories": [
+    "Table ronde"
+   ],
+   "first_seen": "2026-12-28T15:13:10+01:00",
+   "start": "2027-01-10T17:00:00+01:00",
+   "title": "Scandale au 18ème - Table ronde",
+   "url": "https://clutchmag.fr/evenements/191511",
+   "when": "dimanche 10 janvier - 17h",
    "where": "Théâtre du Pavé"
   },
   "191518": {
@@ -1188,6 +1166,19 @@
    "when": "samedi 9 janvier - 21h",
    "where": "Comédie de la Roseraie"
   },
+  "191703": {
+   "categories": [
+    "Comédie",
+    "Humour",
+    "Tout public"
+   ],
+   "first_seen": "2026-12-28T15:13:10+01:00",
+   "start": "2027-01-10T18:00:00+01:00",
+   "title": "Faites l'apéro pas la guerre",
+   "url": "https://clutchmag.fr/evenements/191703",
+   "when": "dimanche 10 janvier - 18h",
+   "where": "Comédie de la Roseraie"
+  },
   "191705": {
    "categories": [
     "Comédie",
@@ -1201,6 +1192,19 @@
    "when": "samedi 9 janvier - 10h30",
    "where": "Comédie de la Roseraie"
   },
+  "191706": {
+   "categories": [
+    "Comédie",
+    "Théâtre",
+    "Jeune Public"
+   ],
+   "first_seen": "2026-12-28T15:13:10+01:00",
+   "start": "2027-01-10T10:30:00+01:00",
+   "title": "Léo et les animaux enchantés",
+   "url": "https://clutchmag.fr/evenements/191706",
+   "when": "dimanche 10 janvier - 10h30",
+   "where": "Comédie de la Roseraie"
+  },
   "191707": {
    "categories": [
     "Comédie",
@@ -1212,6 +1216,19 @@
    "title": "Nos amis les dragons",
    "url": "https://clutchmag.fr/evenements/191707",
    "when": "samedi 9 janvier - 15h",
+   "where": "Comédie de la Roseraie"
+  },
+  "191708": {
+   "categories": [
+    "Comédie",
+    "Théâtre",
+    "Jeune Public"
+   ],
+   "first_seen": "2026-12-28T15:13:10+01:00",
+   "start": "2027-01-10T15:00:00+01:00",
+   "title": "Nos amis les dragons",
+   "url": "https://clutchmag.fr/evenements/191708",
+   "when": "dimanche 10 janvier - 15h",
    "where": "Comédie de la Roseraie"
   },
   "191740": {
@@ -1450,6 +1467,17 @@
    "title": "Les Fils de ta Mère",
    "url": "https://clutchmag.fr/evenements/191841",
    "when": "samedi 9 janvier - 21h",
+   "where": "Le Bijou"
+  },
+  "191842": {
+   "categories": [
+    "Danse"
+   ],
+   "first_seen": "2026-12-28T15:13:10+01:00",
+   "start": "2027-01-10T17:00:00+01:00",
+   "title": "Le Bal du Bijou avec les Fils de ta mère",
+   "url": "https://clutchmag.fr/evenements/191842",
+   "when": "dimanche 10 janvier - 17h",
    "where": "Le Bijou"
   },
   "191866": {
@@ -1699,6 +1727,17 @@
    "title": "Scène ouverte de goguettes",
    "url": "https://clutchmag.fr/evenements/191974",
    "when": "samedi 9 janvier - 20h30",
+   "where": "La Candela"
+  },
+  "191975": {
+   "categories": [
+    "Musique brésiliennes"
+   ],
+   "first_seen": "2026-12-28T15:13:10+01:00",
+   "start": "2027-01-10T15:00:00+01:00",
+   "title": "Roda de choro",
+   "url": "https://clutchmag.fr/evenements/191975",
+   "when": "dimanche 10 janvier - 15h",
    "where": "La Candela"
   },
   "191982": {
@@ -2406,28 +2445,6 @@
    "when": "30 décembre 2026 à 11:00",
    "where": ""
   },
-  "10398": {
-   "categories": [
-    "Expo"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "La visite générale : Un couvent devenu musée",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10398",
-   "when": "27 décembre 2026 à 11:00",
-   "where": ""
-  },
-  "10399": {
-   "categories": [
-    "Expo"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "La visite générale : Un couvent devenu musée",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10399",
-   "when": "27 décembre 2026 à 14:30",
-   "where": ""
-  },
   "10400": {
    "categories": [
     "Expo"
@@ -2582,6 +2599,18 @@
    "when": "8 janvier 2027 à 16:30",
    "where": ""
   },
+  "10416": {
+   "categories": [
+    "Activité culturelle",
+    "Atelier / Formation"
+   ],
+   "first_seen": "2026-12-28T15:13:10+01:00",
+   "start": "",
+   "title": "Atelier modèle vivant",
+   "url": "https://jem.metropole.toulouse.fr/evenements/10416",
+   "when": "8 janvier 2027 à 18:30",
+   "where": ""
+  },
   "10417": {
    "categories": [
     "Activité de loisir"
@@ -2679,17 +2708,6 @@
    "title": "La visite générale : Un couvent devenu musée",
    "url": "https://jem.metropole.toulouse.fr/evenements/10427",
    "when": "14 janvier 2027 à 16:30",
-   "where": ""
-  },
-  "10428": {
-   "categories": [
-    "Expo"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Visite guidée \"Art roman\"",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10428",
-   "when": "15 janvier 2027 à 14:30",
    "where": ""
   },
   "10429": {
@@ -2835,28 +2853,6 @@
    "when": "22 janvier 2027 à 18:30",
    "where": ""
   },
-  "10560": {
-   "categories": [
-    "Expo"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "L'écriture dans l'Antiquité [Visite flash]",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10560",
-   "when": "27 décembre 2026 à 11:30",
-   "where": ""
-  },
-  "10561": {
-   "categories": [
-    "Expo"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Tous Romains... certains plus que d'autres [Visite flash]",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10561",
-   "when": "27 décembre 2026 à 15:30",
-   "where": ""
-  },
   "10563": {
    "categories": [
     "Expo"
@@ -2965,6 +2961,17 @@
    "title": "Regard sur les artistes femmes collection Centre Pompidou",
    "url": "https://jem.metropole.toulouse.fr/evenements/10919",
    "when": "16 janvier 2027 à 16:30",
+   "where": ""
+  },
+  "10920": {
+   "categories": [
+    "Concert"
+   ],
+   "first_seen": "2026-12-28T15:13:10+01:00",
+   "start": "",
+   "title": "Carte blanche à MUSIXPT",
+   "url": "https://jem.metropole.toulouse.fr/evenements/10920",
+   "when": "16 janvier 2027 à 20:00",
    "where": ""
   },
   "10921": {
@@ -3322,6 +3329,17 @@
    "when": "31 décembre 2026 à 22:30",
    "where": ""
   },
+  "11909": {
+   "categories": [
+    "Citoyen.ne"
+   ],
+   "first_seen": "2026-12-28T15:13:10+01:00",
+   "start": "",
+   "title": "Vœux du Maire",
+   "url": "https://jem.metropole.toulouse.fr/evenements/11909",
+   "when": "14 janvier 2027 à 18:30",
+   "where": ""
+  },
   "11910": {
    "categories": [
     "Concert"
@@ -3434,17 +3452,6 @@
    "title": "Forum Trajectoires",
    "url": "https://jem.metropole.toulouse.fr/evenements/12093",
    "when": "20 janvier 2027 à 09:00",
-   "where": ""
-  },
-  "12118": {
-   "categories": [
-    "Evènement sportif"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Stade Toulousain - RC Toulon",
-   "url": "https://jem.metropole.toulouse.fr/evenements/12118",
-   "when": "27 décembre 2026 à 21:05",
    "where": ""
   },
   "12150": {
@@ -3778,6 +3785,17 @@
    "title": "Aide numérique personnalisée",
    "url": "https://jem.metropole.toulouse.fr/evenements/12363",
    "when": "9 janvier 2027 à 11:00",
+   "where": ""
+  },
+  "12364": {
+   "categories": [
+    "Conférence / Rencontre"
+   ],
+   "first_seen": "2026-12-28T15:13:10+01:00",
+   "start": "",
+   "title": "Masterclass",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12364",
+   "when": "16 janvier 2027 à 09:00",
    "where": ""
   },
   "12366": {
