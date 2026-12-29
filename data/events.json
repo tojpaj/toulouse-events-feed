@@ -1,16 +1,5 @@
 {
  "Clutch": {
-  "186825": {
-   "categories": [
-    "Jeune public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-28T10:30:00+01:00",
-   "title": "LE FLOCON MAGIQUE",
-   "url": "https://clutchmag.fr/evenements/186825",
-   "when": "lundi 28 décembre - 10h30",
-   "where": "Comédie de la Roseraie"
-  },
   "186826": {
    "categories": [
     "Jeune public"
@@ -31,17 +20,6 @@
    "title": "LE FLOCON MAGIQUE",
    "url": "https://clutchmag.fr/evenements/186827",
    "when": "mercredi 30 décembre - 10h30",
-   "where": "Comédie de la Roseraie"
-  },
-  "186832": {
-   "categories": [
-    "Jeune public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-28T15:00:00+01:00",
-   "title": "ALIX AU PAYS DES MYSTÈRES",
-   "url": "https://clutchmag.fr/evenements/186832",
-   "when": "lundi 28 décembre - 15h",
    "where": "Comédie de la Roseraie"
   },
   "186833": {
@@ -447,17 +425,6 @@
    "when": "mercredi 30 décembre - 16h",
    "where": "Centre d'art Le Lait (Albi)"
   },
-  "191028": {
-   "categories": [
-    "Ciné-concert"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-28T20:00:00+01:00",
-   "title": "HARRY POTTER ET LE PRINCE DE SANG-MÊLÉ",
-   "url": "https://clutchmag.fr/evenements/191028",
-   "when": "lundi 28 décembre - 20h",
-   "where": "Zénith"
-  },
   "191029": {
    "categories": [
     "Tribute"
@@ -468,19 +435,6 @@
    "url": "https://clutchmag.fr/evenements/191029",
    "when": "mardi 29 décembre - 19h30",
    "where": "Zénith"
-  },
-  "191104": {
-   "categories": [
-    "Comédie",
-    "Humour",
-    "Tout public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-28T20:30:00+01:00",
-   "title": "Girl Power",
-   "url": "https://clutchmag.fr/evenements/191104",
-   "when": "lundi 28 décembre - 20h30",
-   "where": "Comédie de la Roseraie"
   },
   "191105": {
    "categories": [
@@ -571,17 +525,6 @@
    "when": "jeudi 31 décembre - 20h",
    "where": "Le Jardin de Lana"
   },
-  "191193": {
-   "categories": [
-    "Bingo loto quine"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-28T20:00:00+01:00",
-   "title": "Café Bingo",
-   "url": "https://clutchmag.fr/evenements/191193",
-   "when": "lundi 28 décembre - 20h",
-   "where": "Café de Toulouse"
-  },
   "191198": {
    "categories": [
     "Soul/r'n'b"
@@ -671,17 +614,6 @@
    "url": "https://clutchmag.fr/evenements/191323",
    "when": "jeudi 31 décembre - 17h",
    "where": "Studio 55"
-  },
-  "191329": {
-   "categories": [
-    "Jeu"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-28T20:00:00+01:00",
-   "title": "Burger Quiz de Florian",
-   "url": "https://clutchmag.fr/evenements/191329",
-   "when": "lundi 28 décembre - 20h",
-   "where": "Cacahuète"
   },
   "191334": {
    "categories": [
@@ -964,6 +896,17 @@
    "title": "Open Mic",
    "url": "https://clutchmag.fr/evenements/191632",
    "when": "lundi 4 janvier - 20h",
+   "where": "Frog & Rosbif"
+  },
+  "191633": {
+   "categories": [
+    "Folk"
+   ],
+   "first_seen": "2026-12-29T14:29:40+01:00",
+   "start": "2027-01-11T20:00:00+01:00",
+   "title": "Open Mic",
+   "url": "https://clutchmag.fr/evenements/191633",
+   "when": "lundi 11 janvier - 20h",
    "where": "Frog & Rosbif"
   },
   "191637": {
@@ -1539,6 +1482,17 @@
    "when": "samedi 9 janvier - 22h",
    "where": "Boudu Pont"
   },
+  "191887": {
+   "categories": [
+    "Poésie"
+   ],
+   "first_seen": "2026-12-29T14:29:40+01:00",
+   "start": "2027-01-11T19:30:00+01:00",
+   "title": "LA POÉSIE C’EST LE PIED 2027 ~ Jour 1",
+   "url": "https://clutchmag.fr/evenements/191887",
+   "when": "lundi 11 janvier - 19h30",
+   "where": "Cave Po'"
+  },
   "191907": {
    "categories": [
     "Soirée"
@@ -1639,6 +1593,17 @@
    "title": "Malchance aux chansons",
    "url": "https://clutchmag.fr/evenements/191935",
    "when": "samedi 9 janvier - 21h",
+   "where": "Betty Pop's"
+  },
+  "191936": {
+   "categories": [
+    "Bingo Drag"
+   ],
+   "first_seen": "2026-12-29T14:29:40+01:00",
+   "start": "2027-01-11T20:00:00+01:00",
+   "title": "Betty Culture Club",
+   "url": "https://clutchmag.fr/evenements/191936",
+   "when": "lundi 11 janvier - 20h",
    "where": "Betty Pop's"
   },
   "191948": {
@@ -1774,6 +1739,17 @@
    "title": "DJ No Breakfast",
    "url": "https://clutchmag.fr/evenements/191992",
    "when": "samedi 9 janvier - 20h",
+   "where": "Bear's House Toulouse"
+  },
+  "191993": {
+   "categories": [
+    "Stand-up"
+   ],
+   "first_seen": "2026-12-29T14:29:40+01:00",
+   "start": "2027-01-11T20:00:00+01:00",
+   "title": "Bear's Comedy Club",
+   "url": "https://clutchmag.fr/evenements/191993",
+   "when": "lundi 11 janvier - 20h",
    "where": "Bear's House Toulouse"
   },
   "192002": {
@@ -2000,6 +1976,17 @@
    "when": "lundi 4 janvier - 19h",
    "where": "La Bièrothèque Labège"
   },
+  "192078": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-29T14:29:40+01:00",
+   "start": "2027-01-11T19:00:00+01:00",
+   "title": "Quiz",
+   "url": "https://clutchmag.fr/evenements/192078",
+   "when": "lundi 11 janvier - 19h",
+   "where": "La Bièrothèque Labège"
+  },
   "192082": {
    "categories": [
     "Jeu"
@@ -2009,6 +1996,17 @@
    "title": "Quiz",
    "url": "https://clutchmag.fr/evenements/192082",
    "when": "lundi 4 janvier - 19h",
+   "where": "La Bièrothèque Gramont"
+  },
+  "192083": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-29T14:29:40+01:00",
+   "start": "2027-01-11T19:00:00+01:00",
+   "title": "Quiz",
+   "url": "https://clutchmag.fr/evenements/192083",
+   "when": "lundi 11 janvier - 19h",
    "where": "La Bièrothèque Gramont"
   },
   "192087": {
@@ -2197,6 +2195,18 @@
    "title": "La Jam du Deli",
    "url": "https://clutchmag.fr/evenements/192134",
    "when": "lundi 4 janvier - 20h",
+   "where": "Délirium Café"
+  },
+  "192135": {
+   "categories": [
+    "Scène ouverte",
+    "live"
+   ],
+   "first_seen": "2026-12-29T14:29:40+01:00",
+   "start": "2027-01-11T20:00:00+01:00",
+   "title": "La Jam du Deli",
+   "url": "https://clutchmag.fr/evenements/192135",
+   "when": "lundi 11 janvier - 20h",
    "where": "Délirium Café"
   },
   "192139": {
@@ -2445,50 +2455,6 @@
    "when": "30 décembre 2026 à 11:00",
    "where": ""
   },
-  "10400": {
-   "categories": [
-    "Expo"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Le musée à petits pas (dès 2 ans - sans réservation)",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10400",
-   "when": "28 décembre 2026 à 14:00",
-   "where": ""
-  },
-  "10401": {
-   "categories": [
-    "Expo"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Visite guidée \"Le voyage : paysage et géographie\"",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10401",
-   "when": "28 décembre 2026 à 14:30",
-   "where": ""
-  },
-  "10402": {
-   "categories": [
-    "Atelier / Formation"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Le musée à petits pas",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10402",
-   "when": "28 décembre 2026 à 16:00",
-   "where": ""
-  },
-  "10403": {
-   "categories": [
-    "Activité culturelle"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "La visite générale : Un couvent devenu musée",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10403",
-   "when": "28 décembre 2026 à 16:30",
-   "where": ""
-  },
   "10404": {
    "categories": [
     "Activité de loisir"
@@ -2708,6 +2674,17 @@
    "title": "La visite générale : Un couvent devenu musée",
    "url": "https://jem.metropole.toulouse.fr/evenements/10427",
    "when": "14 janvier 2027 à 16:30",
+   "where": ""
+  },
+  "10428": {
+   "categories": [
+    "Expo"
+   ],
+   "first_seen": "2026-12-29T14:29:40+01:00",
+   "start": "",
+   "title": "Visite guidée \"Art roman\"",
+   "url": "https://jem.metropole.toulouse.fr/evenements/10428",
+   "when": "15 janvier 2027 à 14:30",
    "where": ""
   },
   "10429": {
@@ -3064,17 +3041,6 @@
    "when": "15 janvier 2027 à 17:00",
    "where": ""
   },
-  "11119": {
-   "categories": [
-    "Expo"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Visite insolite interactive : les objets se réinventent",
-   "url": "https://jem.metropole.toulouse.fr/evenements/11119",
-   "when": "28 décembre 2026 à 15:00",
-   "where": ""
-  },
   "11124": {
    "categories": [
     "Spectacle"
@@ -3383,17 +3349,6 @@
    "title": "Conférence participative sur l'Open Dialogue ('OD\") et la pertinence des équipes mobiles",
    "url": "https://jem.metropole.toulouse.fr/evenements/11985",
    "when": "8 janvier 2027 à 18:30",
-   "where": ""
-  },
-  "11997": {
-   "categories": [
-    "Evènement solidaire"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Don du sang",
-   "url": "https://jem.metropole.toulouse.fr/evenements/11997",
-   "when": "28 décembre 2026 à 14:00",
    "where": ""
   },
   "11998": {
@@ -3787,17 +3742,6 @@
    "when": "9 janvier 2027 à 11:00",
    "where": ""
   },
-  "12364": {
-   "categories": [
-    "Conférence / Rencontre"
-   ],
-   "first_seen": "2026-12-28T15:13:10+01:00",
-   "start": "",
-   "title": "Masterclass",
-   "url": "https://jem.metropole.toulouse.fr/evenements/12364",
-   "when": "16 janvier 2027 à 09:00",
-   "where": ""
-  },
   "12366": {
    "categories": [
     "Evènement sportif"
@@ -4049,17 +3993,6 @@
    "title": "Rose Naggar-Tremblay",
    "url": "https://jem.metropole.toulouse.fr/evenements/6303",
    "when": "24 juin 2027 à 12:30",
-   "where": ""
-  },
-  "6630": {
-   "categories": [
-    "Concert"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "HARRY POTTER ET LE PRINCE DE SANG-MÊLÉ EN CINÉ-CONCERT",
-   "url": "https://jem.metropole.toulouse.fr/evenements/6630",
-   "when": "28 décembre 2026 à 20:00",
    "where": ""
   },
   "6631": {
@@ -4765,17 +4698,6 @@
    "title": "Sabaton",
    "url": "https://jem.metropole.toulouse.fr/evenements/7794",
    "when": "13 avril 2027",
-   "where": ""
-  },
-  "8381": {
-   "categories": [
-    "Concert"
-   ],
-   "first_seen": "2026-12-25T13:11:15+01:00",
-   "start": "",
-   "title": "Concert",
-   "url": "https://jem.metropole.toulouse.fr/evenements/8381",
-   "when": "14 janvier 2027 à 18:30",
    "where": ""
   },
   "8382": {
