@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build an RSS feed of Toulouse events (JEM, Clutch, Distorama, Démosphère,
-Ouvibrer dance nights, Brocabrac vide-greniers, Agenda Culturel) and local-magazine
+Ouvibrer dance nights, Brocabrac vide-greniers, Agenda Culturel, Marine à Toulouse, Maison
+Blanche, Le Taquin, Interference) and local-magazine
 articles (Toulouse Secret, Le Bonbon, Toulouseblog). Standard library only.
 
 If a source looks broken (nothing listed, sharp drop, many unparsable pages) its
@@ -26,12 +27,18 @@ ARTICLE_FEEDS = {
     "Toulouse Secret": "https://toulousesecret.com/feed/",
     "Le Bonbon": "https://rss.lebonbon.fr/feeds/toulouse",
     "Toulouseblog": "https://www.toulouseblog.fr/feed/",
+    "Boudu Pont": "https://www.boudupont.fr/feed/",
 }
 DISTORAMA = "https://distorama.neocities.org/"
 DEMOSPHERE = "https://toulouse.demosphere.net/events.ics"
 OUVIBRER = "https://ouvibrer.fr/soirees/salsa/toulouse"
 BROCABRAC = "https://brocabrac.fr/31/vide-grenier/"
 CULTUREL = "https://31.agendaculturel.fr/"
+MARINE = "https://marineatoulouse.fr/events/?ical=1"
+MAISON_BLANCHE = "https://cafe-maison-blanche.com/programmation/"
+TAQUIN = "https://www.le-taquin.fr/concerts-a-venir/"
+INTERFERENCE = "https://www.interference-toulouse.fr"
+MONTHS = ("janv", "févr", "mars", "avr", "mai", "juin", "juil", "août", "sept", "oct", "nov", "déc")
 AHEAD = 30     # look-ahead window for the calendar sources below
 KEEP_DAYS = 30  # how long articles stay after leaving the source feed
 DAYS = 14      # Clutch look-ahead window
@@ -201,8 +208,8 @@ def distorama_events():
     return out
 
 
-def demosphere_events():
-    feed = re.sub(r"\r?\n[ \t]", "", get(DEMOSPHERE))  # unfold wrapped iCalendar lines
+def calendar_events(address, category):
+    feed = re.sub(r"\r?\n[ \t]", "", get(address))  # unfold wrapped iCalendar lines
     out = []
     for block in feed.split("BEGIN:VEVENT")[1:]:
         fields = {}
@@ -213,11 +220,70 @@ def demosphere_events():
         stamp = fields.get("DTSTART", "")
         if not stamp or "SUMMARY" not in fields:
             continue
+        utc = stamp.endswith("Z")
         stamp = dt.datetime.strptime(stamp.rstrip("Z")[:15], "%Y%m%dT%H%M%S" if "T" in stamp else "%Y%m%d")
-        utc = fields["DTSTART"].endswith("Z")
         stamp = stamp.replace(tzinfo=dt.timezone.utc if utc else TZ).isoformat()
         out.append(entry(fields["UID"], fields["SUMMARY"], stamp, fields.get("LOCATION", ""),
-                         fields.get("URL", fields["UID"]), "Agenda militant"))
+                         fields.get("URL", fields["UID"]), category))
+    return out
+
+
+def demosphere_events():
+    return calendar_events(DEMOSPHERE, "Agenda militant")
+
+
+def marine_events():
+    return calendar_events(MARINE, "Sorties")
+
+
+def maison_blanche_date(page_text, today):
+    """"Mardi 5 janv. · 21h" has no year: take the next such date."""
+    m = re.search(r"(?:Lundi|Mardi|Mercredi|Jeudi|Vendredi|Samedi|Dimanche) (\d{1,2}) ([a-zûé]+)\.? · (\d{1,2})h(\d{2})?",
+                  page_text)
+    if not m:
+        return None
+    month = next(i for i, name in enumerate(MONTHS, 1) if m.group(2).startswith(name))
+    day = dt.date(today.year, month, int(m.group(1)))
+    if day < today - dt.timedelta(days=60):
+        day = day.replace(year=today.year + 1)
+    return f"{day.isoformat()}T{int(m.group(3)):02d}:{m.group(4) or '00'}"
+
+
+def maison_blanche_events():
+    links = dict.fromkeys(re.findall(r'href="(https://cafe-maison-blanche\.com/evenement/[^"]+)"', get(MAISON_BLANCHE)))
+    today, out = dt.datetime.now(TZ).date(), []
+    for url in links:
+        page = get(url)
+        title = text(first(r"<h1[^>]*>(.*?)</h1>", page))
+        stamp = maison_blanche_date(text(page), today)
+        if title and stamp:  # "programme to come" placeholders have no date
+            out.append(entry(url, title, stamp, "Maison Blanche, Arnaud Bernard", url, "Café associatif"))
+    return out
+
+
+def taquin_events():
+    """The concerts page carries its events as JSON objects inside a script."""
+    page, decoder, out = get(TAQUIN), json.JSONDecoder(), []
+    for match in re.finditer(r'\{"', page):
+        try:
+            node, _ = decoder.raw_decode(page, match.start())
+        except ValueError:
+            continue
+        if isinstance(node, dict) and {"title", "start", "permalink"} <= node.keys():
+            out.append(entry(node["permalink"], node["title"], node["start"][:16],  # local time, mislabelled +00:00
+                             "Le Taquin", node["permalink"], "Jazz"))
+    return out
+
+
+def interference_events():
+    links = dict.fromkeys(re.findall(r'href="(/event/[^"]+)"', get(INTERFERENCE + "/programmation/")))
+    out = []
+    for path in links:
+        page = get(INTERFERENCE + path)
+        title = html.unescape(first(r'<meta property="og:title" content="([^"]+)"', page)).rsplit(", ", 1)[0]
+        stamp = first(r"(20\d\d-\d\d-\d\dT\d\d:\d\d)", page)
+        if title and stamp:
+            out.append(entry(INTERFERENCE + path, title, stamp, "Interference", INTERFERENCE + path, "Club"))
     return out
 
 
@@ -339,7 +405,11 @@ def main():
                               ("Démosphère", demosphere_events, True),
                               ("Ouvibrer", ouvibrer_events, False),
                               ("Brocabrac", brocabrac_events, False),
-                              ("Agenda Culturel", culturel_events, False)):
+                              ("Agenda Culturel", culturel_events, False),
+                              ("Marine à Toulouse", marine_events, True),
+                              ("Maison Blanche", maison_blanche_events, False),
+                              ("Le Taquin", taquin_events, False),
+                              ("Interference", interference_events, False)):
         state[name], problem = listing(name, fetch, state.get(name, {}), today, now, once)
         if problem:
             problems.append(problem)
