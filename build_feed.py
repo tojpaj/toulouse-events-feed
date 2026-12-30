@@ -350,7 +350,7 @@ def mama_events():
 
 
 def datatourisme_events():
-    """Haute-Garonne events (not film screenings) and special markets nearby."""
+    """Everything on in Haute-Garonne in the window, and special markets nearby."""
     today = dt.datetime.now(TZ).date()
     first_day, last = today.isoformat(), (today + dt.timedelta(days=AHEAD)).isoformat()
     csv.field_size_limit(10 ** 8)
@@ -360,16 +360,13 @@ def datatourisme_events():
         for row in csv.DictReader(io.TextIOWrapper(response, encoding="utf-8-sig", newline="")):
             title, town = row["Nom_du_POI"], row["Code_postal_et_commune"]
             market = town[:2] in MARKET_DEPARTMENTS and SPECIAL_MARKET.search(title)
-            if not market and (town[:2] != "31" or "ScreeningEvent" in row["Categories_de_POI"]):
+            if not market and town[:2] != "31":
                 continue
             periods = sorted(p.split("<->") for p in row["Periodes_regroupees"].split("|") if "<->" in p)
             current = [(a, b) for a, b in periods if b >= first_day and a <= last]
             if not current:
                 continue
             begin, end = current[0]
-            # Long exhibitions already under way would fill the feed; markets are weekly, keep them.
-            if not market and begin < first_day and (dt.date.fromisoformat(end) - dt.date.fromisoformat(begin)).days > 7:
-                continue
             link = re.search(r"https?://[^|#<>\s]+", row["Contacts_du_POI"])
             url = link.group(0) if link else row["URI_ID_du_POI"]
             uid = f"{row['URI_ID_du_POI']}:{begin}"
