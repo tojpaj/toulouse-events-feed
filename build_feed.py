@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build an RSS feed of Toulouse events (JEM, Clutch, Distorama, Démosphère,
-Ouvibrer dance nights, Brocabrac vide-greniers) and local-magazine articles
-(Toulouse Secret, Le Bonbon). Standard library only.
+Ouvibrer dance nights, Brocabrac vide-greniers, Agenda Culturel) and local-magazine
+articles (Toulouse Secret, Le Bonbon, Toulouseblog). Standard library only.
 
 If a source looks broken (nothing listed, sharp drop, many unparsable pages) its
 last good events are kept, a warning item is added to the feed, and the exit code
@@ -25,11 +25,13 @@ CLUTCH = "https://clutchmag.fr"
 ARTICLE_FEEDS = {
     "Toulouse Secret": "https://toulousesecret.com/feed/",
     "Le Bonbon": "https://rss.lebonbon.fr/feeds/toulouse",
+    "Toulouseblog": "https://www.toulouseblog.fr/feed/",
 }
 DISTORAMA = "https://distorama.neocities.org/"
 DEMOSPHERE = "https://toulouse.demosphere.net/events.ics"
 OUVIBRER = "https://ouvibrer.fr/soirees/salsa/toulouse"
 BROCABRAC = "https://brocabrac.fr/31/vide-grenier/"
+CULTUREL = "https://31.agendaculturel.fr/"
 AHEAD = 30     # look-ahead window for the calendar sources below
 KEEP_DAYS = 30  # how long articles stay after leaving the source feed
 DAYS = 14      # Clutch look-ahead window
@@ -236,6 +238,15 @@ def brocabrac_events():
             for n in linked_data(BROCABRAC)]
 
 
+def culturel_events():
+    return [entry(n["url"], n["name"], n["startDate"], place(n), n["url"], "Culture")
+            for n in linked_data(CULTUREL) if n.get("url")]
+
+
+def title_key(event):
+    return re.sub(r"\W", "", event["title"].lower())
+
+
 def listing(name, fetch, old, today, now, once_per_title=False):
     """Read a whole calendar at once. Return (upcoming events, problem)."""
     last = (today + dt.timedelta(days=AHEAD)).isoformat()
@@ -327,7 +338,8 @@ def main():
     for name, fetch, once in (("Distorama", distorama_events, False),
                               ("Démosphère", demosphere_events, True),
                               ("Ouvibrer", ouvibrer_events, False),
-                              ("Brocabrac", brocabrac_events, False)):
+                              ("Brocabrac", brocabrac_events, False),
+                              ("Agenda Culturel", culturel_events, False)):
         state[name], problem = listing(name, fetch, state.get(name, {}), today, now, once)
         if problem:
             problems.append(problem)
@@ -335,6 +347,11 @@ def main():
         state[name], problem = articles(name, url, state.get(name, {}), now)
         if problem:
             problems.append(problem)
+    # Agenda Culturel overlaps the other calendars: drop titles already listed elsewhere.
+    seen = {title_key(e) for source, events in state.items() if source != "Agenda Culturel"
+            for e in events.values()}
+    state["Agenda Culturel"] = {k: e for k, e in state.get("Agenda Culturel", {}).items()
+                                if title_key(e) not in seen}
     state["Clutch"] = {i: e for i, e in state["Clutch"].items()
                        if not e["start"] or e["start"][:10] >= today.isoformat()}
     STATE.parent.mkdir(exist_ok=True)

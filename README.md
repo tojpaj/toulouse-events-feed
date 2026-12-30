@@ -4,8 +4,9 @@ Unofficial daily RSS feed of events listed on [JEM](https://jem.metropole.toulou
 [Clutch](https://clutchmag.fr/evenements), the gig calendar of the zine
 [Distorama](https://distorama.neocities.org), [Démosphère Toulouse](https://toulouse.demosphere.net),
 dance nights from [Ouvibrer](https://ouvibrer.fr/soirees/salsa/toulouse) and vide-greniers from
-[Brocabrac](https://brocabrac.fr/31/vide-grenier/), plus articles from the public feeds of
-[Toulouse Secret](https://toulousesecret.com) and [Le Bonbon](https://www.lebonbon.fr/toulouse/). Only
+[Brocabrac](https://brocabrac.fr/31/vide-grenier/), [Agenda Culturel](https://31.agendaculturel.fr/), plus articles from the public feeds of
+[Toulouse Secret](https://toulousesecret.com), [Le Bonbon](https://www.lebonbon.fr/toulouse/) and
+[Toulouseblog](https://www.toulouseblog.fr/). Only
 titles, dates, venues, categories and links are republished; the content belongs to those sites.
 
 Feed: https://tojpaj.github.io/toulouse-events-feed/events.xml
