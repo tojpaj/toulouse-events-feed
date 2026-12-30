@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Record new posts from the accounts in instagram_accounts.txt, using Apify.
 
-Only the account, date and link are kept: no captions or images, since the feed is public.
+Keeps the account, date, link and caption (the first line becomes the title). No images.
 Needs APIFY_TOKEN, or a logged-in `apify` CLI. Costs money on every run. Standard library only.
 
   python3 fetch_instagram.py --dry-run          show the request, spend nothing
@@ -23,6 +23,8 @@ MAX_USD = 0.75     # hard cap per run, enforced by Apify
 PER_ACCOUNT = 5    # posts
 DAYS = 7           # how far back one run looks
 KEEP_DAYS = 30     # how long a post stays in the feed
+TITLE = 90         # characters of the caption's first line used as the title
+TEXT = 2200        # Instagram's own caption limit
 
 
 def api(path, body=None):
@@ -50,6 +52,15 @@ def scrape(request):
     return run["status"], items
 
 
+def headline(caption):
+    """The caption's first line that says something, shortened."""
+    for line in caption.splitlines():
+        line = " ".join(line.split())
+        if any(c.isalnum() for c in line):
+            return line if len(line) <= TITLE else line[:TITLE].rsplit(" ", 1)[0] + "…"
+    return ""
+
+
 def merge(old, items, now):
     """Return (posts to keep, number of new ones). Posts older than KEEP_DAYS are dropped."""
     posts, new = dict(old), 0
@@ -65,7 +76,9 @@ def merge(old, items, now):
         # A joint post belongs to another account: name the followed one too.
         followed = (item.get("inputUrl") or "").rstrip("/").rsplit("/", 1)[-1]
         via = f" (via @{followed})" if followed and followed.lower() != user.lower() else ""
-        posts[url] = {"title": f"@{user}{via} posted on {posted:%d/%m}", "url": url, "when": "", "where": "",
+        caption = (item.get("caption") or "").strip()[:TEXT]
+        title = f"@{user}{via}: {headline(caption)}" if headline(caption) else f"@{user}{via} posted on {posted:%d/%m}"
+        posts[url] = {"title": title, "text": caption, "url": url, "when": "", "where": "",
                       "start": "", "categories": ["Instagram"], "posted": posted.isoformat(),
                       "first_seen": now.isoformat(timespec="seconds")}
     cutoff = now - dt.timedelta(days=KEEP_DAYS)

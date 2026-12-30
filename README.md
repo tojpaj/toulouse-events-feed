@@ -18,6 +18,6 @@ Feed: https://tojpaj.github.io/toulouse-events-feed/events.xml
 
 ## Instagram (not activated)
 
-`fetch_instagram.py` records new posts (account, date and link only) from `instagram_accounts.txt`
+`fetch_instagram.py` records new posts (account, date, link and caption) from `instagram_accounts.txt`
 through Apify, capped at $0.75 a run. To activate: add the repository secret `APIFY_TOKEN`, run the
 "Fetch Instagram posts" workflow once by hand, then uncomment its `schedule` lines.

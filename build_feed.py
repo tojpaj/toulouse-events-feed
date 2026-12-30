@@ -306,7 +306,7 @@ def rss(state, problems, now):
                       f"problem-{now[:10]}-{problem.split(':')[0]}", now, problem, []))
     for source, events in state.items():
         for e in events.values():
-            body = " | ".join(x for x in (e["when"], e["where"], ", ".join(e["categories"])) if x)
+            body = " | ".join(x for x in (e["when"], e["where"], ", ".join(e["categories"]), e.get("text")) if x)
             items.append((f"[{source}] {e['title']}", e["url"], e.get("guid", e["url"]),
                           e["first_seen"], body, e["categories"]))
     items.sort(key=lambda x: x[3], reverse=True)
