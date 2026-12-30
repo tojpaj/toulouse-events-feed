@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Build an RSS feed of Toulouse events (JEM, Clutch) and local-magazine articles
+"""Build an RSS feed of Toulouse events (JEM, Clutch, Distorama, Démosphère,
+Ouvibrer dance nights, Brocabrac vide-greniers) and local-magazine articles
 (Toulouse Secret, Le Bonbon). Standard library only.
 
 If a source looks broken (nothing listed, sharp drop, many unparsable pages) its
@@ -25,6 +26,11 @@ ARTICLE_FEEDS = {
     "Toulouse Secret": "https://toulousesecret.com/feed/",
     "Le Bonbon": "https://rss.lebonbon.fr/feeds/toulouse",
 }
+DISTORAMA = "https://distorama.neocities.org/"
+DEMOSPHERE = "https://toulouse.demosphere.net/events.ics"
+OUVIBRER = "https://ouvibrer.fr/soirees/salsa/toulouse"
+BROCABRAC = "https://brocabrac.fr/31/vide-grenier/"
+AHEAD = 30     # look-ahead window for the calendar sources below
 KEEP_DAYS = 30  # how long articles stay after leaving the source feed
 DAYS = 14      # Clutch look-ahead window
 DELAY = 0.5    # seconds between requests
@@ -132,6 +138,130 @@ def refresh(name, list_ids, fetch, old, now):
     return events, ""
 
 
+def local(stamp):
+    """ISO date or datetime (UTC or offset) to Toulouse time: (date, "HH:MM" or "")."""
+    if len(stamp) <= 10:
+        return dt.date.fromisoformat(stamp), ""
+    moment = dt.datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+    moment = moment.astimezone(TZ) if moment.tzinfo else moment
+    return moment.date(), moment.strftime("%H:%M")
+
+
+def entry(uid, title, stamp, where, url, category):
+    day, time_ = local(stamp)
+    return {"id": uid, "title": text(title), "start": day.isoformat(),
+            "when": day.strftime("%d/%m/%Y") + (f" {time_}" if time_ else ""),
+            "where": text(where), "categories": [category], "url": url, "guid": uid}
+
+
+def linked_data(url):
+    """Every schema.org object with a name and startDate in a page's JSON-LD."""
+    found = []
+
+    def walk(node):
+        if isinstance(node, dict):
+            if "startDate" in node and "name" in node:
+                found.append(node)
+            for value in node.values():
+                walk(value)
+        elif isinstance(node, list):
+            for value in node:
+                walk(value)
+
+    for block in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', get(url), re.S):
+        try:
+            walk(json.loads(block))
+        except ValueError:
+            pass
+    return found
+
+
+def place(node):
+    where = node.get("location")
+    if not isinstance(where, dict):
+        return ""
+    address = where.get("address")
+    town = address.get("addressLocality", "") if isinstance(address, dict) else ""
+    name = where.get("name", "")
+    return name if name == town else ", ".join(x for x in (name, town) if x)
+
+
+def distorama_events():
+    out = []
+    for day in json.loads(get(DISTORAMA + "events.json")):
+        for e in day["events"]:
+            hour = re.search(r"\b(\d{1,2})h(\d{2})?", e.get("details", ""))
+            stamp = day["date"]
+            if hour and int(hour.group(1)) < 24:
+                stamp += f"T{int(hour.group(1)):02d}:{hour.group(2) or '00'}"
+            uid = f"distorama:{day['date']}:{e['desc']}"
+            out.append(entry(uid, e["desc"], stamp, e.get("details", ""), DISTORAMA, "Concerts indé"))
+    return out
+
+
+def demosphere_events():
+    feed = re.sub(r"\r?\n[ \t]", "", get(DEMOSPHERE))  # unfold wrapped iCalendar lines
+    out = []
+    for block in feed.split("BEGIN:VEVENT")[1:]:
+        fields = {}
+        for line in block.split("END:VEVENT")[0].splitlines():
+            key, _, value = line.partition(":")
+            value = value.replace("\\n", " ").replace("\\,", ",").replace("\\;", ";")
+            fields[key.split(";")[0]] = value
+        stamp = fields.get("DTSTART", "")
+        if not stamp or "SUMMARY" not in fields:
+            continue
+        stamp = dt.datetime.strptime(stamp.rstrip("Z")[:15], "%Y%m%dT%H%M%S" if "T" in stamp else "%Y%m%d")
+        utc = fields["DTSTART"].endswith("Z")
+        stamp = stamp.replace(tzinfo=dt.timezone.utc if utc else TZ).isoformat()
+        out.append(entry(fields["UID"], fields["SUMMARY"], stamp, fields.get("LOCATION", ""),
+                         fields.get("URL", fields["UID"]), "Agenda militant"))
+    return out
+
+
+def ouvibrer_events():
+    out = []
+    for n in linked_data(OUVIBRER):
+        title = n["name"]
+        lesson = re.match(r"\s*(nouveaux?\s+)?(cours|stage)", title, re.I)
+        if lesson and not re.search(r"soir[ée]e|pratica", title, re.I):
+            continue
+        out.append(entry(n["url"], title, n["startDate"], place(n), n["url"], "Danse"))
+    return out
+
+
+def brocabrac_events():
+    # A recurring market keeps one url; its @id carries the date.
+    return [entry(n.get("@id") or n["url"], n["name"], n["startDate"], place(n), n["url"], "Vide-grenier")
+            for n in linked_data(BROCABRAC)]
+
+
+def listing(name, fetch, old, today, now, once_per_title=False):
+    """Read a whole calendar at once. Return (upcoming events, problem)."""
+    last = (today + dt.timedelta(days=AHEAD)).isoformat()
+    first_day = today.isoformat()
+    upcoming_old = {k: e for k, e in old.items() if e["start"] >= first_day}
+    try:
+        found = fetch()
+    except Exception as e:
+        return upcoming_old, f"{name}: could not read the calendar ({e})"
+    if not found:
+        return upcoming_old, f"{name}: no events found, the page layout may have changed"
+    events, titles = {}, set()
+    for e in sorted(found, key=lambda e: e["start"]):
+        if not first_day <= e["start"] <= last or not e["title"]:
+            continue
+        if once_per_title:  # weekly drop-ins would otherwise repeat for the whole window
+            if e["title"] in titles:
+                continue
+            titles.add(e["title"])
+        uid = e.pop("id")
+        e["first_seen"] = old.get(uid, {}).get("first_seen") or now
+        events[uid] = e
+    print(f"{name}: {len(events)} in the next {AHEAD} days")
+    return events, ""
+
+
 def articles(name, url, old, now):
     """Merge a publisher's own RSS feed. Return (articles, problem)."""
     try:
@@ -165,7 +295,8 @@ def rss(state, problems, now):
     for source, events in state.items():
         for e in events.values():
             body = " | ".join(x for x in (e["when"], e["where"], ", ".join(e["categories"])) if x)
-            items.append((f"[{source}] {e['title']}", e["url"], e["url"], e["first_seen"], body, e["categories"]))
+            items.append((f"[{source}] {e['title']}", e["url"], e.get("guid", e["url"]),
+                          e["first_seen"], body, e["categories"]))
     items.sort(key=lambda x: x[3], reverse=True)
     out = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0"><channel>',
            "<title>Toulouse events and news</title>",
@@ -191,6 +322,13 @@ def main():
     for name, list_ids, fetch in (("JEM", jem_ids, jem_event),
                                   ("Clutch", lambda: clutch_ids(today), clutch_event)):
         state[name], problem = refresh(name, list_ids, fetch, state.get(name, {}), now)
+        if problem:
+            problems.append(problem)
+    for name, fetch, once in (("Distorama", distorama_events, False),
+                              ("Démosphère", demosphere_events, True),
+                              ("Ouvibrer", ouvibrer_events, False),
+                              ("Brocabrac", brocabrac_events, False)):
+        state[name], problem = listing(name, fetch, state.get(name, {}), today, now, once)
         if problem:
             problems.append(problem)
     for name, url in ARTICLE_FEEDS.items():
