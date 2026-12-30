@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
 """Build an RSS feed of Toulouse events (JEM, Clutch, Distorama, Démosphère,
 Ouvibrer dance nights, Brocabrac vide-greniers, Agenda Culturel, Marine à Toulouse, Maison
-Blanche, Le Taquin, Interference, La Candela, Mama Shelter) and local-magazine
+Blanche, Le Taquin, Interference, La Candela, Mama Shelter, DATAtourisme) and local-magazine
 articles (Toulouse Secret, Le Bonbon, Toulouseblog). Standard library only.
 
 If a source looks broken (nothing listed, sharp drop, many unparsable pages) its
 last good events are kept, a warning item is added to the feed, and the exit code
 is 1 so the scheduled run is reported as failed.
 """
+import csv
 import datetime as dt
 import html
+import io
 import json
 import pathlib
 import re
@@ -41,6 +43,10 @@ TAQUIN = "https://www.le-taquin.fr/concerts-a-venir/"
 INTERFERENCE = "https://www.interference-toulouse.fr"
 CANDELA = "https://www.lacandelatoulouse.com"
 MAMA = "https://fr.mamashelter.com/toulouse/agenda/"
+# National events file fed by the tourist offices (Licence Ouverte), updated daily, about 115 MB.
+DATATOURISME = "https://www.data.gouv.fr/api/1/datasets/r/2c6023f2-ffce-4c1a-9728-bdc020e463b5"
+MARKET_DEPARTMENTS = ("09", "32", "46", "81", "82", "87")  # searched for special markets only
+SPECIAL_MARKET = re.compile(r"march[ée].*(truffe|porcelaine)|truffe.*march|vaisselle|d[ée]ballage", re.I)
 MONTHS = ("janv", "févr", "mars", "avr", "mai", "juin", "juil", "août", "sept", "oct", "nov", "déc")
 AHEAD = 30     # look-ahead window for the calendar sources below
 KEEP_DAYS = 30  # how long articles stay after leaving the source feed
@@ -339,6 +345,39 @@ def mama_events():
     return out
 
 
+def datatourisme_events():
+    """Haute-Garonne events (not film screenings) and special markets nearby."""
+    today = dt.datetime.now(TZ).date()
+    first_day, last = today.isoformat(), (today + dt.timedelta(days=AHEAD)).isoformat()
+    csv.field_size_limit(10 ** 8)
+    req = urllib.request.Request(DATATOURISME, headers={"User-Agent": "toulouse-events-feed/1.0"})
+    out = []
+    with urllib.request.urlopen(req, timeout=120) as response:
+        for row in csv.DictReader(io.TextIOWrapper(response, encoding="utf-8-sig", newline="")):
+            title, town = row["Nom_du_POI"], row["Code_postal_et_commune"]
+            market = town[:2] in MARKET_DEPARTMENTS and SPECIAL_MARKET.search(title)
+            if not market and (town[:2] != "31" or "ScreeningEvent" in row["Categories_de_POI"]):
+                continue
+            periods = sorted(p.split("<->") for p in row["Periodes_regroupees"].split("|") if "<->" in p)
+            current = [(a, b) for a, b in periods if b >= first_day and a <= last]
+            if not current:
+                continue
+            begin, end = current[0]
+            # Long exhibitions already under way would fill the feed; markets are weekly, keep them.
+            if not market and begin < first_day and (dt.date.fromisoformat(end) - dt.date.fromisoformat(begin)).days > 7:
+                continue
+            link = re.search(r"https?://[^|#<>\s]+", row["Contacts_du_POI"])
+            url = link.group(0) if link else row["URI_ID_du_POI"]
+            uid = f"{row['URI_ID_du_POI']}:{begin}"
+            event = entry(uid, title, begin, town.split("#")[-1], url, "Marché" if market else "Office de tourisme")
+            if end > begin:
+                event["when"] += f" au {dt.date.fromisoformat(end):%d/%m/%Y}"
+            event["start"] = max(begin, first_day)
+            event["categories"].append(row["Createur_de_la_donnee"].title())  # the licence asks for credit
+            out.append(event)
+    return out
+
+
 def title_key(event):
     return re.sub(r"\W", "", event["title"].lower())
 
@@ -441,7 +480,8 @@ def main():
                               ("Le Taquin", taquin_events, False),
                               ("Interference", interference_events, False),
                               ("La Candela", candela_events, False),
-                              ("Mama Shelter", mama_events, False)):
+                              ("Mama Shelter", mama_events, False),
+                              ("DATAtourisme", datatourisme_events, False)):
         state[name], problem = listing(name, fetch, state.get(name, {}), today, now, once)
         if problem:
             problems.append(problem)
@@ -449,11 +489,11 @@ def main():
         state[name], problem = articles(name, url, state.get(name, {}), now)
         if problem:
             problems.append(problem)
-    # Agenda Culturel overlaps the other calendars: drop titles already listed elsewhere.
-    seen = {title_key(e) for source, events in state.items() if source != "Agenda Culturel"
-            for e in events.values()}
-    state["Agenda Culturel"] = {k: e for k, e in state.get("Agenda Culturel", {}).items()
-                                if title_key(e) not in seen}
+    # These two overlap the other calendars: drop titles already listed elsewhere.
+    for broad in ("Agenda Culturel", "DATAtourisme"):
+        seen = {title_key(e) for source, events in state.items() if source != broad
+                for e in events.values()}
+        state[broad] = {k: e for k, e in state.get(broad, {}).items() if title_key(e) not in seen}
     state["Clutch"] = {i: e for i, e in state["Clutch"].items()
                        if not e["start"] or e["start"][:10] >= today.isoformat()}
     STATE.parent.mkdir(exist_ok=True)

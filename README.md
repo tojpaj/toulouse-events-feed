@@ -7,7 +7,9 @@ dance nights from [Ouvibrer](https://ouvibrer.fr/soirees/salsa/toulouse) and vid
 [Brocabrac](https://brocabrac.fr/31/vide-grenier/), [Agenda Culturel](https://31.agendaculturel.fr/), [Marine à Toulouse](https://marineatoulouse.fr/event/),
 [Maison Blanche](https://cafe-maison-blanche.com/programmation/), [Le Taquin](https://www.le-taquin.fr/concerts-a-venir/),
 [Interference](https://www.interference-toulouse.fr/programmation/), [La Candela](https://www.lacandelatoulouse.com/evenements),
-[Mama Shelter](https://fr.mamashelter.com/toulouse/agenda/), plus articles from the public feeds of
+[Mama Shelter](https://fr.mamashelter.com/toulouse/agenda/), the tourist offices' events from
+[DATAtourisme](https://www.data.gouv.fr/fr/datasets/datatourisme-la-plateforme-nationale-des-donnees-touristiques/)
+(Licence Ouverte; each item names its producer), plus articles from the public feeds of
 [Toulouse Secret](https://toulousesecret.com), [Le Bonbon](https://www.lebonbon.fr/toulouse/) and
 [Toulouseblog](https://www.toulouseblog.fr/), with monthly programmes from
 [Boudu Pont](https://www.boudupont.fr/)
