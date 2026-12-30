@@ -15,3 +15,9 @@ Feed: https://tojpaj.github.io/toulouse-events-feed/events.xml
 - `data/events.json` remembers events already read, so only new ones are fetched.
 - If a site changes and parsing breaks, the last good events stay in the feed, a
   `FEED PROBLEM` item appears and the workflow run fails.
+
+## Instagram (not activated)
+
+`fetch_instagram.py` records new posts (account, date and link only) from `instagram_accounts.txt`
+through Apify, capped at $0.75 a run. To activate: add the repository secret `APIFY_TOKEN`, run the
+"Fetch Instagram posts" workflow once by hand, then uncomment its `schedule` lines.

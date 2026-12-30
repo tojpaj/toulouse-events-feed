@@ -1,0 +1,52 @@
+# One public Instagram account per line. Lines starting with # are ignored.
+# City agendas
+culturel_toulouse
+toulouscope.fr
+que.faire.a.toulouse
+# Meeting people
+marineatoulouse
+rendezvous.toulouse
+meetmeatjanes
+klub_toulouse
+soce.walk
+esntoulouse
+# Bars, pubs and hanging out
+eldoradotoulouse
+puertotoulouse
+little.oclock
+little.big.bar
+sauvage_socialpub
+george_and_dragon_toulouse
+thefourmonkeyspub
+theblacklion.toulouse
+london_town_toulouse
+lacouleurdelaculotte
+mabichesurletoit
+lestilleuls_toulouse
+boudupont
+flashbackcafe.toulouse
+bistrot.ducoin
+barlamecaniquedesfluides
+# Music and venues
+taquin_tlse
+lemetronum
+le_bijou_tlse
+interference_toulouse
+lechorustoulouse
+leshallescobalt
+leshallesdelacartoucherie
+pampaclubtoulouse
+toulouseestenfeu
+lavague.event
+jetlagang
+systeme_d_sound
+supplementgroove
+tunnnnnnel
+pixeeeeeel_
+leloungeradio
+radio_fmr
+# Culture and shops
+quai_des_savoirs
+lagrainerie
+american_cosmograph
+faceb.friperie
