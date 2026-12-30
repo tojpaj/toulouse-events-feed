@@ -19,7 +19,7 @@ import urllib.request
 
 ACTOR = "apify~instagram-scraper"
 ACCOUNTS = pathlib.Path("instagram_accounts.txt")
-MAX_USD = 0.75     # hard cap per run, enforced by Apify
+MAX_USD = 1.00     # hard cap per run, enforced by Apify
 PER_ACCOUNT = 5    # posts
 DAYS = 7           # how far back one run looks
 KEEP_DAYS = 30     # how long a post stays in the feed

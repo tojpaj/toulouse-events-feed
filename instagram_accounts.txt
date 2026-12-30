@@ -50,3 +50,28 @@ quai_des_savoirs
 lagrainerie
 american_cosmograph
 faceb.friperie
+# More bars, cafés and hangouts
+zapatatoulouse
+latireusetoulouse
+lataverne.blagnac
+letotoutardofficiel
+le_147_toulouse
+cavepoesie_toulouse
+chezgigitoulouse
+bar_tapas_101
+mamasheltertoulouse
+wallace_cafe_toulouse
+toweroflondontoulouse
+cafe_delaconcorde
+le_delicatessen_toulouse
+bambochetoulouse
+raslatasseoff
+caferoux.toulouse
+eatcoffeeandplay
+lepetitvoisintoulouse
+# Quiet lately
+lecheriguapito
+leschafouins_toulouse
+theclassroomtoulouse
+labierotheque_labege
+labierotheque_muret
