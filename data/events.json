@@ -240,18 +240,6 @@
    "when": "02/01/2027",
    "where": "3T Café Théâtre, Toulouse"
   },
-  "https://31.agendaculturel.fr/theatre/toulouse/plateau-d-humoristes.html": {
-   "categories": [
-    "Culture"
-   ],
-   "first_seen": "2026-12-30T16:39:36+01:00",
-   "guid": "https://31.agendaculturel.fr/theatre/toulouse/plateau-d-humoristes.html",
-   "start": "2026-12-30",
-   "title": "Plateau d'humoristes",
-   "url": "https://31.agendaculturel.fr/theatre/toulouse/plateau-d-humoristes.html",
-   "when": "30/12/2026",
-   "where": "Cabaret comique le citron bleu, Toulouse"
-  },
   "https://31.agendaculturel.fr/theatre/toulouse/scene-ouverte-stand-up.html": {
    "categories": [
     "Culture"
@@ -347,6 +335,118 @@
    "url": "https://31.agendaculturel.fr/theatre/tournefeuille/le-diner-de-cons-soiree-de-reveillon.html",
    "when": "30/12/2026",
    "where": "L'escale Tournefeuille, Tournefeuille"
+  }
+ },
+ "Boudu Pont": {
+  "https://www.boudupont.fr/programmation-aout-2026-au-boudu-pont-dj-sets/": {
+   "categories": [
+    "Programmation"
+   ],
+   "first_seen": "2026-08-11T16:10:36+00:00",
+   "start": "",
+   "title": "Programmation août 2026 au Boudu Pont : DJ sets",
+   "url": "https://www.boudupont.fr/programmation-aout-2026-au-boudu-pont-dj-sets/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.boudupont.fr/programmation-avril-2026-boudu-pont-toulouse/": {
+   "categories": [
+    "Programmation"
+   ],
+   "first_seen": "2026-03-23T11:47:28+00:00",
+   "start": "",
+   "title": "Programmation avril 2026 au Boudu Pont : concerts, DJ sets & soirées à Toulouse",
+   "url": "https://www.boudupont.fr/programmation-avril-2026-boudu-pont-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.boudupont.fr/programmation-decembre-2026-toulouse/": {
+   "categories": [
+    "Programmation"
+   ],
+   "first_seen": "2026-12-02T08:59:21+00:00",
+   "start": "",
+   "title": "Programmation décembre 2026 au Boudu Pont : DJ sets, quiz et blind tests à Toulouse",
+   "url": "https://www.boudupont.fr/programmation-decembre-2026-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.boudupont.fr/programmation-fevrier-2026-boudu-pont-toulouse/": {
+   "categories": [
+    "Programmation"
+   ],
+   "first_seen": "2026-01-21T15:33:53+00:00",
+   "start": "",
+   "title": "Programmation février 2026 au Boudu Pont : concerts, soirées & événements à Toulouse",
+   "url": "https://www.boudupont.fr/programmation-fevrier-2026-boudu-pont-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.boudupont.fr/programmation-juin-2026-boudu-pont-concerts-toulouse/": {
+   "categories": [
+    "Programmation"
+   ],
+   "first_seen": "2026-05-22T10:23:01+00:00",
+   "start": "",
+   "title": "Programmation juin 2026 au Boudu Pont : concerts, DJ sets et Fête de la musique à Toulouse",
+   "url": "https://www.boudupont.fr/programmation-juin-2026-boudu-pont-concerts-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.boudupont.fr/programmation-mai-2026-boudu-pont-toulouse/": {
+   "categories": [
+    "Programmation"
+   ],
+   "first_seen": "2026-04-23T13:12:23+00:00",
+   "start": "",
+   "title": "Programmation mai 2026 au Boudu Pont, concert, vernissage & événements à Toulouse",
+   "url": "https://www.boudupont.fr/programmation-mai-2026-boudu-pont-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.boudupont.fr/programmation-mars-2026-boudu-pont-toulouse/": {
+   "categories": [
+    "Programmation"
+   ],
+   "first_seen": "2026-02-23T11:08:40+00:00",
+   "start": "",
+   "title": "Programmation mars 2026 au Boudu Pont : concerts & soirées à Toulouse",
+   "url": "https://www.boudupont.fr/programmation-mars-2026-boudu-pont-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.boudupont.fr/programmation-novembre-2026-toulouse/": {
+   "categories": [
+    "Programmation"
+   ],
+   "first_seen": "2026-11-03T15:32:35+00:00",
+   "start": "",
+   "title": "Programmation novembre 2026 au Boudu Pont : DJ sets, quiz, expo et jam irlandaise à Toulouse",
+   "url": "https://www.boudupont.fr/programmation-novembre-2026-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.boudupont.fr/programmation-octobre-2026-toulouse/": {
+   "categories": [
+    "Programmation"
+   ],
+   "first_seen": "2026-09-29T12:08:19+00:00",
+   "start": "",
+   "title": "Programmation octobre 2026 au Boudu Pont : DJ sets, quiz et blind tests à Toulouse",
+   "url": "https://www.boudupont.fr/programmation-octobre-2026-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://www.boudupont.fr/programmation-septembre-2026-toulouse/": {
+   "categories": [
+    "Programmation"
+   ],
+   "first_seen": "2026-09-01T11:23:27+00:00",
+   "start": "",
+   "title": "Programmation septembre 2026 au Boudu Pont : la rentrée culturelle à Toulouse",
+   "url": "https://www.boudupont.fr/programmation-septembre-2026-toulouse/",
+   "when": "",
+   "where": ""
   }
  },
  "Brocabrac": {
@@ -4489,6 +4589,140 @@
    "where": "Toulouse, L'Escabel-Café Associatif 36 rue Gatien Arnoult 31 000 TOULOUSE"
   }
  },
+ "Interference": {
+  "https://www.interference-toulouse.fr/event/23-59-klofama-all-night-long": {
+   "categories": [
+    "Club"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.interference-toulouse.fr/event/23-59-klofama-all-night-long",
+   "start": "2027-01-16",
+   "title": "23:59 : KLOFAMA ALL NIGHT LONG",
+   "url": "https://www.interference-toulouse.fr/event/23-59-klofama-all-night-long",
+   "when": "16/01/2027 22:55",
+   "where": "Interference"
+  },
+  "https://www.interference-toulouse.fr/event/jetlag-movimento": {
+   "categories": [
+    "Club"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.interference-toulouse.fr/event/jetlag-movimento",
+   "start": "2027-01-29",
+   "title": "JETLAG : Movimento",
+   "url": "https://www.interference-toulouse.fr/event/jetlag-movimento",
+   "when": "29/01/2027 22:55",
+   "where": "Interference"
+  },
+  "https://www.interference-toulouse.fr/event/la-mala-nueva-piel-mismo-veneno-club-edition": {
+   "categories": [
+    "Club"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.interference-toulouse.fr/event/la-mala-nueva-piel-mismo-veneno-club-edition",
+   "start": "2027-01-02",
+   "title": "La Mala : Nueva Piel, Mismo Veneno — Club Edition",
+   "url": "https://www.interference-toulouse.fr/event/la-mala-nueva-piel-mismo-veneno-club-edition",
+   "when": "02/01/2027 22:55",
+   "where": "Interference"
+  },
+  "https://www.interference-toulouse.fr/event/lalou-2": {
+   "categories": [
+    "Club"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.interference-toulouse.fr/event/lalou-2",
+   "start": "2027-01-13",
+   "title": "LALOU",
+   "url": "https://www.interference-toulouse.fr/event/lalou-2",
+   "when": "13/01/2027 19:00",
+   "where": "Interference"
+  },
+  "https://www.interference-toulouse.fr/event/new-year-2027-w-friends": {
+   "categories": [
+    "Club"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.interference-toulouse.fr/event/new-year-2027-w-friends",
+   "start": "2026-12-31",
+   "title": "New Year 2027 w/ Friends",
+   "url": "https://www.interference-toulouse.fr/event/new-year-2027-w-friends",
+   "when": "31/12/2026 21:00",
+   "where": "Interference"
+  },
+  "https://www.interference-toulouse.fr/event/orden-ogan-special-guest": {
+   "categories": [
+    "Club"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.interference-toulouse.fr/event/orden-ogan-special-guest",
+   "start": "2027-01-24",
+   "title": "Orden Ogan + Ensiferum",
+   "url": "https://www.interference-toulouse.fr/event/orden-ogan-special-guest",
+   "when": "24/01/2027 19:00",
+   "where": "Interference"
+  },
+  "https://www.interference-toulouse.fr/event/oriental-express-by-ahla-leila": {
+   "categories": [
+    "Club"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.interference-toulouse.fr/event/oriental-express-by-ahla-leila",
+   "start": "2027-01-16",
+   "title": "Oriental Express by Ahla Leila",
+   "url": "https://www.interference-toulouse.fr/event/oriental-express-by-ahla-leila",
+   "when": "16/01/2027 16:00",
+   "where": "Interference"
+  },
+  "https://www.interference-toulouse.fr/event/rave-2000s-plein-phare": {
+   "categories": [
+    "Club"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.interference-toulouse.fr/event/rave-2000s-plein-phare",
+   "start": "2027-01-22",
+   "title": "Rave 2000's - Plein Phare",
+   "url": "https://www.interference-toulouse.fr/event/rave-2000s-plein-phare",
+   "when": "22/01/2027 22:55",
+   "where": "Interference"
+  },
+  "https://www.interference-toulouse.fr/event/thunder-anime-ragetrain-25emeheure": {
+   "categories": [
+    "Club"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.interference-toulouse.fr/event/thunder-anime-ragetrain-25emeheure",
+   "start": "2027-01-09",
+   "title": "THUNDER : ANIME, RAGETRAIN, 25EMEHEURE",
+   "url": "https://www.interference-toulouse.fr/event/thunder-anime-ragetrain-25emeheure",
+   "when": "09/01/2027 22:55",
+   "where": "Interference"
+  },
+  "https://www.interference-toulouse.fr/event/uprising-badland": {
+   "categories": [
+    "Club"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.interference-toulouse.fr/event/uprising-badland",
+   "start": "2027-01-08",
+   "title": "BADLANDS - UPRISING : MUTILATOR, DITHER, ERAIZED..",
+   "url": "https://www.interference-toulouse.fr/event/uprising-badland",
+   "when": "08/01/2027 22:55",
+   "where": "Interference"
+  },
+  "https://www.interference-toulouse.fr/event/zed-yun-pavarotti": {
+   "categories": [
+    "Club"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.interference-toulouse.fr/event/zed-yun-pavarotti",
+   "start": "2027-01-27",
+   "title": "Zed Yun Pavarotti",
+   "url": "https://www.interference-toulouse.fr/event/zed-yun-pavarotti",
+   "when": "27/01/2027 19:00",
+   "where": "Interference"
+  }
+ },
  "JEM": {
   "10001": {
    "categories": [
@@ -7185,6 +7419,552 @@
    "url": "https://www.lebonbon.fr/toulouse/soirees/rave-party-3000m²-16-artistes-debarque-a-toulouse-nouvel-an/",
    "when": "",
    "where": ""
+  }
+ },
+ "Le Taquin": {
+  "https://www.le-taquin.fr/programmation/addis-black-mamba-festival-cuba-hoy/?wcs_timestamp=1799442000": {
+   "categories": [
+    "Jazz"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.le-taquin.fr/programmation/addis-black-mamba-festival-cuba-hoy/?wcs_timestamp=1799442000",
+   "start": "2027-01-08",
+   "title": "ADDIS BLACK MAMBA - FESTIVAL CUBA HOY ! [EthioJazz / Afrobeat]",
+   "url": "https://www.le-taquin.fr/programmation/addis-black-mamba-festival-cuba-hoy/?wcs_timestamp=1799442000",
+   "when": "08/01/2027 21:00",
+   "where": "Le Taquin"
+  },
+  "https://www.le-taquin.fr/programmation/collectif-fom-jam3-2-2-2/?wcs_timestamp=1799874000": {
+   "categories": [
+    "Jazz"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.le-taquin.fr/programmation/collectif-fom-jam3-2-2-2/?wcs_timestamp=1799874000",
+   "start": "2027-01-13",
+   "title": "COLLECTIF FÔM - JAM #5 [Multi-styles]",
+   "url": "https://www.le-taquin.fr/programmation/collectif-fom-jam3-2-2-2/?wcs_timestamp=1799874000",
+   "when": "13/01/2027 21:00",
+   "where": "Le Taquin"
+  },
+  "https://www.le-taquin.fr/programmation/gabriel-delmas-invite-kevin-reveyrand-et-jam/?wcs_timestamp=1799960400": {
+   "categories": [
+    "Jazz"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.le-taquin.fr/programmation/gabriel-delmas-invite-kevin-reveyrand-et-jam/?wcs_timestamp=1799960400",
+   "start": "2027-01-14",
+   "title": "Gabriel DELMAS invite Kevin REVEYRAND + JAM [Jazz Groove]",
+   "url": "https://www.le-taquin.fr/programmation/gabriel-delmas-invite-kevin-reveyrand-et-jam/?wcs_timestamp=1799960400",
+   "when": "14/01/2027 21:00",
+   "where": "Le Taquin"
+  },
+  "https://www.le-taquin.fr/programmation/h4rdcrushx-et-gigigi/?wcs_timestamp=1801256400": {
+   "categories": [
+    "Jazz"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.le-taquin.fr/programmation/h4rdcrushx-et-gigigi/?wcs_timestamp=1801256400",
+   "start": "2027-01-29",
+   "title": "H4RDCRUSHX + GiGiGi [Grime / Noise + Indie expérimental]",
+   "url": "https://www.le-taquin.fr/programmation/h4rdcrushx-et-gigigi/?wcs_timestamp=1801256400",
+   "when": "29/01/2027 21:00",
+   "where": "Le Taquin"
+  },
+  "https://www.le-taquin.fr/programmation/jazz-week-10-avec-david-prez/?wcs_timestamp=1800651600": {
+   "categories": [
+    "Jazz"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.le-taquin.fr/programmation/jazz-week-10-avec-david-prez/?wcs_timestamp=1800651600",
+   "start": "2027-01-22",
+   "title": "JAZZ WEEK #10 avec David PREZ [Saxophones]",
+   "url": "https://www.le-taquin.fr/programmation/jazz-week-10-avec-david-prez/?wcs_timestamp=1800651600",
+   "when": "22/01/2027 21:00",
+   "where": "Le Taquin"
+  },
+  "https://www.le-taquin.fr/programmation/jazz-week-10-avec-hermon-mehari/?wcs_timestamp=1800738000": {
+   "categories": [
+    "Jazz"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.le-taquin.fr/programmation/jazz-week-10-avec-hermon-mehari/?wcs_timestamp=1800738000",
+   "start": "2027-01-23",
+   "title": "JAZZ WEEK #10 avec Hermon MEHARI [Trompette]",
+   "url": "https://www.le-taquin.fr/programmation/jazz-week-10-avec-hermon-mehari/?wcs_timestamp=1800738000",
+   "when": "23/01/2027 21:00",
+   "where": "Le Taquin"
+  },
+  "https://www.le-taquin.fr/programmation/jazz-week-10-avec-louis-winsberg/?wcs_timestamp=1800565200": {
+   "categories": [
+    "Jazz"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.le-taquin.fr/programmation/jazz-week-10-avec-louis-winsberg/?wcs_timestamp=1800565200",
+   "start": "2027-01-21",
+   "title": "JAZZ WEEK #10 avec Louis WINSBERG [Guitare]",
+   "url": "https://www.le-taquin.fr/programmation/jazz-week-10-avec-louis-winsberg/?wcs_timestamp=1800565200",
+   "when": "21/01/2027 21:00",
+   "where": "Le Taquin"
+  },
+  "https://www.le-taquin.fr/programmation/jazz-week-10-avec-pierre-de-bethmann/?wcs_timestamp=1800478800": {
+   "categories": [
+    "Jazz"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.le-taquin.fr/programmation/jazz-week-10-avec-pierre-de-bethmann/?wcs_timestamp=1800478800",
+   "start": "2027-01-20",
+   "title": "JAZZ WEEK #10 avec Pierre de BETHMANN [Piano]",
+   "url": "https://www.le-taquin.fr/programmation/jazz-week-10-avec-pierre-de-bethmann/?wcs_timestamp=1800478800",
+   "when": "20/01/2027 21:00",
+   "where": "Le Taquin"
+  },
+  "https://www.le-taquin.fr/programmation/jazz-week-10-frederika-sings-nancy-wilson/?wcs_timestamp=1800813600": {
+   "categories": [
+    "Jazz"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.le-taquin.fr/programmation/jazz-week-10-frederika-sings-nancy-wilson/?wcs_timestamp=1800813600",
+   "start": "2027-01-24",
+   "title": "JAZZ WEEK #10 - FrederikA sings Nancy WILSON [Chant]",
+   "url": "https://www.le-taquin.fr/programmation/jazz-week-10-frederika-sings-nancy-wilson/?wcs_timestamp=1800813600",
+   "when": "24/01/2027 18:00",
+   "where": "Le Taquin"
+  },
+  "https://www.le-taquin.fr/programmation/la-mal-coiffee-et-laurent-cavalie/?wcs_timestamp=1800133200": {
+   "categories": [
+    "Jazz"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.le-taquin.fr/programmation/la-mal-coiffee-et-laurent-cavalie/?wcs_timestamp=1800133200",
+   "start": "2027-01-16",
+   "title": "LA MAL COIFFÉE + Laurent CAVALIÉ [Polyphonie indocile /Jazz + Musique actuelle]",
+   "url": "https://www.le-taquin.fr/programmation/la-mal-coiffee-et-laurent-cavalie/?wcs_timestamp=1800133200",
+   "when": "16/01/2027 21:00",
+   "where": "Le Taquin"
+  },
+  "https://www.le-taquin.fr/programmation/music-halle-jam-session-avec-david-pautric-2/?wcs_timestamp=1799355600": {
+   "categories": [
+    "Jazz"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.le-taquin.fr/programmation/music-halle-jam-session-avec-david-pautric-2/?wcs_timestamp=1799355600",
+   "start": "2027-01-07",
+   "title": "Music’Halle Jam Session avec David Pautric [Jazz]",
+   "url": "https://www.le-taquin.fr/programmation/music-halle-jam-session-avec-david-pautric-2/?wcs_timestamp=1799355600",
+   "when": "07/01/2027 21:00",
+   "where": "Le Taquin"
+  },
+  "https://www.le-taquin.fr/programmation/musiques-actuelles-dnspm-isdat/?wcs_timestamp=1801170000": {
+   "categories": [
+    "Jazz"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.le-taquin.fr/programmation/musiques-actuelles-dnspm-isdat/?wcs_timestamp=1801170000",
+   "start": "2027-01-28",
+   "title": "Musiques Actuelles - DNSPM - isdaT [Néo-soul / Jazz / Pop]",
+   "url": "https://www.le-taquin.fr/programmation/musiques-actuelles-dnspm-isdat/?wcs_timestamp=1801170000",
+   "when": "28/01/2027 21:00",
+   "where": "Le Taquin"
+  },
+  "https://www.le-taquin.fr/programmation/mycelium-et-troisieme-face-creation-en-hommage-a-david-bowie/?wcs_timestamp=1800046800": {
+   "categories": [
+    "Jazz"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.le-taquin.fr/programmation/mycelium-et-troisieme-face-creation-en-hommage-a-david-bowie/?wcs_timestamp=1800046800",
+   "start": "2027-01-15",
+   "title": "Mycelium Production et Troisième Face - Création en Hommage à David BOWIE [Glam rock / Jazz / Pop]",
+   "url": "https://www.le-taquin.fr/programmation/mycelium-et-troisieme-face-creation-en-hommage-a-david-bowie/?wcs_timestamp=1800046800",
+   "when": "15/01/2027 21:00",
+   "where": "Le Taquin"
+  },
+  "https://www.le-taquin.fr/programmation/obradovic-tixier-duo-3/?wcs_timestamp=1801083600": {
+   "categories": [
+    "Jazz"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.le-taquin.fr/programmation/obradovic-tixier-duo-3/?wcs_timestamp=1801083600",
+   "start": "2027-01-27",
+   "title": "OBRADOVIC - TIXIER Duo [Jazz]",
+   "url": "https://www.le-taquin.fr/programmation/obradovic-tixier-duo-3/?wcs_timestamp=1801083600",
+   "when": "27/01/2027 21:00",
+   "where": "Le Taquin"
+  },
+  "https://www.le-taquin.fr/programmation/soiree-emergence-imao-et-zelezna-et-loe-tide-musique-electronique-instrumentale/?wcs_timestamp=1799528400": {
+   "categories": [
+    "Jazz"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.le-taquin.fr/programmation/soiree-emergence-imao-et-zelezna-et-loe-tide-musique-electronique-instrumentale/?wcs_timestamp=1799528400",
+   "start": "2027-01-09",
+   "title": "SOIREE EMERGENCE - IMAO + ZELEZNA + LOE TIDE [Musique électronique instrumentale]",
+   "url": "https://www.le-taquin.fr/programmation/soiree-emergence-imao-et-zelezna-et-loe-tide-musique-electronique-instrumentale/?wcs_timestamp=1799528400",
+   "when": "09/01/2027 21:00",
+   "where": "Le Taquin"
+  },
+  "https://www.le-taquin.fr/programmation/sticks-in-the-wheels-et-gael-horellou/?wcs_timestamp=1799269200": {
+   "categories": [
+    "Jazz"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://www.le-taquin.fr/programmation/sticks-in-the-wheels-et-gael-horellou/?wcs_timestamp=1799269200",
+   "start": "2027-01-06",
+   "title": "STICKS IN THE WHEELS et Gaël HORELLOU [Jazz Groove]",
+   "url": "https://www.le-taquin.fr/programmation/sticks-in-the-wheels-et-gael-horellou/?wcs_timestamp=1799269200",
+   "when": "06/01/2027 21:00",
+   "where": "Le Taquin"
+  }
+ },
+ "Maison Blanche": {
+  "https://cafe-maison-blanche.com/evenement/amine-belayachi/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/amine-belayachi/",
+   "start": "2027-01-15",
+   "title": "Amine Belayachi",
+   "url": "https://cafe-maison-blanche.com/evenement/amine-belayachi/",
+   "when": "15/01/2027 21:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/atelier-chant-2/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/atelier-chant-2/",
+   "start": "2027-01-09",
+   "title": "Atelier chant",
+   "url": "https://cafe-maison-blanche.com/evenement/atelier-chant-2/",
+   "when": "09/01/2027 14:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/atelier-mangas-2/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/atelier-mangas-2/",
+   "start": "2027-01-24",
+   "title": "Atelier mangas",
+   "url": "https://cafe-maison-blanche.com/evenement/atelier-mangas-2/",
+   "when": "24/01/2027 10:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/atelier-theatre-2/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/atelier-theatre-2/",
+   "start": "2027-01-09",
+   "title": "Atelier théâtre",
+   "url": "https://cafe-maison-blanche.com/evenement/atelier-theatre-2/",
+   "when": "09/01/2027 16:30",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/bahoz-music/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/bahoz-music/",
+   "start": "2027-01-28",
+   "title": "Bahoz",
+   "url": "https://cafe-maison-blanche.com/evenement/bahoz-music/",
+   "when": "28/01/2027 21:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/famjam-6/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/famjam-6/",
+   "start": "2027-01-20",
+   "title": "FAMJAM",
+   "url": "https://cafe-maison-blanche.com/evenement/famjam-6/",
+   "when": "20/01/2027 21:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/gnawa-afrojam-4/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/gnawa-afrojam-4/",
+   "start": "2027-01-21",
+   "title": "Gnawa afrojam",
+   "url": "https://cafe-maison-blanche.com/evenement/gnawa-afrojam-4/",
+   "when": "21/01/2027 21:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/harissa-fest/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/harissa-fest/",
+   "start": "2027-01-13",
+   "title": "Jam jazz manouche",
+   "url": "https://cafe-maison-blanche.com/evenement/harissa-fest/",
+   "when": "13/01/2027 21:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/jam-horra-7/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/jam-horra-7/",
+   "start": "2027-01-06",
+   "title": "Jam Horra",
+   "url": "https://cafe-maison-blanche.com/evenement/jam-horra-7/",
+   "when": "06/01/2027 21:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/jam-jazz-manouche-15/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/jam-jazz-manouche-15/",
+   "start": "2027-01-05",
+   "title": "Jam jazz manouche",
+   "url": "https://cafe-maison-blanche.com/evenement/jam-jazz-manouche-15/",
+   "when": "05/01/2027 21:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/jam-jazz-manouche-16/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/jam-jazz-manouche-16/",
+   "start": "2027-01-12",
+   "title": "Harissa Fest",
+   "url": "https://cafe-maison-blanche.com/evenement/jam-jazz-manouche-16/",
+   "when": "12/01/2027 21:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/jam-jazz-manouche-17/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/jam-jazz-manouche-17/",
+   "start": "2027-01-19",
+   "title": "Jam jazz manouche",
+   "url": "https://cafe-maison-blanche.com/evenement/jam-jazz-manouche-17/",
+   "when": "19/01/2027 21:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/jam-jazz-manouche-18/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/jam-jazz-manouche-18/",
+   "start": "2027-01-26",
+   "title": "Jam jazz manouche",
+   "url": "https://cafe-maison-blanche.com/evenement/jam-jazz-manouche-18/",
+   "when": "26/01/2027 21:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/jam-jazz-swing-6/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/jam-jazz-swing-6/",
+   "start": "2027-01-14",
+   "title": "Jam jazz swing",
+   "url": "https://cafe-maison-blanche.com/evenement/jam-jazz-swing-6/",
+   "when": "14/01/2027 21:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/jo-di-bonito-bazar-habibi/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/jo-di-bonito-bazar-habibi/",
+   "start": "2027-01-08",
+   "title": "Jo Di Bonito – Bazar Habibi",
+   "url": "https://cafe-maison-blanche.com/evenement/jo-di-bonito-bazar-habibi/",
+   "when": "08/01/2027 20:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/karantika-night-fever-6/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/karantika-night-fever-6/",
+   "start": "2027-01-22",
+   "title": "Karantika Night Fever",
+   "url": "https://cafe-maison-blanche.com/evenement/karantika-night-fever-6/",
+   "when": "22/01/2027 21:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/la-mona/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/la-mona/",
+   "start": "2027-01-27",
+   "title": "La Mona",
+   "url": "https://cafe-maison-blanche.com/evenement/la-mona/",
+   "when": "27/01/2027 21:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/lindex-revente-vos-cadeaux-ont-une-derniere-histoire-a-raconter/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/lindex-revente-vos-cadeaux-ont-une-derniere-histoire-a-raconter/",
+   "start": "2027-01-07",
+   "title": "LiNDEX : revente, vos cadeaux ont une dernière histoire à raconter",
+   "url": "https://cafe-maison-blanche.com/evenement/lindex-revente-vos-cadeaux-ont-une-derniere-histoire-a-raconter/",
+   "when": "07/01/2027 20:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  },
+  "https://cafe-maison-blanche.com/evenement/ron-maloya-sega-maloya/": {
+   "categories": [
+    "Café associatif"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "https://cafe-maison-blanche.com/evenement/ron-maloya-sega-maloya/",
+   "start": "2027-01-29",
+   "title": "Ron Maloya/Sega Maloya",
+   "url": "https://cafe-maison-blanche.com/evenement/ron-maloya-sega-maloya/",
+   "when": "29/01/2027 21:00",
+   "where": "Maison Blanche, Arnaud Bernard"
+  }
+ },
+ "Marine à Toulouse": {
+  "15768174-1798741800-1798747200@marineatoulouse.fr": {
+   "categories": [
+    "Sorties"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "15768174-1798741800-1798747200@marineatoulouse.fr",
+   "start": "2026-12-31",
+   "title": "Un Grand Cri d’Amour – Réveillon",
+   "url": "https://marineatoulouse.fr/event/un-grand-cri-damour-reveillon/",
+   "when": "31/12/2026 18:30",
+   "where": "Grenier Théâtre, 14 Impasse de Gramont, Toulouse, 31200, France"
+  },
+  "15768657-1798745400-1798768800@marineatoulouse.fr": {
+   "categories": [
+    "Sorties"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "15768657-1798745400-1798768800@marineatoulouse.fr",
+   "start": "2026-12-31",
+   "title": "Réveillon du Nouvel An – Soirée de gala au Cabaret Le Robinson",
+   "url": "https://marineatoulouse.fr/event/reveillon-du-nouvel-an-soiree-de-gala-au-cabaret-le-robinson/",
+   "when": "31/12/2026 19:30",
+   "where": "Cabaret Le Robinson, 348 avenue de Toulouse, Le Vernet, 31810, France"
+  },
+  "15768817-1798750800-1798763400@marineatoulouse.fr": {
+   "categories": [
+    "Sorties"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "15768817-1798750800-1798763400@marineatoulouse.fr",
+   "start": "2026-12-31",
+   "title": "Soirée de Nouvel An : Reine & Prisca De Grimón",
+   "url": "https://marineatoulouse.fr/event/soiree-de-nouvel-an-reine-prisca-de-grimon/",
+   "when": "31/12/2026 21:00",
+   "where": "Théâtre Le Fil à Plomb, 30 rue de la Chaîne, Toulouse, 31000, France"
+  },
+  "15769914-1798657200-1798668000@marineatoulouse.fr": {
+   "categories": [
+    "Sorties"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "15769914-1798657200-1798668000@marineatoulouse.fr",
+   "start": "2026-12-30",
+   "title": "Plateau d'Humoristes",
+   "url": "https://marineatoulouse.fr/event/plateau-dhumoristes-12/",
+   "when": "30/12/2026 19:00",
+   "where": "Le Citron Bleu, 18 rue des Paradoux, Toulouse, 31000, France"
+  },
+  "15769915-1798743600-1798763400@marineatoulouse.fr": {
+   "categories": [
+    "Sorties"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "15769915-1798743600-1798763400@marineatoulouse.fr",
+   "start": "2026-12-31",
+   "title": "Party Time – Spécial Nouvel An",
+   "url": "https://marineatoulouse.fr/event/party-time-special-nouvel-an/",
+   "when": "31/12/2026 19:00",
+   "where": "Le Citron Bleu, 18 rue des Paradoux, Toulouse, 31000, France"
+  },
+  "15770178-1798628400-1800115200@marineatoulouse.fr": {
+   "categories": [
+    "Sorties"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "15770178-1798628400-1800115200@marineatoulouse.fr",
+   "start": "2026-12-30",
+   "title": "HULUL – Chapka Cie (jeune public dès 5 ans)",
+   "url": "https://marineatoulouse.fr/event/hulul-chapka-cie-jeune-public-des-5-ans/",
+   "when": "30/12/2026 11:00",
+   "where": "Théâtre du Grand Rond, 23 Rue des Potiers, Toulouse, Haute Garonne, 31000, France"
+  },
+  "15770179-1798745400-1798923600@marineatoulouse.fr": {
+   "categories": [
+    "Sorties"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "15770179-1798745400-1798923600@marineatoulouse.fr",
+   "start": "2026-12-31",
+   "title": "La great fuite of la bourgeoisie – Cie Le Périscope (spécial réveillon)",
+   "url": "https://marineatoulouse.fr/event/la-great-fuite-of-la-bourgeoisie-cie-le-periscope-special-reveillon/",
+   "when": "31/12/2026 19:30",
+   "where": "Théâtre du Grand Rond, 23 Rue des Potiers, Toulouse, Haute Garonne, 31000, France"
+  },
+  "15770373-1798627500-1798630200@marineatoulouse.fr": {
+   "categories": [
+    "Sorties"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "15770373-1798627500-1798630200@marineatoulouse.fr",
+   "start": "2026-12-30",
+   "title": "La banquise aux émotions",
+   "url": "https://marineatoulouse.fr/event/la-banquise-aux-emotions/",
+   "when": "30/12/2026 10:45",
+   "where": "Théâtre de la Violette, 67 chemin de Pujibet, Toulouse, 31200, France"
+  },
+  "15770610-1798741800-1798758000@marineatoulouse.fr": {
+   "categories": [
+    "Sorties"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "15770610-1798741800-1798758000@marineatoulouse.fr",
+   "start": "2026-12-31",
+   "title": "Cupidon est malade : le réveillon au Théâtre du Pavé",
+   "url": "https://marineatoulouse.fr/event/cupidon-est-malade-le-reveillon-au-theatre-du-pave/",
+   "when": "31/12/2026 18:30",
+   "where": "Théâtre du Pavé, 34 rue Maran, Toulouse, 31400, France"
+  },
+  "15770688-1798747200-1798927200@marineatoulouse.fr": {
+   "categories": [
+    "Sorties"
+   ],
+   "first_seen": "2026-12-30T17:03:37+01:00",
+   "guid": "15770688-1798747200-1798927200@marineatoulouse.fr",
+   "start": "2026-12-31",
+   "title": "Concerts du Nouvel An – Orchestre national du Capitole",
+   "url": "https://marineatoulouse.fr/event/concerts-du-nouvel-an-orchestre-national-du-capitole/",
+   "when": "31/12/2026 20:00",
+   "where": "La Halle aux Grains, Place Dupuy, Toulouse, 31000, France"
   }
  },
  "Ouvibrer": {
