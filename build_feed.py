@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build an RSS feed of Toulouse events (JEM, Clutch, Distorama, Démosphère,
 Ouvibrer dance nights, Brocabrac vide-greniers, Agenda Culturel, Marine à Toulouse, Maison
-Blanche, Le Taquin, Interference, La Candela, Mama Shelter, DATAtourisme) and local-magazine
+Blanche, Le Taquin, Interference, La Candela, Mama Shelter, DATAtourisme, Les Mountagnols hikes) and local-magazine
 articles (Toulouse Secret, Le Bonbon, Toulouseblog). Standard library only.
 
 If a source looks broken (nothing listed, sharp drop, many unparsable pages) its
@@ -17,6 +17,7 @@ import pathlib
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import format_datetime, parsedate_to_datetime
@@ -31,6 +32,8 @@ ARTICLE_FEEDS = {
     "Toulouseblog": "https://www.toulouseblog.fr/feed/",
     "Boudu Pont": "https://www.boudupont.fr/feed/",
     "Cave Poésie": "https://www.cave-poesie.com/feed/",
+    "2 Pieds 2 Roues (vélo)": "https://2p2r.org/spip.php?page=backend&lang=fr",
+    "Compostelle": "https://www.compostelle.fr/spip.php?page=backend",
 }
 DISTORAMA = "https://distorama.neocities.org/"
 DEMOSPHERE = "https://toulouse.demosphere.net/events.ics"
@@ -47,6 +50,7 @@ MAMA = "https://fr.mamashelter.com/toulouse/agenda/"
 DATATOURISME = "https://www.data.gouv.fr/api/1/datasets/r/2c6023f2-ffce-4c1a-9728-bdc020e463b5"
 MARKET_DEPARTMENTS = ("09", "32", "46", "81", "82", "87")  # searched for special markets only
 SPECIAL_MARKET = re.compile(r"march[ée].*(truffe|porcelaine)|truffe.*march|vaisselle|d[ée]ballage", re.I)
+MOUNTAGNOLS = "https://www.lesmountagnols.com/agenda/"
 MONTHS = ("janv", "févr", "mars", "avr", "mai", "juin", "juil", "août", "sept", "oct", "nov", "déc")
 AHEAD = 30     # look-ahead window for the calendar sources below
 KEEP_DAYS = 30  # how long articles stay after leaving the source feed
@@ -378,6 +382,23 @@ def datatourisme_events():
     return out
 
 
+def mountagnols_events():
+    """The hiking club publishes one calendar file per outing."""
+    links = dict.fromkeys(re.findall(r'href="([^"]*do/icalendar/[^"]+)"', get(MOUNTAGNOLS)))
+    out = []
+    for path in links:
+        url = urllib.parse.urljoin(MOUNTAGNOLS, path)
+        fields = dict(re.findall(r"^(DTSTART|SUMMARY)[^:\r\n]*:([^\r\n]*)", get(url), re.M))
+        stamp = fields.get("DTSTART", "")
+        if len(stamp) < 8 or not fields.get("SUMMARY"):
+            continue
+        day = f"{stamp[:4]}-{stamp[4:6]}-{stamp[6:8]}"
+        # Titles read "Start ¹Peak ²Peak|road|leaders"; keep the route only.
+        title = fields["SUMMARY"].split("|")[0]
+        out.append(entry(url, title, day, "Les Mountagnols", MOUNTAGNOLS, "Randonnée"))
+    return out
+
+
 def title_key(event):
     return re.sub(r"\W", "", event["title"].lower())
 
@@ -418,7 +439,10 @@ def articles(name, url, old, now):
             cats = [c.text.strip() for c in x.findall("category") if c.text]
             if not title or not link.startswith("https://") or any("sponsor" in c.lower() for c in cats):
                 continue
-            published = min(parsedate_to_datetime(x.findtext("pubDate")), dt.datetime.fromisoformat(now))
+            stamp = x.findtext("pubDate")  # SPIP feeds give a Dublin Core date instead
+            published = (parsedate_to_datetime(stamp) if stamp else dt.datetime.fromisoformat(
+                x.findtext("{http://purl.org/dc/elements/1.1/}date").replace("Z", "+00:00")))
+            published = min(published, dt.datetime.fromisoformat(now))
             current[link] = {"title": title, "url": link, "when": "", "where": "", "start": "",
                              # Comma-separated values are SEO keyword lists, not categories.
                              "categories": [c for c in cats if "," not in c][:3],
@@ -481,7 +505,8 @@ def main():
                               ("Interference", interference_events, False),
                               ("La Candela", candela_events, False),
                               ("Mama Shelter", mama_events, False),
-                              ("DATAtourisme", datatourisme_events, False)):
+                              ("DATAtourisme", datatourisme_events, False),
+                              ("Mountagnols", mountagnols_events, True)):
         state[name], problem = listing(name, fetch, state.get(name, {}), today, now, once)
         if problem:
             problems.append(problem)
