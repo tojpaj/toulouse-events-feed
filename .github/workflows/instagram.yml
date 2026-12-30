@@ -1,0 +1,33 @@
+name: Fetch Instagram posts
+# NOT ACTIVATED: manual runs only, and it needs the APIFY_TOKEN repository secret.
+# To activate, uncomment the two schedule lines.
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "41 4 * * 5"   # Fridays, before the daily build publishes
+permissions:
+  contents: write
+concurrency:
+  group: feed
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch new posts
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          test -n "$APIFY_TOKEN" || { echo "::error::APIFY_TOKEN secret is not set"; exit 1; }
+          python3 -u fetch_instagram.py
+      - name: Save posts
+        if: ${{ !cancelled() }}
+        run: |
+          test -f data/instagram.json || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/instagram.json
+          git diff --cached --quiet || git commit -m "Update Instagram posts"
+          git push

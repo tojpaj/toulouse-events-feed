@@ -59,6 +59,7 @@ DELAY = 0.5    # seconds between requests
 TZ = ZoneInfo("Europe/Paris")
 STATE = pathlib.Path("data/events.json")
 OUT = pathlib.Path("public")
+INSTAGRAM = pathlib.Path("data/instagram.json")  # written by fetch_instagram.py
 
 
 def get(url):
@@ -461,7 +462,7 @@ def rss(state, problems, now):
                       f"problem-{now[:10]}-{problem.split(':')[0]}", now, problem, []))
     for source, events in state.items():
         for e in events.values():
-            body = " | ".join(x for x in (e["when"], e["where"], ", ".join(e["categories"])) if x)
+            body = " | ".join(x for x in (e["when"], e["where"], ", ".join(e["categories"]), e.get("text")) if x)
             items.append((f"[{source}] {e['title']}", e["url"], e.get("guid", e["url"]),
                           e["first_seen"], body, e["categories"]))
     items.sort(key=lambda x: x[3], reverse=True)
@@ -521,7 +522,8 @@ def main():
     STATE.parent.mkdir(exist_ok=True)
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
     OUT.mkdir(exist_ok=True)
-    (OUT / "events.xml").write_text(rss(state, problems, now))
+    instagram = json.loads(INSTAGRAM.read_text()) if INSTAGRAM.exists() else {}
+    (OUT / "events.xml").write_text(rss({**state, "Instagram": instagram}, problems, now))
     for problem in problems:
         print("::error::" + problem)
     return 1 if problems else 0
