@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build an RSS feed of Toulouse events (JEM, Clutch, Distorama, Démosphère,
 Ouvibrer dance nights, Brocabrac vide-greniers, Agenda Culturel, Marine à Toulouse, Maison
-Blanche, Le Taquin, Interference) and local-magazine
+Blanche, Le Taquin, Interference, La Candela, Mama Shelter) and local-magazine
 articles (Toulouse Secret, Le Bonbon, Toulouseblog). Standard library only.
 
 If a source looks broken (nothing listed, sharp drop, many unparsable pages) its
@@ -28,6 +28,7 @@ ARTICLE_FEEDS = {
     "Le Bonbon": "https://rss.lebonbon.fr/feeds/toulouse",
     "Toulouseblog": "https://www.toulouseblog.fr/feed/",
     "Boudu Pont": "https://www.boudupont.fr/feed/",
+    "Cave Poésie": "https://www.cave-poesie.com/feed/",
 }
 DISTORAMA = "https://distorama.neocities.org/"
 DEMOSPHERE = "https://toulouse.demosphere.net/events.ics"
@@ -38,6 +39,8 @@ MARINE = "https://marineatoulouse.fr/events/?ical=1"
 MAISON_BLANCHE = "https://cafe-maison-blanche.com/programmation/"
 TAQUIN = "https://www.le-taquin.fr/concerts-a-venir/"
 INTERFERENCE = "https://www.interference-toulouse.fr"
+CANDELA = "https://www.lacandelatoulouse.com"
+MAMA = "https://fr.mamashelter.com/toulouse/agenda/"
 MONTHS = ("janv", "févr", "mars", "avr", "mai", "juin", "juil", "août", "sept", "oct", "nov", "déc")
 AHEAD = 30     # look-ahead window for the calendar sources below
 KEEP_DAYS = 30  # how long articles stay after leaving the source feed
@@ -309,6 +312,33 @@ def culturel_events():
             for n in linked_data(CULTUREL) if n.get("url")]
 
 
+def candela_events():
+    """A Wix site: the events sit as JSON objects inside the page."""
+    page, decoder, out = get(CANDELA + "/evenements"), json.JSONDecoder(), {}
+    for match in re.finditer(r'\{"id":', page):
+        try:
+            node, _ = decoder.raw_decode(page, match.start())
+        except ValueError:
+            continue
+        start = ((node.get("scheduling") or {}).get("config") or {}).get("startDate")
+        if start and node.get("title") and node.get("slug"):
+            url = f"{CANDELA}/event-details/{node['slug']}"
+            out[url] = entry(url, node["title"], start, "La Candela, Saint-Cyprien", url, "Café culturel")
+    return list(out.values())
+
+
+def mama_events():
+    out = []
+    for block in get(MAMA).split('class="o-events__item"')[1:]:
+        uid = first(r'id="event(\d+)"', block)
+        title = first(r'class="m-event__title[^"]*">(.*?)</h3>', block)
+        stamp = first(r'<time datetime="([^"T]+T\d\d:\d\d)', block)  # local time, mislabelled +00:00
+        if uid and title and stamp:
+            url = f"{MAMA}#event={uid}"
+            out.append(entry(url, title, stamp, "Mama Shelter", url, "Rooftop"))
+    return out
+
+
 def title_key(event):
     return re.sub(r"\W", "", event["title"].lower())
 
@@ -409,7 +439,9 @@ def main():
                               ("Marine à Toulouse", marine_events, True),
                               ("Maison Blanche", maison_blanche_events, False),
                               ("Le Taquin", taquin_events, False),
-                              ("Interference", interference_events, False)):
+                              ("Interference", interference_events, False),
+                              ("La Candela", candela_events, False),
+                              ("Mama Shelter", mama_events, False)):
         state[name], problem = listing(name, fetch, state.get(name, {}), today, now, once)
         if problem:
             problems.append(problem)

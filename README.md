@@ -6,10 +6,12 @@ Unofficial daily RSS feed of events listed on [JEM](https://jem.metropole.toulou
 dance nights from [Ouvibrer](https://ouvibrer.fr/soirees/salsa/toulouse) and vide-greniers from
 [Brocabrac](https://brocabrac.fr/31/vide-grenier/), [Agenda Culturel](https://31.agendaculturel.fr/), [Marine à Toulouse](https://marineatoulouse.fr/event/),
 [Maison Blanche](https://cafe-maison-blanche.com/programmation/), [Le Taquin](https://www.le-taquin.fr/concerts-a-venir/),
-[Interference](https://www.interference-toulouse.fr/programmation/), plus articles from the public feeds of
+[Interference](https://www.interference-toulouse.fr/programmation/), [La Candela](https://www.lacandelatoulouse.com/evenements),
+[Mama Shelter](https://fr.mamashelter.com/toulouse/agenda/), plus articles from the public feeds of
 [Toulouse Secret](https://toulousesecret.com), [Le Bonbon](https://www.lebonbon.fr/toulouse/) and
 [Toulouseblog](https://www.toulouseblog.fr/), with monthly programmes from
-[Boudu Pont](https://www.boudupont.fr/). Only
+[Boudu Pont](https://www.boudupont.fr/)
+and [Cave Poésie](https://www.cave-poesie.com/). Only
 titles, dates, venues, categories and links are republished; the content belongs to those sites.
 
 Feed: https://tojpaj.github.io/toulouse-events-feed/events.xml
