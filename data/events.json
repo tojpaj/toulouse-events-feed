@@ -1,16 +1,5 @@
 {
  "Clutch": {
-  "186826": {
-   "categories": [
-    "Jeune public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-29T10:30:00+01:00",
-   "title": "LE FLOCON MAGIQUE",
-   "url": "https://clutchmag.fr/evenements/186826",
-   "when": "mardi 29 décembre - 10h30",
-   "where": "Comédie de la Roseraie"
-  },
   "186827": {
    "categories": [
     "Jeune public"
@@ -20,17 +9,6 @@
    "title": "LE FLOCON MAGIQUE",
    "url": "https://clutchmag.fr/evenements/186827",
    "when": "mercredi 30 décembre - 10h30",
-   "where": "Comédie de la Roseraie"
-  },
-  "186833": {
-   "categories": [
-    "Jeune public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-29T15:00:00+01:00",
-   "title": "ALIX AU PAYS DES MYSTÈRES",
-   "url": "https://clutchmag.fr/evenements/186833",
-   "when": "mardi 29 décembre - 15h",
    "where": "Comédie de la Roseraie"
   },
   "186834": {
@@ -136,16 +114,16 @@
    "when": "jeudi 7 janvier - 18h",
    "where": "Centre Culturel Bellegarde"
   },
-  "190277": {
+  "190019": {
    "categories": [
-    "Jeu"
+    "Interview actualités culturelles et radio"
    ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-29T20:00:00+01:00",
-   "title": "Quiz moi si tu peux",
-   "url": "https://clutchmag.fr/evenements/190277",
-   "when": "mardi 29 décembre - 20h",
-   "where": "Les Halles Cobalt"
+   "first_seen": "2026-12-30T13:48:05+01:00",
+   "start": "2027-01-12T12:30:00+01:00",
+   "title": "Interview de : Cie La Bleuze - l au micro de 𝗣𝗿𝗲𝗻𝗲𝘇-𝗴𝗮𝗿𝗱𝗲",
+   "url": "https://clutchmag.fr/evenements/190019",
+   "when": "mardi 12 janvier - 12h30",
+   "where": "Centre Culturel Bellegarde"
   },
   "190286": {
    "categories": [
@@ -334,17 +312,6 @@
    "when": "samedi 9 janvier - 19h",
    "where": "Brique Comedy Club"
   },
-  "190851": {
-   "categories": [
-    "Jeu"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-29T20:30:00+01:00",
-   "title": "Quizz/Blindtest",
-   "url": "https://clutchmag.fr/evenements/190851",
-   "when": "mardi 29 décembre - 20h30",
-   "where": "Little O'Clock"
-  },
   "190880": {
    "categories": [
     "Dîner-spectacle",
@@ -425,30 +392,6 @@
    "when": "mercredi 30 décembre - 16h",
    "where": "Centre d'art Le Lait (Albi)"
   },
-  "191029": {
-   "categories": [
-    "Tribute"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-29T19:30:00+01:00",
-   "title": "K-POP FOREVER",
-   "url": "https://clutchmag.fr/evenements/191029",
-   "when": "mardi 29 décembre - 19h30",
-   "where": "Zénith"
-  },
-  "191105": {
-   "categories": [
-    "Comédie",
-    "Humour",
-    "Tout public"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-29T20:30:00+01:00",
-   "title": "Girl Power",
-   "url": "https://clutchmag.fr/evenements/191105",
-   "when": "mardi 29 décembre - 20h30",
-   "where": "Comédie de la Roseraie"
-  },
   "191106": {
    "categories": [
     "Comédie",
@@ -525,17 +468,6 @@
    "when": "jeudi 31 décembre - 20h",
    "where": "Le Jardin de Lana"
   },
-  "191198": {
-   "categories": [
-    "Soul/r'n'b"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-29T21:00:00+01:00",
-   "title": "Fucking Jam - Nokta simio & Kosai",
-   "url": "https://clutchmag.fr/evenements/191198",
-   "when": "mardi 29 décembre - 21h",
-   "where": "Dagobar"
-  },
   "191225": {
    "categories": [
     "Soirée",
@@ -582,17 +514,6 @@
    "when": "jeudi 31 décembre - 22h30",
    "where": "Boudu Pont"
   },
-  "191321": {
-   "categories": [
-    "Humour"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-29T20:00:00+01:00",
-   "title": "LA MAITRESSE EN MAILLOT DE BAIN",
-   "url": "https://clutchmag.fr/evenements/191321",
-   "when": "mardi 29 décembre - 20h",
-   "where": "Studio 55"
-  },
   "191322": {
    "categories": [
     "Humour"
@@ -614,17 +535,6 @@
    "url": "https://clutchmag.fr/evenements/191323",
    "when": "jeudi 31 décembre - 17h",
    "where": "Studio 55"
-  },
-  "191334": {
-   "categories": [
-    "Jeu"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-29T21:00:00+01:00",
-   "title": "Quiz de Fab",
-   "url": "https://clutchmag.fr/evenements/191334",
-   "when": "mardi 29 décembre - 21h",
-   "where": "Pirouette"
   },
   "191359": {
    "categories": [
@@ -840,17 +750,6 @@
    "when": "jeudi 7 janvier - 16h",
    "where": "Centre culturel – Théâtre des Mazades"
   },
-  "191607": {
-   "categories": [
-    "Ciné-concert"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "2026-12-29T20:00:00+01:00",
-   "title": "HARRY POTTER ET LE PRINCE DE SANG-MÊLÉ EN CINÉ-CONCERT",
-   "url": "https://clutchmag.fr/evenements/191607",
-   "when": "mardi 29 décembre - 20h",
-   "where": "Zénith Toulouse Métropole"
-  },
   "191608": {
    "categories": [
     "Stand up"
@@ -958,6 +857,17 @@
    "title": "Al'khena",
    "url": "https://clutchmag.fr/evenements/191653",
    "when": "samedi 9 janvier - 20h30",
+   "where": "L'Astronef"
+  },
+  "191654": {
+   "categories": [
+    "Conférence"
+   ],
+   "first_seen": "2026-12-30T13:48:05+01:00",
+   "start": "2027-01-12T20:30:00+01:00",
+   "title": "L’étude de mondes lointains...",
+   "url": "https://clutchmag.fr/evenements/191654",
+   "when": "mardi 12 janvier - 20h30",
    "where": "L'Astronef"
   },
   "191669": {
@@ -1256,6 +1166,17 @@
    "when": "mercredi 6 janvier - 21h",
    "where": "La Mécanique des Fluides"
   },
+  "191754": {
+   "categories": [
+    "Philo echanges gratuit partage"
+   ],
+   "first_seen": "2026-12-30T13:48:05+01:00",
+   "start": "2027-01-12T18:30:00+01:00",
+   "title": "CAFE PHILO avec F.Tolmer - sur inscription",
+   "url": "https://clutchmag.fr/evenements/191754",
+   "when": "mardi 12 janvier - 18h30",
+   "where": "Centre culturel – Théâtre des Mazades"
+  },
   "191756": {
    "categories": [
     "Techno",
@@ -1423,6 +1344,17 @@
    "when": "dimanche 10 janvier - 17h",
    "where": "Le Bijou"
   },
+  "191843": {
+   "categories": [
+    "Humour"
+   ],
+   "first_seen": "2026-12-30T13:48:05+01:00",
+   "start": "2027-01-12T21:00:00+01:00",
+   "title": "Le Bijou Comédie Club",
+   "url": "https://clutchmag.fr/evenements/191843",
+   "when": "mardi 12 janvier - 21h",
+   "where": "Le Bijou"
+  },
   "191866": {
    "categories": [
     "Musique",
@@ -1482,6 +1414,17 @@
    "when": "samedi 9 janvier - 22h",
    "where": "Boudu Pont"
   },
+  "191877": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-30T13:48:05+01:00",
+   "start": "2027-01-12T20:30:00+01:00",
+   "title": "Blindtest Remi",
+   "url": "https://clutchmag.fr/evenements/191877",
+   "when": "mardi 12 janvier - 20h30",
+   "where": "Boudu Pont"
+  },
   "191887": {
    "categories": [
     "Poésie"
@@ -1491,6 +1434,17 @@
    "title": "LA POÉSIE C’EST LE PIED 2027 ~ Jour 1",
    "url": "https://clutchmag.fr/evenements/191887",
    "when": "lundi 11 janvier - 19h30",
+   "where": "Cave Po'"
+  },
+  "191888": {
+   "categories": [
+    "Poésie"
+   ],
+   "first_seen": "2026-12-30T13:48:05+01:00",
+   "start": "2027-01-12T19:00:00+01:00",
+   "title": "LA POÉSIE C’EST LE PIED 2027 ~ Jour 2",
+   "url": "https://clutchmag.fr/evenements/191888",
+   "when": "mardi 12 janvier - 19h",
    "where": "Cave Po'"
   },
   "191907": {
@@ -1716,6 +1670,17 @@
    "when": "mardi 5 janvier - 20h",
    "where": "Bear's House Toulouse"
   },
+  "191983": {
+   "categories": [
+    "Jam"
+   ],
+   "first_seen": "2026-12-30T13:48:05+01:00",
+   "start": "2027-01-12T20:00:00+01:00",
+   "title": "Jam du Bear's 2.0",
+   "url": "https://clutchmag.fr/evenements/191983",
+   "when": "mardi 12 janvier - 20h",
+   "where": "Bear's House Toulouse"
+  },
   "191987": {
    "categories": [
     "Jeu",
@@ -1840,6 +1805,17 @@
    "title": "Quiz de Fab",
    "url": "https://clutchmag.fr/evenements/192020",
    "when": "mardi 5 janvier - 21h",
+   "where": "Pirouette"
+  },
+  "192021": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-30T13:48:05+01:00",
+   "start": "2027-01-12T21:00:00+01:00",
+   "title": "Quiz de Fab",
+   "url": "https://clutchmag.fr/evenements/192021",
+   "when": "mardi 12 janvier - 21h",
    "where": "Pirouette"
   },
   "192025": {
@@ -2031,6 +2007,17 @@
    "when": "mardi 5 janvier - 19h",
    "where": "La Bièrothèque Labège"
   },
+  "192093": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-30T13:48:05+01:00",
+   "start": "2027-01-12T19:00:00+01:00",
+   "title": "Blindtest",
+   "url": "https://clutchmag.fr/evenements/192093",
+   "when": "mardi 12 janvier - 19h",
+   "where": "La Bièrothèque Labège"
+  },
   "192097": {
    "categories": [
     "Jeu"
@@ -2040,6 +2027,17 @@
    "title": "Blindtest",
    "url": "https://clutchmag.fr/evenements/192097",
    "when": "mardi 5 janvier - 19h",
+   "where": "La Bièrothèque Gramont"
+  },
+  "192098": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-30T13:48:05+01:00",
+   "start": "2027-01-12T19:00:00+01:00",
+   "title": "Blindtest",
+   "url": "https://clutchmag.fr/evenements/192098",
+   "when": "mardi 12 janvier - 19h",
    "where": "La Bièrothèque Gramont"
   },
   "192102": {
@@ -2218,6 +2216,17 @@
    "title": "Quiz/blindtest",
    "url": "https://clutchmag.fr/evenements/192139",
    "when": "mardi 5 janvier - 21h",
+   "where": "Délirium Café"
+  },
+  "192140": {
+   "categories": [
+    "Jeu"
+   ],
+   "first_seen": "2026-12-30T13:48:05+01:00",
+   "start": "2027-01-12T21:00:00+01:00",
+   "title": "Quiz/blindtest",
+   "url": "https://clutchmag.fr/evenements/192140",
+   "when": "mardi 12 janvier - 21h",
    "where": "Délirium Café"
   },
   "192145": {
@@ -2407,6 +2416,17 @@
    "when": "mardi 5 janvier - 21h",
    "where": "Dagobar"
   },
+  "192198": {
+   "categories": [
+    "Soul/R'n'b"
+   ],
+   "first_seen": "2026-12-30T13:48:05+01:00",
+   "start": "2027-01-12T21:00:00+01:00",
+   "title": "Fucking Jam - Nokta simio & Kosai",
+   "url": "https://clutchmag.fr/evenements/192198",
+   "when": "mardi 12 janvier - 21h",
+   "where": "Dagobar"
+  },
   "192201": {
    "categories": [
     "OPERA",
@@ -2453,28 +2473,6 @@
    "title": "La maison à remonter le temps",
    "url": "https://jem.metropole.toulouse.fr/evenements/10076",
    "when": "30 décembre 2026 à 11:00",
-   "where": ""
-  },
-  "10404": {
-   "categories": [
-    "Activité de loisir"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "P'tits Artistes 6-12 ans : Paysage d'hiver (pochoir)",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10404",
-   "when": "29 décembre 2026 à 10:30",
-   "where": ""
-  },
-  "10405": {
-   "categories": [
-    "Activité de loisir"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "P'tits Artistes 6-12 ans : Paysage d'hiver (pochoir)",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10405",
-   "when": "29 décembre 2026 à 14:00",
    "where": ""
   },
   "10406": {
@@ -2896,17 +2894,6 @@
    "when": "14 janvier 2027 à 18:30",
    "where": ""
   },
-  "10916": {
-   "categories": [
-    "Cirque"
-   ],
-   "first_seen": "2026-12-21T13:56:53+01:00",
-   "start": "",
-   "title": "L’enfant Arbre",
-   "url": "https://jem.metropole.toulouse.fr/evenements/10916",
-   "when": "15 janvier 2027 à 14:30",
-   "where": ""
-  },
   "10917": {
    "categories": [
     "Danse"
@@ -3050,17 +3037,6 @@
    "title": "\"Les jardins de Matisse\" Cie Marie-Louise Bouillonne",
    "url": "https://jem.metropole.toulouse.fr/evenements/11124",
    "when": "12 janvier 2027 à 10:00",
-   "where": ""
-  },
-  "11215": {
-   "categories": [
-    "Spectacle"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Sables nomades",
-   "url": "https://jem.metropole.toulouse.fr/evenements/11215",
-   "when": "29 décembre 2026 à 14:30",
    "where": ""
   },
   "11216": {
@@ -3226,17 +3202,6 @@
    "title": "Professionnels - méthode analyse de devis Chauffe Eau Thermodynamique Individuel - Atelier",
    "url": "https://jem.metropole.toulouse.fr/evenements/11702",
    "when": "21 janvier 2027 à 09:00",
-   "where": ""
-  },
-  "11739": {
-   "categories": [
-    "Activité de loisir"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "Atelier intergénérationnel crochet",
-   "url": "https://jem.metropole.toulouse.fr/evenements/11739",
-   "when": "29 décembre 2026 à 14:00",
    "where": ""
   },
   "11741": {
@@ -3742,6 +3707,17 @@
    "when": "9 janvier 2027 à 11:00",
    "where": ""
   },
+  "12364": {
+   "categories": [
+    "Conférence / Rencontre"
+   ],
+   "first_seen": "2026-12-30T13:48:05+01:00",
+   "start": "",
+   "title": "Masterclass",
+   "url": "https://jem.metropole.toulouse.fr/evenements/12364",
+   "when": "16 janvier 2027 à 09:00",
+   "where": ""
+  },
   "12366": {
    "categories": [
     "Evènement sportif"
@@ -3993,17 +3969,6 @@
    "title": "Rose Naggar-Tremblay",
    "url": "https://jem.metropole.toulouse.fr/evenements/6303",
    "when": "24 juin 2027 à 12:30",
-   "where": ""
-  },
-  "6631": {
-   "categories": [
-    "Concert"
-   ],
-   "first_seen": "2026-12-16T23:55:14+01:00",
-   "start": "",
-   "title": "K-POP FOREVER",
-   "url": "https://jem.metropole.toulouse.fr/evenements/6631",
-   "when": "29 décembre 2026 à 19:30",
    "where": ""
   },
   "6632": {
@@ -4700,6 +4665,17 @@
    "when": "13 avril 2027",
    "where": ""
   },
+  "8381": {
+   "categories": [
+    "Concert"
+   ],
+   "first_seen": "2026-12-30T13:48:05+01:00",
+   "start": "",
+   "title": "Concert",
+   "url": "https://jem.metropole.toulouse.fr/evenements/8381",
+   "when": "14 janvier 2027 à 18:30",
+   "where": ""
+  },
   "8382": {
    "categories": [
     "Concert"
@@ -5187,19 +5163,6 @@
    "when": "",
    "where": ""
   },
-  "https://toulousesecret.com/boulangeries-patisseries/": {
-   "categories": [
-    "Manger et boire",
-    "chocolat",
-    "gâteaux"
-   ],
-   "first_seen": "2020-10-15T14:56:00+00:00",
-   "start": "",
-   "title": "Les meilleures pâtisseries de Toulouse où se laisser tenter par une gourmandise",
-   "url": "https://toulousesecret.com/boulangeries-patisseries/",
-   "when": "",
-   "where": ""
-  },
   "https://toulousesecret.com/buches-noel-toulouse/": {
    "categories": [
     "Manger et boire",
@@ -5210,6 +5173,19 @@
    "start": "",
    "title": "Où acheter les plus belles (et les plus gourmandes) bûches de Noël de Toulouse ?",
    "url": "https://toulousesecret.com/buches-noel-toulouse/",
+   "when": "",
+   "where": ""
+  },
+  "https://toulousesecret.com/chapelle-hopital-hotel-dieu-toulouse-unesco-concert-candlelight-peaky-blinder/": {
+   "categories": [
+    "À faire",
+    "Culture",
+    "Musique"
+   ],
+   "first_seen": "2026-12-29T14:12:49+00:00",
+   "start": "",
+   "title": "En 1988, la chapelle de cet hôpital toulousain classé UNESCO a été désacralisée et laissée sans usage ; restaurée en 1997, les musiques de Peaky Blinders y résonnent aujourd’hui",
+   "url": "https://toulousesecret.com/chapelle-hopital-hotel-dieu-toulouse-unesco-concert-candlelight-peaky-blinder/",
    "when": "",
    "where": ""
   },
